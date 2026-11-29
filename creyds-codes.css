@@ -2825,7 +2825,7 @@
   margin: 35px auto !important;
   padding: 24px !important;
   overflow: hidden !important;
-  border: 4px solid var(--pse-accent) !important;
+  border: 4px solid var(--grupo-color, #888) !important;
   background: transparent !important;
   color: inherit !important;
   font-family: 'Inter', 'Segoe UI', sans-serif !important;
@@ -3270,3 +3270,20 @@
     grid-template-columns: 90px minmax(0, 1fr) !important;
   }
 }
+
+
+/* ==================================================
+   PERSEUS FIX — PHPBB3 / FOROACTIVO
+   Fuerza layout, separación y color de grupo
+================================================== */
+.pse-table { border: 4px solid var(--grupo-color, #888) !important; }
+.pse-table .pse-head { display:flex !important; width:100% !important; }
+.pse-table .pse-heading { display:block !important; flex:1 1 auto !important; min-width:0 !important; }
+.pse-table .pse-post { display:block !important; clear:both !important; width:100% !important; }
+.pse-table .pse-footer { display:block !important; clear:both !important; width:100% !important; }
+.pse-table .pse-meta { display:grid !important; grid-template-columns:112px minmax(0,1fr) !important; width:100% !important; }
+.pse-table .pse-meta span { display:block !important; }
+.pse-table .pse-meta span:first-child { display:block !important; }
+.pse-table .pse-signature { display:flex !important; clear:both !important; }
+.pse-table .pse-watermark { display:flex !important; }
+@media screen and (max-width:540px) { .pse-table { width:95% !important; padding:16px !important; } .pse-table .pse-meta { grid-template-columns:90px minmax(0,1fr) !important; } }
