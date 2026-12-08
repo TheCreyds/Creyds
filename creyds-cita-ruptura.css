@@ -103,3 +103,183 @@
 @media(prefers-reduced-motion:reduce){
  .crb-table .crb-candlelight,.crb-table .crb-tableglint,.crb-table .crb-station:before,.crb-table .crb-platformlight,.crb-table .crb-raindrops,.crb-table .crb-cafelight,.crb-table .crb-neonreflection,.crb-table .crb-screen,.crb-table .crb-screen:after,.crb-table .crb-projectorbeam,.crb-table .crb-sunset:before,.crb-table .crb-citylights{animation:none!important}
 }
+
+
+/* =========================================================
+   CREYDS — A DATE TO SAY GOODBYE / COLLECTION II
+   Intimate, melancholic scenes after a relationship ends
+   ========================================================= */
+
+/* 06 — UNREAD: phone glow, unsent message and fading cursor */
+.crb-unread{
+ border:1px solid var(--crb-accent)!important;
+ border-radius:4px 18px 4px 18px!important;
+ box-shadow:inset 0 0 38px #8eb8d51a!important
+}
+.crb-unread .crb-phoneglow{
+ top:3px!important;left:50%!important;width:220px!important;height:100px!important;margin-left:-110px!important;
+ background:radial-gradient(ellipse at 50% 52%,#90c8e95c 0%,#7faac52b 38%,transparent 74%)!important;
+ filter:blur(6px)!important;animation:crb-unread-glow 5s ease-in-out infinite!important
+}
+.crb-unread .crb-message{
+ top:24px!important;left:50%!important;width:170px!important;height:55px!important;margin-left:-85px!important;
+ border:1px solid #a9cddd88!important;border-radius:5px!important;
+ background:linear-gradient(145deg,#17232cdd,#263943dd)!important;
+ box-shadow:0 0 16px #8fc5e52e,inset 0 0 12px #c4e6f30c!important
+}
+.crb-unread .crb-message:before{
+ content:"DRAFT  /  00:43"!important;position:absolute!important;top:8px!important;left:12px!important;
+ color:#c5e5ef!important;font:700 8px/1.2 'Courier New',monospace!important;letter-spacing:2px!important
+}
+.crb-unread .crb-message:after{
+ content:"I still wish you were here."!important;position:absolute!important;left:12px!important;bottom:9px!important;
+ color:#e0eaf0!important;font:italic 10px/1.2 Georgia,serif!important;
+ text-shadow:0 0 7px #9ac9dc66!important;animation:crb-unsent 4.8s ease-in-out infinite!important
+}
+.crb-unread .crb-cursor{
+ top:84px!important;left:calc(50% + 78px)!important;width:1px!important;height:10px!important;
+ background:#c4e9f5!important;box-shadow:0 0 7px #9bd9f3!important;
+ animation:crb-cursor-blink 1.1s steps(2,end) infinite!important
+}
+.crb-unread .crb-title{font-size:43px!important;font-style:italic!important}
+.crb-unread .crb-header{border-bottom:1px dashed var(--crb-accent)!important}
+.crb-unread .crb-copy{border-left:0!important;border-right:2px solid var(--crb-accent)!important}
+@keyframes crb-unread-glow{0%,100%{opacity:.34;transform:scale(.9)}48%{opacity:.88;transform:scale(1.08)}}
+@keyframes crb-unsent{0%,20%,100%{opacity:.42}45%,72%{opacity:1}}
+@keyframes crb-cursor-blink{0%,48%{opacity:1}50%,100%{opacity:0}}
+
+/* 07 — EMPTY SIDE: moonlit window and a slow beam crossing an empty room */
+.crb-emptyside{
+ border:1px solid var(--crb-accent)!important;
+ border-radius:2px!important;
+ box-shadow:inset 0 0 45px #7f96bd18!important
+}
+.crb-emptyside .crb-moonwash{
+ top:-24px!important;left:50%!important;width:260px!important;height:130px!important;margin-left:-130px!important;
+ background:radial-gradient(ellipse at 50% 16%,#b8c9ed55 0%,#93a9d32b 35%,transparent 72%)!important;
+ filter:blur(7px)!important;animation:crb-moon-breathe 7s ease-in-out infinite!important
+}
+.crb-emptyside .crb-windowbeam{
+ top:36px!important;left:8%!important;width:84%!important;height:53px!important;
+ background:linear-gradient(110deg,transparent 0%,#b7c9ed05 15%,#c6d6f433 49%,#e0e8fa16 57%,transparent 100%)!important;
+ filter:blur(5px)!important;transform:translateX(-12%)!important;
+ animation:crb-empty-beam 9s ease-in-out infinite!important
+}
+.crb-emptyside .crb-roomshadow{
+ left:10%!important;right:10%!important;bottom:7px!important;height:1px!important;
+ background:linear-gradient(90deg,transparent,var(--crb-accent),transparent)!important;
+ box-shadow:0 0 12px var(--crb-accent)!important;opacity:.44!important
+}
+.crb-emptyside .crb-title{font-size:42px!important;font-style:italic!important}
+.crb-emptyside .crb-header{border-bottom:1px solid var(--crb-accent)!important}
+.crb-emptyside .crb-copy{border-left:0!important;border-top:1px solid var(--crb-accent)!important}
+@keyframes crb-moon-breathe{0%,100%{opacity:.35;transform:scale(.92)}50%{opacity:.78;transform:scale(1.07)}}
+@keyframes crb-empty-beam{0%,100%{transform:translateX(-12%);opacity:.22}50%{transform:translateX(12%);opacity:.74}}
+
+/* 08 — KEPT IN A DRAWER: fading memory-light and drifting dust */
+.crb-kept{
+ border:3px double var(--crb-accent)!important;
+ border-radius:3px 3px 20px 3px!important;
+ box-shadow:inset 0 0 32px #c5a77b12!important
+}
+.crb-kept .crb-memorylight{
+ top:-10px!important;left:50%!important;width:250px!important;height:120px!important;margin-left:-125px!important;
+ background:radial-gradient(ellipse at 50% 50%,#e7c99c55 0%,#d8b88925 35%,transparent 72%)!important;
+ filter:blur(7px)!important;animation:crb-memory-fade 8s ease-in-out infinite!important
+}
+.crb-kept .crb-dust{
+ inset:0!important;
+ background:radial-gradient(circle at 18% 23%,#f1d8ae99 0 1px,transparent 2px),
+ radial-gradient(circle at 72% 31%,#f1d8ae88 0 1px,transparent 2px),
+ radial-gradient(circle at 44% 68%,#f1d8ae77 0 1px,transparent 2px),
+ radial-gradient(circle at 86% 77%,#f1d8ae99 0 1px,transparent 2px),
+ radial-gradient(circle at 29% 83%,#f1d8ae77 0 1px,transparent 2px)!important;
+ opacity:.35!important;animation:crb-memory-drift 12s ease-in-out infinite!important
+}
+.crb-kept .crb-photoflash{
+ top:14px!important;left:50%!important;width:120px!important;height:72px!important;margin-left:-60px!important;
+ border:1px solid #d7bd91aa!important;background:linear-gradient(145deg,#fff3d61c,#ad8a6020)!important;
+ box-shadow:0 0 13px #e5c99c22!important;transform:rotate(-2deg)!important;
+ animation:crb-photo-glimmer 6s ease-in-out infinite!important
+}
+.crb-kept .crb-photoflash:after{
+ content:""!important;position:absolute!important;inset:0!important;
+ background:linear-gradient(110deg,transparent 15%,#fff2d477 48%,transparent 68%)!important;
+ transform:translateX(-120%)!important;animation:crb-photo-sweep 7s ease-in-out infinite!important
+}
+.crb-kept .crb-title{font-size:42px!important;font-style:italic!important}
+.crb-kept .crb-header{border-bottom:3px double var(--crb-accent)!important}
+.crb-kept .crb-copy{border-left:0!important;border-right:1px solid var(--crb-accent)!important}
+.crb-kept .crb-meta span{border-radius:0!important}
+@keyframes crb-memory-fade{0%,100%{opacity:.25;transform:scale(.9)}50%{opacity:.8;transform:scale(1.08)}}
+@keyframes crb-memory-drift{0%,100%{opacity:.18;transform:translateY(3px)}50%{opacity:.52;transform:translateY(-5px)}}
+@keyframes crb-photo-glimmer{0%,100%{opacity:.5;filter:sepia(.25)}50%{opacity:.95;filter:sepia(.05)}}
+@keyframes crb-photo-sweep{0%,20%{transform:translateX(-120%);opacity:0}42%{opacity:.65}76%,100%{transform:translateX(120%);opacity:0}}
+
+/* 09 — TWO CUPS: last cafe light, one warm pool fading into shadow */
+.crb-twocups{
+ border:1px solid var(--crb-accent)!important;
+ border-radius:20px 3px 20px 3px!important;
+ box-shadow:inset 0 0 40px #bd8d6512!important
+}
+.crb-twocups .crb-lampglow{
+ top:-4px!important;left:50%!important;width:235px!important;height:105px!important;margin-left:-117px!important;
+ background:radial-gradient(ellipse at 50% 15%,#f6d19a66 0%,#d8a86a26 38%,transparent 74%)!important;
+ filter:blur(7px)!important;animation:crb-lastlamp 7s ease-in-out infinite!important
+}
+.crb-twocups .crb-tablelight{
+ top:64px!important;left:13%!important;width:74%!important;height:30px!important;
+ background:linear-gradient(90deg,transparent,#f4d5a222,#f6dcaa55,#f4d5a222,transparent)!important;
+ filter:blur(6px)!important;opacity:.6!important;animation:crb-tablelight-fade 5s ease-in-out infinite!important
+}
+.crb-twocups .crb-emptyglint{
+ left:18%!important;right:18%!important;bottom:10px!important;height:1px!important;
+ background:linear-gradient(90deg,transparent,var(--crb-accent),transparent)!important;
+ opacity:.5!important
+}
+.crb-twocups .crb-title{font-size:42px!important;font-style:italic!important}
+.crb-twocups .crb-header{border-bottom:1px solid var(--crb-accent)!important}
+.crb-twocups .crb-copy{border-left:0!important;border-bottom:1px dashed var(--crb-accent)!important}
+@keyframes crb-lastlamp{0%,100%{opacity:.38;transform:scale(.93)}38%{opacity:.88;transform:scale(1.06)}62%{opacity:.58;transform:scale(1)}}
+@keyframes crb-tablelight-fade{0%,100%{opacity:.18;transform:scaleX(.72)}50%{opacity:.76;transform:scaleX(1)}}
+
+/* 10 — BLUE HOUR: distant taillights leaving and cold reflections after goodbye */
+.crb-bluehour{
+ border:2px solid var(--crb-accent)!important;
+ border-radius:2px 2px 22px 2px!important;
+ box-shadow:inset 0 0 42px #6f91bc1c!important
+}
+.crb-bluehour .crb-bluehaze{
+ top:0!important;left:0!important;width:100%!important;height:106px!important;
+ background:linear-gradient(180deg,#6e8ab52d,#9baecb12 65%,transparent)!important;
+ animation:crb-bluehour-dim 8s ease-in-out infinite!important
+}
+.crb-bluehour .crb-taillights{
+ top:37px!important;left:50%!important;width:112px!important;height:28px!important;margin-left:-56px!important;
+ background:radial-gradient(ellipse at 15% 50%,#ed665c 0 3px,transparent 5px),
+ radial-gradient(ellipse at 85% 50%,#ed665c 0 3px,transparent 5px)!important;
+ filter:blur(1px)!important;opacity:.8!important;
+ animation:crb-lights-recede 7s ease-in-out infinite!important
+}
+.crb-bluehour .crb-roadreflection{
+ top:67px!important;left:50%!important;width:210px!important;height:25px!important;margin-left:-105px!important;
+ background:linear-gradient(90deg,transparent,#e47a7044,#a9c9e155,#e47a7044,transparent)!important;
+ filter:blur(7px)!important;opacity:.5!important;animation:crb-reflection-recede 7s ease-in-out infinite!important
+}
+.crb-bluehour .crb-title{font-size:43px!important;letter-spacing:1px!important}
+.crb-bluehour .crb-header{border-bottom:2px solid var(--crb-accent)!important}
+.crb-bluehour .crb-copy{border-left:0!important;border-right:2px solid var(--crb-accent)!important}
+.crb-bluehour .crb-meta span{border-radius:2px 14px!important}
+@keyframes crb-bluehour-dim{0%,100%{opacity:.75;filter:brightness(1)}50%{opacity:.34;filter:brightness(.68)}}
+@keyframes crb-lights-recede{0%{transform:scale(1);opacity:.85;filter:blur(0)}75%{transform:scale(.42) translateY(-5px);opacity:.22;filter:blur(2px)}100%{transform:scale(.28) translateY(-8px);opacity:0;filter:blur(4px)}}
+@keyframes crb-reflection-recede{0%,100%{transform:scaleX(1);opacity:.45}75%{transform:scaleX(.35);opacity:.08}}
+
+@media screen and (max-width:560px){
+ .crb-unread .crb-message{width:150px!important;margin-left:-75px!important}
+ .crb-emptyside .crb-windowbeam{left:4%!important;width:92%!important}
+ .crb-kept .crb-photoflash{width:105px!important;margin-left:-52px!important}
+ .crb-twocups .crb-tablelight{left:7%!important;width:86%!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .crb-table .crb-phoneglow,.crb-table .crb-message:after,.crb-table .crb-cursor,.crb-table .crb-moonwash,.crb-table .crb-windowbeam,.crb-table .crb-memorylight,.crb-table .crb-dust,.crb-table .crb-photoflash,.crb-table .crb-photoflash:after,.crb-table .crb-lampglow,.crb-table .crb-tablelight,.crb-table .crb-bluehaze,.crb-table .crb-taillights,.crb-table .crb-roadreflection{animation:none!important}
+}
