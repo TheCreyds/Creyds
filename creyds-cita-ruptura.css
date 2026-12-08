@@ -1,0 +1,105 @@
+/* =========================================================
+   CREYDS — A DATE TO SAY GOODBYE
+   Five roleplay tables · Foroactivo PHPBB3
+   Standalone stylesheet hosted on GitHub
+   Group color follows --grupo-color; transparent background
+   ========================================================= */
+
+.crb-table,.crb-table *{box-sizing:border-box!important}
+.crb-table{
+ --crb-accent:var(--grupo-color,currentColor);
+ display:block!important;position:relative!important;isolation:isolate!important;
+ width:540px!important;max-width:96%!important;margin:34px auto!important;
+ padding:122px 30px 26px!important;overflow:hidden!important;
+ border:1px solid var(--crb-accent)!important;background:transparent!important;
+ color:inherit!important;font:12px/1.9 'Palatino Linotype','Book Antiqua',Georgia,serif!important
+}
+.crb-table .crb-ambient{display:block!important;position:absolute!important;top:0!important;left:0!important;width:100%!important;height:110px!important;z-index:1!important;overflow:hidden!important;pointer-events:none!important}
+.crb-table .crb-ambient span{display:block!important;position:absolute!important;pointer-events:none!important}
+.crb-table>.crb-header,.crb-table>.crb-copy,.crb-table>.crb-meta,.crb-table>.crb-foot{display:block!important;position:relative!important;z-index:3!important;color:inherit!important}
+.crb-table .crb-header{margin:0 0 17px!important;padding:12px 10px 15px!important;border-bottom:1px solid var(--crb-accent)!important;text-align:center!important}
+.crb-table .crb-kicker{display:block!important;margin:0 0 7px!important;color:var(--crb-accent)!important;font:800 8px/1.5 Arial,Helvetica,sans-serif!important;letter-spacing:2.7px!important;text-transform:uppercase!important}
+.crb-table .crb-title{display:block!important;margin:0!important;padding:0!important;color:var(--crb-accent)!important;font:500 39px/1.16 Georgia,'Times New Roman',serif!important;text-shadow:0 0 8px var(--crb-accent)!important}
+.crb-table .crb-sub{display:block!important;margin:7px 0 0!important;color:inherit!important;opacity:.76!important;font:italic 10px/1.5 Georgia,serif!important;letter-spacing:1px!important}
+.crb-table .crb-copy{display:block!important;margin:0!important;padding:18px 17px!important;border-left:2px solid var(--crb-accent)!important;background:transparent!important;color:inherit!important;font-size:12px!important;line-height:1.95!important;text-align:justify!important}
+.crb-table .crb-copy p{margin:0 0 14px!important;padding:0!important;background:transparent!important;color:inherit!important}
+.crb-table .crb-copy p:last-child{margin-bottom:0!important}
+.crb-table .crb-meta{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important;margin:19px 0 0!important;padding:11px 0 0!important;border-top:1px solid var(--crb-accent)!important}
+.crb-table .crb-meta span{display:block!important;min-width:0!important;padding:7px 6px!important;border:1px solid var(--crb-accent)!important;background:transparent!important;color:inherit!important;font:9px/1.5 Arial,Helvetica,sans-serif!important;text-align:center!important;overflow-wrap:anywhere!important}
+.crb-table .crb-meta b{display:block!important;margin:0 0 4px!important;color:var(--crb-accent)!important;font-size:7px!important;font-weight:800!important;letter-spacing:1.3px!important;text-transform:uppercase!important}
+.crb-table .crb-foot{margin:15px 0 0!important;padding:8px 5px 0!important;border-top:1px dotted var(--crb-accent)!important;color:inherit!important;opacity:.68!important;font:8px/1.5 Arial,Helvetica,sans-serif!important;letter-spacing:1.6px!important;text-align:center!important}
+
+/* 01 — ONE LAST DINNER: warm restaurant glow, candlelight and soft reflections */
+.crb-dinner{border:2px solid var(--crb-accent)!important;border-radius:4px 24px 4px 24px!important;box-shadow:inset 0 0 34px #dca45b12!important}
+.crb-dinner .crb-restaurant{inset:0!important;width:100%!important;height:110px!important;background:linear-gradient(180deg,#21180f22,#21180f00)!important}
+.crb-dinner .crb-candlelight{top:7px!important;left:50%!important;width:150px!important;height:92px!important;margin-left:-75px!important;background:radial-gradient(ellipse at 50% 35%,#ffd58a66 0%,#d99b4b2e 34%,transparent 72%)!important;filter:blur(5px)!important;animation:crb-candle-glow 2.6s ease-in-out infinite!important}
+.crb-dinner .crb-tableglint{top:85px!important;left:12%!important;width:76%!important;height:1px!important;background:linear-gradient(90deg,transparent,var(--crb-accent),#fff0c6,var(--crb-accent),transparent)!important;box-shadow:0 0 8px var(--crb-accent)!important;opacity:.5!important;animation:crb-dinner-glint 5s ease-in-out infinite!important}
+.crb-dinner .crb-title{font-size:42px!important;font-style:italic!important}
+.crb-dinner .crb-header{border-bottom:1px double var(--crb-accent)!important}
+.crb-dinner .crb-copy{border-left:0!important;border-right:2px solid var(--crb-accent)!important}
+.crb-dinner .crb-meta span{border-radius:2px 14px!important}
+@keyframes crb-candle-glow{0%,100%{opacity:.48;transform:scale(.9)}45%{opacity:.92;transform:scale(1.08)}58%{opacity:.62;transform:scale(1.02)}}
+@keyframes crb-dinner-glint{0%,100%{opacity:.2;transform:scaleX(.55)}50%{opacity:.9;transform:scaleX(1)}}
+
+/* 02 — LAST TRAIN: station departure board, passing headlight and platform glow */
+.crb-platform{border:1px solid var(--crb-accent)!important;border-radius:2px!important;box-shadow:inset 0 0 30px #8ea8b91a!important}
+.crb-platform .crb-station{top:13px!important;left:50%!important;width:180px!important;height:51px!important;margin-left:-90px!important;border:1px solid var(--crb-accent)!important;border-radius:3px!important;background:linear-gradient(180deg,#10191d,#182329)!important;box-shadow:0 0 12px #9edcf033,inset 0 0 12px #9edcf022!important}
+.crb-platform .crb-station:before{content:"LAST TRAIN  /  23:48"!important;position:absolute!important;inset:0!important;display:flex!important;align-items:center!important;justify-content:center!important;color:#b8e8ec!important;font:700 10px/1 'Courier New',monospace!important;letter-spacing:2px!important;text-shadow:0 0 7px #a7eaff!important;animation:crb-board-flicker 4.8s ease-in-out infinite!important}
+.crb-platform .crb-station:after{content:"DEPARTING"!important;position:absolute!important;bottom:-17px!important;left:0!important;width:100%!important;color:var(--crb-accent)!important;font:700 7px/1 Arial,sans-serif!important;letter-spacing:2px!important;text-align:center!important;opacity:.72!important}
+.crb-platform .crb-platformlight{top:70px!important;left:-35%!important;width:170%!important;height:23px!important;background:linear-gradient(90deg,transparent,#d8f3ff10,#d8f3ff88,#ffffffaa,#d8f3ff22,transparent)!important;filter:blur(4px)!important;transform:translateX(-55%)!important;animation:crb-train-pass 6.5s ease-in-out infinite!important}
+.crb-platform .crb-platformline{left:9%!important;right:9%!important;bottom:9px!important;height:1px!important;background:var(--crb-accent)!important;box-shadow:0 0 7px var(--crb-accent)!important;opacity:.55!important}
+.crb-platform .crb-title{font-size:43px!important;letter-spacing:1px!important}
+.crb-platform .crb-header{border-bottom:2px solid var(--crb-accent)!important}
+.crb-platform .crb-copy{border-left:0!important;border-top:1px solid var(--crb-accent)!important}
+@keyframes crb-board-flicker{0%,94%,100%{opacity:1}95%{opacity:.35}97%{opacity:.82}}
+@keyframes crb-train-pass{0%,13%{transform:translateX(-55%);opacity:0}32%{opacity:.8}72%,100%{transform:translateX(55%);opacity:0}}
+
+/* 03 — RAIN BETWEEN US: rain on glass, blurred cafe lights and a slow neon reflection */
+.crb-rain{border:1px solid var(--crb-accent)!important;border-radius:18px 3px 18px 3px!important;box-shadow:inset 0 0 38px #7896b422!important}
+.crb-rain .crb-window{inset:0!important;background:linear-gradient(180deg,#18253028,#18253005)!important}
+.crb-rain .crb-raindrops{inset:-25% -10%!important;background:repeating-linear-gradient(103deg,transparent 0 18px,#d5e9f055 19px,#d5e9f055 20px,transparent 21px 38px)!important;opacity:.27!important;transform:translateY(-10%)!important;animation:crb-rain-fall 2.2s linear infinite!important}
+.crb-rain .crb-cafelight{top:8px!important;left:50%!important;width:220px!important;height:75px!important;margin-left:-110px!important;background:radial-gradient(ellipse at 50% 25%,#f1bd7566,#d48c4730 38%,transparent 72%)!important;filter:blur(7px)!important;animation:crb-cafe-glow 4.2s ease-in-out infinite!important}
+.crb-rain .crb-neonreflection{left:-35%!important;bottom:15px!important;width:170%!important;height:2px!important;background:linear-gradient(90deg,transparent,#8fc7dc,var(--crb-accent),#ffffff,transparent)!important;box-shadow:0 0 13px #92c7df!important;opacity:.65!important;animation:crb-neon-slide 7s ease-in-out infinite!important}
+.crb-rain .crb-title{font-size:41px!important;font-style:italic!important}
+.crb-rain .crb-header{border-bottom:1px dashed var(--crb-accent)!important}
+.crb-rain .crb-copy{border-left:0!important;border-right:2px solid var(--crb-accent)!important}
+@keyframes crb-rain-fall{from{transform:translateY(-10%) translateX(0)}to{transform:translateY(13%) translateX(-5%)}}
+@keyframes crb-cafe-glow{0%,100%{opacity:.35;transform:scale(.93)}50%{opacity:.85;transform:scale(1.08)}}
+@keyframes crb-neon-slide{0%,15%{transform:translateX(-28%);opacity:0}35%{opacity:.8}75%,100%{transform:translateX(28%);opacity:0}}
+
+/* 04 — FINAL SCENE: cinema screen glow and projector beam fading between frames */
+.crb-cinema{border:3px double var(--crb-accent)!important;border-radius:5px!important;box-shadow:inset 0 0 32px #ffffff0d!important}
+.crb-cinema .crb-screen{top:13px!important;left:13%!important;width:74%!important;height:66px!important;border:1px solid var(--crb-accent)!important;border-radius:2px!important;background:linear-gradient(180deg,#d4dfe422,#6e829022)!important;box-shadow:0 0 15px #c8e5f044,inset 0 0 22px #d6e8f022!important;animation:crb-screen-fade 5.5s ease-in-out infinite!important}
+.crb-cinema .crb-screen:after{content:""!important;position:absolute!important;inset:0!important;background:linear-gradient(110deg,transparent 15%,#ffffff66 48%,transparent 68%)!important;transform:translateX(-120%)!important;animation:crb-screen-sweep 6s ease-in-out infinite!important}
+.crb-cinema .crb-projectorbeam{top:75px!important;left:50%!important;width:180px!important;height:28px!important;margin-left:-90px!important;background:linear-gradient(180deg,#fff3ce44,transparent)!important;clip-path:polygon(42% 0,58% 0,100% 100%,0 100%)!important;filter:blur(4px)!important;opacity:.65!important;animation:crb-projector-pulse 3s ease-in-out infinite!important}
+.crb-cinema .crb-title{font-size:43px!important;font-style:italic!important}
+.crb-cinema .crb-header{border-bottom:3px double var(--crb-accent)!important}
+.crb-cinema .crb-copy{border-left:0!important;border-top:1px solid var(--crb-accent)!important;border-bottom:1px solid var(--crb-accent)!important}
+.crb-cinema .crb-meta span{border-radius:2px!important}
+@keyframes crb-screen-fade{0%,100%{opacity:.38;filter:brightness(.7)}45%,62%{opacity:1;filter:brightness(1.3)}}
+@keyframes crb-screen-sweep{0%,18%{transform:translateX(-120%);opacity:0}40%{opacity:.75}75%,100%{transform:translateX(120%);opacity:0}}
+@keyframes crb-projector-pulse{0%,100%{opacity:.2;transform:scaleX(.75)}50%{opacity:.75;transform:scaleX(1.12)}}
+
+/* 05 — AFTER THE LIGHTS: rooftop dusk, distant window lights and fading sunset */
+.crb-rooftop{border:1px solid var(--crb-accent)!important;border-radius:24px 24px 4px 4px!important;box-shadow:inset 0 0 40px #d68d7130!important}
+.crb-rooftop .crb-sunset{top:0!important;left:0!important;width:100%!important;height:100px!important;background:linear-gradient(180deg,#d58f6c26 0%,#b56c7e18 46%,transparent 100%)!important}
+.crb-rooftop .crb-sunset:before{content:""!important;position:absolute!important;top:10px!important;left:50%!important;width:66px!important;height:66px!important;margin-left:-33px!important;border-radius:50%!important;background:#f4c49b!important;box-shadow:0 0 16px 8px #e9a77c66,0 0 42px 18px #dc8e8a33!important;animation:crb-sunset-dim 8s ease-in-out infinite!important}
+.crb-rooftop .crb-citylights{left:8%!important;right:8%!important;bottom:5px!important;height:29px!important;background:repeating-linear-gradient(90deg,transparent 0 13px,#f8d59a 14px 17px,transparent 18px 31px)!important;opacity:.48!important;filter:blur(1px)!important;animation:crb-window-lights 3.8s ease-in-out infinite!important}
+.crb-rooftop .crb-horizon{left:5%!important;right:5%!important;bottom:0!important;height:1px!important;background:var(--crb-accent)!important;box-shadow:0 0 9px var(--crb-accent)!important;opacity:.65!important}
+.crb-rooftop .crb-title{font-size:43px!important;letter-spacing:1px!important}
+.crb-rooftop .crb-header{border-bottom:1px solid var(--crb-accent)!important}
+.crb-rooftop .crb-copy{border-left:0!important;border-right:2px solid var(--crb-accent)!important}
+.crb-rooftop .crb-meta span{border-radius:18px 3px!important}
+@keyframes crb-sunset-dim{0%,100%{opacity:.85;filter:brightness(1);transform:scale(1)}50%{opacity:.42;filter:brightness(.72);transform:scale(.91)}}
+@keyframes crb-window-lights{0%,100%{opacity:.3}45%{opacity:.82}65%{opacity:.52}}
+
+@media screen and (max-width:560px){
+ .crb-table{width:96%!important;padding:116px 17px 22px!important}
+ .crb-table .crb-title{font-size:31px!important}
+ .crb-table .crb-meta{grid-template-columns:1fr!important}
+ .crb-platform .crb-station{width:160px!important;margin-left:-80px!important}
+ .crb-cinema .crb-screen{left:8%!important;width:84%!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .crb-table .crb-candlelight,.crb-table .crb-tableglint,.crb-table .crb-station:before,.crb-table .crb-platformlight,.crb-table .crb-raindrops,.crb-table .crb-cafelight,.crb-table .crb-neonreflection,.crb-table .crb-screen,.crb-table .crb-screen:after,.crb-table .crb-projectorbeam,.crb-table .crb-sunset:before,.crb-table .crb-citylights{animation:none!important}
+}
