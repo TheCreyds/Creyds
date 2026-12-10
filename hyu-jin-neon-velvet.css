@@ -1,0 +1,116 @@
+/* PARK HYU-JIN — NEON VELVET / PERSONAL COLLECTION
+   Foroactivo · CSS externo · acento heredado · fondos transparentes */
+.hjn{--hjn-accent:var(--grupo-color,currentColor);--hjn-line:rgba(128,128,128,.34);--hjn-soft:rgba(128,128,128,.075);--hjn-faint:rgba(128,128,128,.14);box-sizing:border-box;position:relative;isolation:isolate;width:min(100%,660px);margin:20px auto;color:inherit;font:400 12px/1.85 Arial,Helvetica,sans-serif;overflow:hidden}
+.hjn *{box-sizing:border-box}
+.hjn-head{position:relative;padding:25px 28px 15px}
+.hjn-kicker{display:flex;align-items:center;gap:9px;margin:0 0 11px;color:var(--hjn-accent);font:700 8px/1.3 Arial,sans-serif;letter-spacing:2.1px;text-transform:uppercase}
+.hjn-kicker:before{content:"";display:block;width:18px;height:1px;background:currentColor}
+.hjn-title{margin:0;font:400 clamp(29px,5vw,44px)/1.06 Georgia,serif;letter-spacing:-1.2px}
+.hjn-deck{margin:8px 0 0;opacity:.67;font:italic 11px/1.55 Georgia,serif}
+.hjn-body{position:relative;padding:16px 28px 21px;font:400 12px/1.9 Arial,Helvetica,sans-serif}
+.hjn-body p{margin:0 0 10px}.hjn-body p:last-child{margin-bottom:0}
+.hjn-body b,.hjn-body strong{color:var(--hjn-accent)}
+.hjn-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 28px 14px;border-top:1px solid var(--hjn-line);font:700 8px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;opacity:.72}
+.hjn-index{white-space:nowrap;color:var(--hjn-accent)}
+.hjn-label{display:inline-block;padding:4px 8px;border:1px solid var(--hjn-line);color:var(--hjn-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase}
+.hjn-rule{height:1px;margin:0 28px;background:var(--hjn-line)}
+/* 01 — SOUND CHECK: waveform and live meter */
+.hjn-sound{border:1px solid var(--hjn-line);background:linear-gradient(110deg,var(--hjn-soft),transparent 72%)}
+.hjn-sound .hjn-head{padding-right:145px}
+.hjn-sound .hjn-title{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-2px}
+.hjn-meter{position:absolute;right:29px;top:32px;display:flex;align-items:center;justify-content:center;gap:4px;width:100px;height:55px}
+.hjn-meter i{display:block;width:3px;height:13px;background:var(--hjn-accent);opacity:.8;animation:hjn-meter 1s ease-in-out infinite alternate}
+.hjn-meter i:nth-child(2n){animation-delay:.22s}.hjn-meter i:nth-child(3n){animation-delay:.48s}.hjn-meter i:nth-child(4n){animation-delay:.68s}
+@keyframes hjn-meter{from{height:7px;opacity:.4}to{height:36px;opacity:1}}
+.hjn-sound .hjn-body{border-top:1px solid var(--hjn-line)}
+/* 02 — VELVET ROOM: stage curtains and spotlight */
+.hjn-stage{border:1px solid var(--hjn-line);background:radial-gradient(ellipse at 50% 0%,var(--hjn-faint),transparent 62%)}
+.hjn-stage:before,.hjn-stage:after{content:"";position:absolute;z-index:-1;top:0;bottom:0;width:13%;opacity:.35;background:repeating-linear-gradient(90deg,var(--hjn-soft) 0 7px,transparent 7px 15px)}
+.hjn-stage:before{left:0;border-right:1px solid var(--hjn-line)}.hjn-stage:after{right:0;border-left:1px solid var(--hjn-line)}
+.hjn-stage .hjn-head{text-align:center;padding-top:33px}
+.hjn-stage .hjn-kicker{justify-content:center}
+.hjn-stage .hjn-title{font-size:clamp(32px,5.5vw,49px)}
+.hjn-spot{width:1px;height:48px;margin:13px auto 0;background:linear-gradient(var(--hjn-accent),transparent);box-shadow:0 0 34px 9px var(--hjn-faint)}
+.hjn-stage .hjn-body{max-width:555px;margin:auto;text-align:center}
+.hjn-stage .hjn-foot{justify-content:center}
+/* 03 — ENCORE PASS: torn-edge event pass */
+.hjn-pass{display:grid;grid-template-columns:1fr 105px;border:1px solid var(--hjn-line);background:linear-gradient(110deg,var(--hjn-soft),transparent 68%)}
+.hjn-pass .hjn-main{min-width:0}
+.hjn-pass .hjn-head{padding-right:18px}
+.hjn-pass .hjn-title{font-size:clamp(30px,5vw,43px)}
+.hjn-pass .hjn-stub{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;border-left:1px dashed var(--hjn-accent);color:var(--hjn-accent);font:700 8px/1.4 Arial,sans-serif;letter-spacing:1.7px;text-align:center;text-transform:uppercase}
+.hjn-pass .hjn-stub:before,.hjn-pass .hjn-stub:after{content:"";position:absolute;left:-7px;width:13px;height:13px;border-radius:50%;background:var(--forum-bg,transparent);border:1px solid var(--hjn-line)}
+.hjn-pass .hjn-stub:before{top:-7px}.hjn-pass .hjn-stub:after{bottom:-7px}
+.hjn-pass .hjn-stub strong{font:400 30px/1 Georgia,serif}
+.hjn-pass .hjn-body{padding-top:5px}
+.hjn-pass .hjn-foot{grid-column:1/-1}
+/* 04 — COUNT IN: rehearsal count and pulse */
+.hjn-count{border-left:2px solid var(--hjn-accent);background:linear-gradient(90deg,var(--hjn-soft),transparent 77%)}
+.hjn-count .hjn-head{padding-right:140px}
+.hjn-count .hjn-title{font-size:clamp(30px,5vw,44px)}
+.hjn-countnum{position:absolute;right:29px;top:22px;display:flex;align-items:center;justify-content:center;width:92px;height:92px;border:1px solid var(--hjn-accent);border-radius:50%;color:var(--hjn-accent);font:italic 32px/1 Georgia,serif}
+.hjn-countnum:before,.hjn-countnum:after{content:"";position:absolute;inset:7px;border:1px solid var(--hjn-line);border-radius:50%}
+.hjn-countnum:after{inset:-7px;border-style:dashed;animation:hjn-spin 18s linear infinite}
+@keyframes hjn-spin{to{transform:rotate(360deg)}}
+.hjn-count .hjn-body{border-top:1px solid var(--hjn-line)}
+/* 05 — RED LIGHT: recording booth */
+.hjn-record{border:1px solid var(--hjn-line);background:linear-gradient(130deg,var(--hjn-soft),transparent 75%)}
+.hjn-record .hjn-head{padding-right:125px}
+.hjn-record .hjn-title{font-size:clamp(30px,5vw,42px)}
+.hjn-recmark{position:absolute;right:30px;top:32px;display:flex;align-items:center;gap:7px;color:var(--hjn-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:1.6px}
+.hjn-recmark i{display:block;width:7px;height:7px;border-radius:50%;background:var(--hjn-accent);box-shadow:0 0 0 4px var(--hjn-faint);animation:hjn-rec 1.6s ease-in-out infinite}
+@keyframes hjn-rec{50%{opacity:.35;box-shadow:0 0 0 8px transparent}}
+.hjn-wave{display:flex;align-items:center;gap:3px;height:35px;margin:0 28px 16px;padding:0 10px;border-top:1px solid var(--hjn-line);border-bottom:1px solid var(--hjn-line)}
+.hjn-wave i{display:block;width:2px;height:9px;background:var(--hjn-accent);opacity:.7}
+.hjn-wave i:nth-child(3n){height:22px}.hjn-wave i:nth-child(4n){height:15px}.hjn-wave i:nth-child(5n){height:27px}
+.hjn-record .hjn-body{padding-top:0}
+/* 06 — CITY AFTER LIGHTS: Los Angeles night skyline */
+.hjn-la{border:1px solid var(--hjn-line);background:linear-gradient(180deg,var(--hjn-soft),transparent 68%)}
+.hjn-la .hjn-head{padding-bottom:13px}
+.hjn-la .hjn-title{font-size:clamp(30px,5vw,43px)}
+.hjn-skyline{position:relative;display:flex;align-items:flex-end;justify-content:space-around;gap:6px;height:72px;margin:0 28px 14px;border-bottom:1px solid var(--hjn-accent);padding:0 10px}
+.hjn-building{display:block;position:relative;width:10%;border:1px solid var(--hjn-line);border-bottom:0;background:repeating-linear-gradient(0deg,transparent 0 8px,var(--hjn-faint) 8px 10px)}
+.hjn-building:nth-child(1){height:34px}.hjn-building:nth-child(2){height:52px}.hjn-building:nth-child(3){height:42px}.hjn-building:nth-child(4){height:65px}.hjn-building:nth-child(5){height:30px}.hjn-building:nth-child(6){height:47px}.hjn-building:nth-child(7){height:37px}
+.hjn-la .hjn-body{border-top:1px solid var(--hjn-line)}
+/* 07 — ROOTS: rural memory and the family he carries */
+.hjn-roots{border:1px solid var(--hjn-line);background:linear-gradient(100deg,var(--hjn-soft),transparent 75%)}
+.hjn-roots .hjn-head{padding-left:125px;min-height:125px}
+.hjn-roots .hjn-title{font-size:clamp(29px,4.7vw,41px)}
+.hjn-field{position:absolute;left:27px;top:24px;width:78px;height:78px;border-bottom:1px solid var(--hjn-accent);overflow:hidden}
+.hjn-stem{position:absolute;bottom:0;left:38px;width:1px;height:70px;background:var(--hjn-accent);transform:rotate(8deg);transform-origin:bottom}
+.hjn-stem:before,.hjn-stem:after{content:"";position:absolute;width:17px;height:1px;background:var(--hjn-accent);transform:rotate(-35deg)}
+.hjn-stem:before{top:20px;left:0}.hjn-stem:after{top:35px;left:-15px;transform:rotate(35deg)}
+.hjn-field:before,.hjn-field:after{content:"";position:absolute;bottom:0;width:1px;background:var(--hjn-line);height:51px;transform:rotate(-19deg);left:16px;box-shadow:13px -8px 0 var(--hjn-line),27px 5px 0 var(--hjn-line)}
+.hjn-field:after{left:61px;transform:rotate(22deg);height:40px}
+.hjn-roots .hjn-body{border-top:1px solid var(--hjn-line)}
+/* 08 — VOICE NOTE: private audio messages */
+.hjn-voice{border:1px solid var(--hjn-line);background:rgba(128,128,128,.035)}
+.hjn-voice .hjn-title{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-1.5px}
+.hjn-chat{display:flex;flex-direction:column;gap:8px;padding:0 28px 17px}
+.hjn-message{max-width:78%;padding:9px 12px;border:1px solid var(--hjn-line);font:400 10px/1.6 Arial,sans-serif}
+.hjn-message-a{align-self:flex-start;border-radius:2px 12px 12px 12px}
+.hjn-message-b{align-self:flex-end;border-color:var(--hjn-accent);border-radius:12px 2px 12px 12px}
+.hjn-audio{display:flex;align-items:center;gap:3px;min-width:150px;margin-top:6px;color:var(--hjn-accent)}
+.hjn-audio i{display:block;width:2px;height:7px;background:currentColor;opacity:.8}
+.hjn-audio i:nth-child(3n){height:16px}.hjn-audio i:nth-child(4n){height:11px}.hjn-audio i:nth-child(5n){height:20px}
+.hjn-voice .hjn-body{border-top:1px solid var(--hjn-line)}
+/* 09 — MIRROR CHECK: quiet focus before stage */
+.hjn-mirror{border-left:1px solid var(--hjn-line);border-right:1px solid var(--hjn-line);background:linear-gradient(90deg,transparent 48%,var(--hjn-soft) 50%,transparent 68%)}
+.hjn-mirror .hjn-head{text-align:center;padding-top:30px}
+.hjn-mirror .hjn-kicker{justify-content:center}
+.hjn-mirror .hjn-title{font-size:clamp(32px,5.4vw,48px)}
+.hjn-reflection{position:relative;width:115px;height:74px;margin:12px auto 17px;border:1px solid var(--hjn-accent);border-radius:58px 58px 5px 5px;opacity:.72}
+.hjn-reflection:before{content:"";position:absolute;left:50%;top:10px;width:32px;height:32px;border:1px solid var(--hjn-line);border-radius:50%;transform:translateX(-50%)}
+.hjn-reflection:after{content:"";position:absolute;left:50%;bottom:8px;width:65px;height:21px;border:1px solid var(--hjn-line);border-bottom:0;border-radius:50% 50% 0 0;transform:translateX(-50%)}
+.hjn-mirror .hjn-body{text-align:center;max-width:550px;margin:auto}
+.hjn-mirror .hjn-foot{justify-content:center}
+/* 10 — OFFSTAGE: quiet, personal editorial */
+.hjn-offstage{border:1px solid var(--hjn-line);background:linear-gradient(135deg,var(--hjn-soft),transparent 70%)}
+.hjn-offstage .hjn-head{padding-right:145px}
+.hjn-offstage .hjn-title{font-style:italic;font-size:clamp(30px,5vw,43px)}
+.hjn-headphones{position:absolute;right:32px;top:28px;width:78px;height:66px;border:3px solid var(--hjn-accent);border-bottom:0;border-radius:48px 48px 0 0;opacity:.75}
+.hjn-headphones:before,.hjn-headphones:after{content:"";position:absolute;bottom:-3px;width:12px;height:25px;border:1px solid var(--hjn-accent);border-radius:5px;background:var(--hjn-soft)}
+.hjn-headphones:before{left:-5px}.hjn-headphones:after{right:-5px}
+.hjn-offstage .hjn-body{border-top:1px solid var(--hjn-line)}
+@media(max-width:480px){.hjn-head{padding:19px 18px 12px}.hjn-body{padding:14px 18px 18px}.hjn-foot{padding:9px 18px 12px}.hjn-sound .hjn-head{padding-right:105px}.hjn-meter{right:13px;transform:scale(.78);transform-origin:right top}.hjn-count .hjn-head{padding-right:105px}.hjn-countnum{right:14px;transform:scale(.8);transform-origin:right top}.hjn-record .hjn-head{padding-right:94px}.hjn-recmark{right:14px;top:26px;letter-spacing:1px}.hjn-wave{margin-left:18px;margin-right:18px}.hjn-skyline{margin-left:18px;margin-right:18px}.hjn-roots .hjn-head{padding-left:105px}.hjn-field{left:15px;transform:scale(.85);transform-origin:left top}.hjn-chat{padding-left:18px;padding-right:18px}.hjn-offstage .hjn-head{padding-right:105px}.hjn-headphones{right:15px;transform:scale(.8);transform-origin:right top}}
+@media(prefers-reduced-motion:reduce){.hjn *, .hjn *:before,.hjn *:after{animation:none!important;transition:none!important}}
