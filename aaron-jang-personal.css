@@ -1,107 +1,149 @@
-/* AARON JANG — PERSONAL COLLECTION
-   Editorial monochrome · acoustic details · soft blue accent
-   Foroactivo · transparent layers · inherited group color */
-.ajn{--ajn-accent:var(--grupo-color,currentColor);--ajn-line:rgba(128,128,128,.32);--ajn-soft:rgba(128,128,128,.065);--ajn-faint:rgba(128,128,128,.13);box-sizing:border-box;position:relative;isolation:isolate;width:min(100%,660px);margin:20px auto;color:inherit;font:400 12px/1.9 Arial,Helvetica,sans-serif;overflow:hidden}
+/* AARON JANG — SIGNATURE PERSONAL COLLECTION
+   Monochrome editorial / acoustic noir / cold blue details
+   Transparent for Forumotion themes · group accent inherited · restrained motion */
+.ajn{--ajn-accent:var(--grupo-color,currentColor);--ajn-blue:#8fb8d3;--ajn-line:rgba(128,128,128,.34);--ajn-faint:rgba(128,128,128,.13);--ajn-soft:rgba(128,128,128,.055);box-sizing:border-box;position:relative;isolation:isolate;overflow:hidden;width:min(100%,680px);margin:22px auto;color:inherit;font:400 12px/1.85 Arial,Helvetica,sans-serif}
 .ajn *{box-sizing:border-box}
-.ajn-head{position:relative;padding:25px 28px 15px}
-.ajn-kicker{display:flex;align-items:center;gap:9px;margin:0 0 11px;color:var(--ajn-accent);font:700 8px/1.3 Arial,sans-serif;letter-spacing:2.1px;text-transform:uppercase}
-.ajn-kicker:before{content:"";display:block;width:18px;height:1px;background:currentColor}
-.ajn-title{margin:0;font:400 clamp(29px,5vw,44px)/1.05 Georgia,serif;letter-spacing:-1.2px}
-.ajn-deck{margin:8px 0 0;opacity:.68;font:italic 11px/1.55 Georgia,serif}
-.ajn-body{position:relative;padding:16px 28px 21px;font:400 12px/1.9 Arial,Helvetica,sans-serif}
+.ajn-head{position:relative;padding:26px 30px 16px}
+.ajn-kicker{display:flex;align-items:center;gap:9px;margin:0 0 12px;color:var(--ajn-blue);font:700 8px/1.3 Arial,sans-serif;letter-spacing:2.15px;text-transform:uppercase}
+.ajn-kicker:before{content:"";width:20px;height:1px;background:currentColor}
+.ajn-title{position:relative;margin:0;font:400 clamp(30px,5vw,47px)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-1.2px}
+.ajn-deck{margin:9px 0 0;opacity:.66;font:italic 11px/1.6 Georgia,serif}
+.ajn-body{position:relative;padding:17px 30px 22px;font:400 12px/1.9 Arial,Helvetica,sans-serif}
 .ajn-body p{margin:0 0 10px}.ajn-body p:last-child{margin-bottom:0}
-.ajn-body b,.ajn-body strong{color:var(--ajn-accent)}
-.ajn-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 28px 14px;border-top:1px solid var(--ajn-line);font:700 8px/1.4 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;opacity:.72}
-.ajn-index{white-space:nowrap;color:var(--ajn-accent)}
-.ajn-label{display:inline-block;padding:4px 8px;border:1px solid var(--ajn-line);color:var(--ajn-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase}
-/* 01 — THE QUIET SIDE: minimal portrait/editorial framing */
-.ajn-quiet{border:1px solid var(--ajn-line);background:linear-gradient(115deg,var(--ajn-soft),transparent 72%)}
-.ajn-quiet .ajn-head{padding-right:138px}
-.ajn-quiet .ajn-title{font-size:clamp(31px,5vw,46px)}
-.ajn-frame{position:absolute;right:29px;top:24px;width:84px;height:91px;border:1px solid var(--ajn-accent);opacity:.8}
-.ajn-frame:before{content:"";position:absolute;inset:7px 13px;border:1px solid var(--ajn-line);border-radius:42px 42px 3px 3px}
-.ajn-frame:after{content:"AJ";position:absolute;right:-9px;bottom:-10px;padding:2px 5px;background:var(--ajn-soft);font:700 15px/1 Georgia,serif;color:var(--ajn-accent);letter-spacing:-1px}
-.ajn-quiet .ajn-body{border-top:1px solid var(--ajn-line)}
-/* 02 — ACOUSTIC SESSIONS: guitar strings */
-.ajn-acoustic{border-left:2px solid var(--ajn-accent);background:linear-gradient(90deg,var(--ajn-soft),transparent 76%)}
-.ajn-acoustic .ajn-head{padding-right:145px}
-.ajn-acoustic .ajn-title{font-style:italic;font-size:clamp(30px,5vw,45px)}
-.ajn-guitar{position:absolute;right:27px;top:27px;width:105px;height:68px}
-.ajn-guitar:before{content:"";position:absolute;left:3px;top:12px;width:47px;height:48px;border:1px solid var(--ajn-accent);border-radius:48% 52% 45% 48%;transform:rotate(-17deg)}
-.ajn-guitar:after{content:"";position:absolute;left:42px;top:31px;width:64px;height:5px;border:1px solid var(--ajn-accent);border-left:0;border-right:0;transform:rotate(-17deg);background:repeating-linear-gradient(90deg,transparent 0 8px,var(--ajn-line) 8px 9px)}
-.ajn-soundhole{position:absolute;left:21px;top:29px;width:11px;height:11px;border:1px solid var(--ajn-accent);border-radius:50%;z-index:1}
-.ajn-acoustic .ajn-body{border-top:1px solid var(--ajn-line)}
-/* 03 — SIDE A: rotating record */
-.ajn-vinyl{border:1px solid var(--ajn-line);background:rgba(128,128,128,.035)}
-.ajn-vinyl .ajn-head{padding-right:132px}
-.ajn-vinyl .ajn-title{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-1.8px}
-.ajn-disc{position:absolute;right:26px;top:19px;width:91px;height:91px;border:1px solid var(--ajn-line);border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 5px,var(--ajn-faint) 6px 7px);animation:ajn-spin 20s linear infinite}
-.ajn-disc:before{content:"";position:absolute;inset:30px;border:1px solid var(--ajn-accent);border-radius:50%;background:var(--ajn-soft)}
-.ajn-disc:after{content:"AJ";position:absolute;inset:0;display:grid;place-items:center;font:700 10px/1 Arial,sans-serif;color:var(--ajn-accent);letter-spacing:1px}
+.ajn-body b,.ajn-body strong{color:var(--ajn-blue)}
+.ajn-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 30px 15px;border-top:1px solid var(--ajn-line);font:700 8px/1.4 Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;opacity:.72}
+.ajn-index{color:var(--ajn-blue);white-space:nowrap}
+.ajn-label{display:inline-block;padding:4px 8px;border:1px solid var(--ajn-line);color:var(--ajn-blue);font:700 8px/1 Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.ajn-rule{height:1px;background:var(--ajn-line);margin:0 30px}
+.ajn-blue-line{height:2px;width:54px;background:var(--ajn-blue);box-shadow:0 0 13px rgba(143,184,211,.4)}
+/* 01 / PORTRAIT — editorial cover, signature monogram and film lighting */
+.ajn-01{border:1px solid var(--ajn-line);background:linear-gradient(115deg,var(--ajn-soft),transparent 62%)}
+.ajn-01 .ajn-layout{display:grid;grid-template-columns:1fr 180px;min-height:235px}
+.ajn-01 .ajn-head{align-self:center;padding:30px 12px 27px 32px}
+.ajn-01 .ajn-title{font-size:clamp(37px,6vw,58px);letter-spacing:-2px}
+.ajn-01 .ajn-monogram{position:absolute;right:185px;bottom:5px;color:var(--ajn-faint);font:700 clamp(75px,12vw,132px)/.8 Arial,sans-serif;letter-spacing:-12px;pointer-events:none}
+.ajn-01 .ajn-portrait{position:relative;align-self:stretch;min-height:235px;margin:12px 12px 12px 0;overflow:hidden;border:1px solid var(--ajn-line);background:radial-gradient(ellipse at 50% 30%,rgba(220,225,230,.23),transparent 43%),linear-gradient(145deg,rgba(120,130,140,.2),transparent 58%)}
+.ajn-01 .ajn-portrait:before{content:"";position:absolute;z-index:1;left:50%;top:33px;width:68px;height:82px;transform:translateX(-50%);border-radius:48% 48% 44% 44%;background:linear-gradient(110deg,rgba(210,215,220,.52),rgba(70,75,82,.46));box-shadow:0 0 30px rgba(143,184,211,.12)}
+.ajn-01 .ajn-portrait:after{content:"";position:absolute;left:50%;bottom:-23px;width:148px;height:135px;transform:translateX(-50%);border-radius:52% 52% 0 0;background:linear-gradient(105deg,rgba(50,55,62,.7),rgba(180,185,190,.24),rgba(40,45,50,.7))}
+.ajn-01 .ajn-scan{position:absolute;z-index:2;left:0;right:0;top:-25%;height:28%;background:linear-gradient(transparent,rgba(143,184,211,.27),transparent);animation:ajn-scan 5s ease-in-out infinite}
+.ajn-01 .ajn-photo-caption{position:absolute;z-index:3;left:10px;bottom:9px;color:#e7edf1;font:700 7px/1.4 Arial,sans-serif;letter-spacing:1.7px;text-transform:uppercase}
+.ajn-01 .ajn-body{border-top:1px solid var(--ajn-line)}
+@keyframes ajn-scan{0%,15%{top:-30%;opacity:0}45%{opacity:.9}80%,100%{top:110%;opacity:0}}
+/* 02 / ACOUSTIC — illustrated guitar with moving strings */
+.ajn-02{border-left:2px solid var(--ajn-blue);background:linear-gradient(90deg,var(--ajn-soft),transparent 76%)}
+.ajn-02 .ajn-head{padding-right:190px;min-height:146px}
+.ajn-02 .ajn-title{font-style:italic;font-size:clamp(34px,5.5vw,52px)}
+.ajn-02 .ajn-instrument{position:absolute;right:22px;top:13px;width:165px;height:128px}
+.ajn-02 .ajn-gbody{position:absolute;left:4px;top:34px;width:72px;height:84px;border:1px solid var(--ajn-blue);border-radius:48% 53% 45% 46%;transform:rotate(-20deg);background:radial-gradient(circle at 52% 50%,transparent 0 10px,rgba(143,184,211,.16) 11px,transparent 13px)}
+.ajn-02 .ajn-gneck{position:absolute;left:61px;top:62px;width:102px;height:10px;border:1px solid var(--ajn-blue);transform:rotate(-20deg);transform-origin:left center;background:repeating-linear-gradient(90deg,transparent 0 12px,var(--ajn-line) 12px 13px)}
+.ajn-02 .ajn-ghead{position:absolute;right:0;top:32px;width:20px;height:16px;border:1px solid var(--ajn-blue);transform:rotate(-20deg);border-radius:3px}
+.ajn-02 .ajn-gstrings{position:absolute;left:45px;top:39px;width:112px;height:75px;transform:rotate(-20deg);background:repeating-linear-gradient(0deg,transparent 0 7px,rgba(190,205,215,.72) 7px 7.7px);animation:ajn-strings 1.2s ease-in-out infinite alternate}
+.ajn-02 .ajn-body{border-top:1px solid var(--ajn-line)}
+@keyframes ajn-strings{to{transform:rotate(-20deg) translateX(1px);opacity:.55}}
+/* 03 / VINYL — large rotating LP, label and grooves */
+.ajn-03{border:1px solid var(--ajn-line);background:linear-gradient(125deg,var(--ajn-soft),transparent 72%)}
+.ajn-03 .ajn-layout{display:grid;grid-template-columns:1fr 185px;align-items:center;min-height:220px}
+.ajn-03 .ajn-head{padding:28px 0 28px 30px}
+.ajn-03 .ajn-title{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-2px}
+.ajn-03 .ajn-record{position:relative;width:160px;height:160px;margin:0 auto;border:1px solid rgba(190,200,210,.25);border-radius:50%;background:repeating-radial-gradient(circle,rgba(190,200,210,.10) 0 1px,rgba(10,12,16,.06) 2px 5px);box-shadow:0 9px 25px rgba(0,0,0,.16);animation:ajn-spin 18s linear infinite}
+.ajn-03 .ajn-record:before{content:"";position:absolute;inset:52px;border:1px solid var(--ajn-blue);border-radius:50%;background:radial-gradient(circle,var(--ajn-blue) 0 2px,rgba(143,184,211,.12) 3px 30px,transparent 31px)}
+.ajn-03 .ajn-record:after{content:"AJ";position:absolute;inset:0;display:grid;place-items:center;color:var(--ajn-blue);font:700 17px/1 Arial,sans-serif;letter-spacing:1px}
+.ajn-03 .ajn-body{border-top:1px solid var(--ajn-line)}
 @keyframes ajn-spin{to{transform:rotate(360deg)}}
-.ajn-track{display:flex;align-items:center;gap:11px;margin:0 28px 16px;padding:9px 0;border-top:1px solid var(--ajn-line);border-bottom:1px solid var(--ajn-line);font:700 8px/1.4 Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase}
-.ajn-track i{display:block;width:2px;height:14px;background:var(--ajn-accent);box-shadow:5px 3px 0 var(--ajn-accent),10px -3px 0 var(--ajn-accent),15px 2px 0 var(--ajn-accent);margin-right:13px}
-.ajn-vinyl .ajn-body{padding-top:0}
-/* 04 — BETWEEN THE LINES: book page and annotations */
-.ajn-lines{border:1px solid var(--ajn-line);background:linear-gradient(135deg,var(--ajn-soft),transparent 72%)}
-.ajn-lines .ajn-head{padding-left:126px;min-height:120px}
-.ajn-lines .ajn-title{font-size:clamp(29px,4.8vw,42px)}
-.ajn-book{position:absolute;left:28px;top:23px;width:75px;height:83px;border:1px solid var(--ajn-accent);border-left:5px double var(--ajn-accent);transform:rotate(-5deg);background:repeating-linear-gradient(0deg,transparent 0 11px,var(--ajn-line) 11px 12px)}
-.ajn-book:after{content:"";position:absolute;right:9px;top:17px;width:22px;height:1px;background:var(--ajn-accent);box-shadow:0 12px 0 var(--ajn-line),0 24px 0 var(--ajn-line)}
-.ajn-lines .ajn-body{border-top:1px solid var(--ajn-line)}
-/* 05 — SESSION 02: red recording lamp and waveform */
-.ajn-studio{border:1px solid var(--ajn-line);background:linear-gradient(125deg,var(--ajn-soft),transparent 74%)}
-.ajn-studio .ajn-head{padding-right:125px}
-.ajn-studio .ajn-title{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-1.6px}
-.ajn-rec{position:absolute;right:30px;top:31px;display:flex;align-items:center;gap:8px;color:var(--ajn-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:1.6px}
-.ajn-rec i{display:block;width:8px;height:8px;border-radius:50%;background:var(--ajn-accent);box-shadow:0 0 0 4px var(--ajn-faint);animation:ajn-rec 1.7s ease-in-out infinite}
-@keyframes ajn-rec{50%{opacity:.3;box-shadow:0 0 0 8px transparent}}
-.ajn-wave{display:flex;align-items:center;gap:3px;height:34px;margin:0 28px 16px;padding:0 10px;border-top:1px solid var(--ajn-line);border-bottom:1px solid var(--ajn-line)}
-.ajn-wave i{display:block;width:2px;height:8px;background:var(--ajn-accent);opacity:.75}
-.ajn-wave i:nth-child(3n){height:21px}.ajn-wave i:nth-child(4n){height:14px}.ajn-wave i:nth-child(5n){height:26px}
-.ajn-studio .ajn-body{padding-top:0}
-/* 06 — CONTACT SHEET: visual/editorial eye */
-.ajn-contact{border:1px solid var(--ajn-line);background:rgba(128,128,128,.025)}
-.ajn-contact .ajn-title{font-size:clamp(30px,5vw,43px)}
-.ajn-shots{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:0 28px 16px}
-.ajn-shot{position:relative;display:block;height:64px;border:1px solid var(--ajn-line);background:linear-gradient(145deg,var(--ajn-faint),transparent 70%)}
-.ajn-shot:before{content:"";position:absolute;left:50%;top:9px;width:23px;height:23px;border:1px solid var(--ajn-accent);border-radius:50%;transform:translateX(-50%)}
-.ajn-shot:after{content:"";position:absolute;left:50%;bottom:7px;width:39px;height:18px;border:1px solid var(--ajn-line);border-bottom:0;border-radius:25px 25px 0 0;transform:translateX(-50%)}
-.ajn-shot:nth-child(2){transform:translateY(7px)}.ajn-shot:nth-child(3){transform:translateY(2px)}.ajn-shot:nth-child(4){transform:translateY(9px)}
-.ajn-contact .ajn-body{border-top:1px solid var(--ajn-line)}
-/* 07 — BLUE HOUR: city reflections */
-.ajn-blue{border-left:1px solid var(--ajn-line);border-right:1px solid var(--ajn-line);background:linear-gradient(180deg,var(--ajn-soft),transparent 66%)}
-.ajn-blue .ajn-head{padding-bottom:12px}
-.ajn-blue .ajn-title{font-size:clamp(31px,5vw,45px)}
-.ajn-city{position:relative;height:76px;display:flex;align-items:flex-end;justify-content:space-around;gap:6px;margin:0 28px 15px;padding:0 8px;border-bottom:1px solid var(--ajn-accent)}
-.ajn-tower{display:block;width:10%;border:1px solid var(--ajn-line);border-bottom:0;background:repeating-linear-gradient(0deg,transparent 0 8px,var(--ajn-faint) 8px 10px)}
-.ajn-tower:nth-child(1){height:31px}.ajn-tower:nth-child(2){height:52px}.ajn-tower:nth-child(3){height:43px}.ajn-tower:nth-child(4){height:67px}.ajn-tower:nth-child(5){height:36px}.ajn-tower:nth-child(6){height:55px}.ajn-tower:nth-child(7){height:28px}
-.ajn-blue .ajn-body{border-top:1px solid var(--ajn-line)}
-/* 08 — A LITTLE CHECK-IN: attentive private messages */
-.ajn-chatbox{border:1px solid var(--ajn-line);background:rgba(128,128,128,.03)}
-.ajn-chatbox .ajn-title{font-family:Arial,sans-serif;font-weight:700;letter-spacing:-1px}
-.ajn-messages{display:flex;flex-direction:column;gap:8px;padding:0 28px 17px}
-.ajn-msg{max-width:78%;padding:9px 12px;border:1px solid var(--ajn-line);font:400 10px/1.6 Arial,sans-serif}
-.ajn-msg-a{align-self:flex-start;border-radius:2px 12px 12px 12px}
-.ajn-msg-b{align-self:flex-end;border-color:var(--ajn-accent);border-radius:12px 2px 12px 12px}
-.ajn-chatbox .ajn-body{border-top:1px solid var(--ajn-line)}
-/* 09 — THROUGH THE GLASS: glasses-inspired geometry */
-.ajn-glass{border:1px solid var(--ajn-line);background:linear-gradient(110deg,var(--ajn-soft),transparent 75%)}
-.ajn-glass .ajn-head{padding-right:145px}
-.ajn-glass .ajn-title{font-size:clamp(29px,5vw,42px)}
-.ajn-specs{position:absolute;right:29px;top:30px;display:flex;align-items:center;gap:4px;width:95px;height:42px}
-.ajn-lens{display:block;width:39px;height:31px;border:1px solid var(--ajn-accent);border-radius:7px 7px 13px 13px}
-.ajn-bridge{display:block;width:12px;height:1px;background:var(--ajn-accent)}
-.ajn-glass .ajn-body{border-top:1px solid var(--ajn-line)}
-/* 10 — AFTER THE LAST NOTE: intimate late-night acoustic close */
-.ajn-after{border:1px solid var(--ajn-line);background:radial-gradient(ellipse at 50% 0%,var(--ajn-soft),transparent 68%)}
-.ajn-after .ajn-head{text-align:center;padding-top:30px}
-.ajn-after .ajn-kicker{justify-content:center}
-.ajn-after .ajn-title{font-style:italic;font-size:clamp(32px,5.5vw,48px)}
-.ajn-lastnote{position:relative;width:86px;height:86px;margin:14px auto 17px;border:1px solid var(--ajn-accent);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ajn-accent);font:italic 24px/1 Georgia,serif}
-.ajn-lastnote:before,.ajn-lastnote:after{content:"";position:absolute;inset:7px;border:1px solid var(--ajn-line);border-radius:50%}
-.ajn-lastnote:after{inset:-7px;border-style:dashed;animation:ajn-spin 22s linear infinite}
-.ajn-after .ajn-body{text-align:center;max-width:560px;margin:auto}
-.ajn-after .ajn-foot{justify-content:center}
-@media(max-width:480px){.ajn-head{padding:19px 18px 12px}.ajn-body{padding:14px 18px 18px}.ajn-foot{padding:9px 18px 12px}.ajn-quiet .ajn-head{padding-right:105px}.ajn-frame{right:13px;transform:scale(.82);transform-origin:right top}.ajn-acoustic .ajn-head{padding-right:108px}.ajn-guitar{right:12px;transform:scale(.8);transform-origin:right top}.ajn-vinyl .ajn-head{padding-right:104px}.ajn-disc{right:12px;transform:scale(.82);transform-origin:right top}.ajn-track{margin-left:18px;margin-right:18px}.ajn-lines .ajn-head{padding-left:105px}.ajn-book{left:16px;transform:scale(.86) rotate(-5deg);transform-origin:left top}.ajn-studio .ajn-head{padding-right:94px}.ajn-rec{right:13px;top:25px;letter-spacing:1px}.ajn-wave{margin-left:18px;margin-right:18px}.ajn-shots{margin-left:18px;margin-right:18px}.ajn-city{margin-left:18px;margin-right:18px}.ajn-messages{padding-left:18px;padding-right:18px}.ajn-glass .ajn-head{padding-right:105px}.ajn-specs{right:12px;transform:scale(.82);transform-origin:right top}}
+/* 04 / MUSIC PAPER — real staff lines, notation and ink pen */
+.ajn-04{border:1px solid var(--ajn-line);background:linear-gradient(110deg,var(--ajn-soft),transparent 70%)}
+.ajn-04 .ajn-head{padding-bottom:12px}
+.ajn-04 .ajn-score{position:relative;height:94px;margin:8px 30px 18px;border-top:1px solid var(--ajn-line);border-bottom:1px solid var(--ajn-line);background:repeating-linear-gradient(0deg,transparent 0 17px,var(--ajn-line) 17px 18px)}
+.ajn-04 .ajn-clef{position:absolute;left:10px;top:-9px;color:var(--ajn-blue);font:400 82px/1 Georgia,serif}
+.ajn-04 .ajn-note{position:absolute;color:var(--ajn-blue);font:400 28px/1 Georgia,serif;animation:ajn-note 3.4s ease-in-out infinite}
+.ajn-04 .ajn-note:nth-child(2){left:38%;top:17px}.ajn-04 .ajn-note:nth-child(3){left:57%;top:35px;animation-delay:.8s}.ajn-04 .ajn-note:nth-child(4){left:77%;top:8px;animation-delay:1.5s}
+.ajn-04 .ajn-pen{position:absolute;right:5px;bottom:7px;width:100px;height:3px;background:linear-gradient(90deg,var(--ajn-blue),rgba(143,184,211,.12));transform:rotate(-13deg);transform-origin:right center}
+@keyframes ajn-note{0%,100%{transform:translateY(0);opacity:.65}50%{transform:translateY(-5px);opacity:1}}
+.ajn-04 .ajn-body{padding-top:0}
+/* 05 / MIXING DESK — sliders, knobs and moving VU levels */
+.ajn-05{border:1px solid var(--ajn-line);background:linear-gradient(120deg,var(--ajn-soft),transparent)}
+.ajn-05 .ajn-head{padding-bottom:12px}
+.ajn-05 .ajn-console{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:0 30px 18px;padding:12px 12px 10px;border:1px solid var(--ajn-line);background:rgba(100,110,120,.06)}
+.ajn-05 .ajn-channel{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.ajn-05 .ajn-knob{width:16px;height:16px;border:1px solid var(--ajn-blue);border-radius:50%;background:conic-gradient(from 210deg,transparent 0 65%,var(--ajn-blue) 66% 72%,transparent 73%);box-shadow:inset 0 0 0 4px var(--ajn-soft)}
+.ajn-05 .ajn-slider{position:relative;width:4px;height:43px;background:var(--ajn-line);border-radius:3px}
+.ajn-05 .ajn-slider:after{content:"";position:absolute;left:-4px;top:var(--fader,17px);width:12px;height:6px;border:1px solid var(--ajn-blue);background:var(--ajn-soft);border-radius:2px}
+.ajn-05 .ajn-led{display:block;width:100%;height:17px;background:repeating-linear-gradient(0deg,transparent 0 3px,var(--ajn-blue) 3px 5px);opacity:.6;animation:ajn-led 1.8s ease-in-out infinite alternate}
+.ajn-05 .ajn-channel:nth-child(2n) .ajn-led{animation-delay:.4s}.ajn-05 .ajn-channel:nth-child(3n) .ajn-led{animation-delay:.9s}
+.ajn-05 .ajn-body{border-top:1px solid var(--ajn-line)}
+@keyframes ajn-led{to{opacity:.18;transform:scaleY(.55);transform-origin:bottom}}
+/* 06 / CONTACT PRINTS — analogue photo strip and camera flash */
+.ajn-06{border:1px solid var(--ajn-line);background:linear-gradient(135deg,var(--ajn-soft),transparent 76%)}
+.ajn-06 .ajn-head{padding-bottom:13px}
+.ajn-06 .ajn-film{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 30px 19px;padding:10px;background:rgba(20,22,25,.08);border-top:1px dashed var(--ajn-line);border-bottom:1px dashed var(--ajn-line)}
+.ajn-06 .ajn-frame{position:relative;height:102px;overflow:hidden;border:5px solid rgba(210,215,220,.55);background:radial-gradient(ellipse at 50% 26%,rgba(220,225,230,.48),transparent 30%),linear-gradient(135deg,rgba(80,88,96,.35),rgba(20,22,26,.65))}
+.ajn-06 .ajn-frame:before{content:"";position:absolute;left:50%;top:22px;width:28px;height:33px;transform:translateX(-50%);border-radius:50%;background:rgba(220,225,230,.36)}
+.ajn-06 .ajn-frame:after{content:"";position:absolute;left:50%;bottom:-20px;width:65px;height:61px;transform:translateX(-50%);border-radius:50% 50% 0 0;background:rgba(10,12,16,.52)}
+.ajn-06 .ajn-frame:nth-child(2){transform:translateY(7px);animation:ajn-flash 4.6s ease-in-out infinite}
+.ajn-06 .ajn-frame:nth-child(3){transform:translateY(-3px)}
+.ajn-06 .ajn-filmcode{display:flex;justify-content:space-between;margin:-10px 30px 15px;color:var(--ajn-blue);font:700 7px/1.4 Arial,sans-serif;letter-spacing:1.6px}
+.ajn-06 .ajn-body{border-top:1px solid var(--ajn-line)}
+@keyframes ajn-flash{0%,74%,100%{filter:brightness(1)}78%{filter:brightness(1.85)}82%{filter:brightness(1)}}
+/* 07 / GLASSES & JOURNAL — a personal desk, glasses shine */
+.ajn-07{border-left:2px solid var(--ajn-blue);background:linear-gradient(90deg,var(--ajn-soft),transparent 78%)}
+.ajn-07 .ajn-head{padding-right:170px;min-height:137px}
+.ajn-07 .ajn-glasses{position:absolute;right:27px;top:25px;display:flex;align-items:center;gap:3px;width:132px;height:54px;transform:rotate(-8deg)}
+.ajn-07 .ajn-lens{width:52px;height:36px;border:2px solid var(--ajn-blue);border-radius:8px 8px 17px 17px;box-shadow:0 0 10px rgba(143,184,211,.1)}
+.ajn-07 .ajn-bridge{width:17px;height:2px;background:var(--ajn-blue)}
+.ajn-07 .ajn-lens:after{content:"";display:block;width:19px;height:1px;margin:8px;background:rgba(220,230,238,.5);transform:rotate(-30deg);animation:ajn-glint 4s ease-in-out infinite}
+.ajn-07 .ajn-desk{display:flex;align-items:center;gap:8px;margin:0 30px 18px;padding:10px 0;border-top:1px solid var(--ajn-line);border-bottom:1px solid var(--ajn-line);font:700 8px/1.4 Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase}
+.ajn-07 .ajn-desk:before{content:"";width:27px;height:34px;border:1px solid var(--ajn-blue);background:repeating-linear-gradient(0deg,transparent 0 6px,var(--ajn-line) 6px 7px);transform:rotate(-5deg)}
+.ajn-07 .ajn-body{padding-top:0}
+@keyframes ajn-glint{0%,72%,100%{opacity:0}80%{opacity:1}88%{opacity:0}}
+/* 08 / HEADPHONES — signature over-ear silhouette and sound bars */
+.ajn-08{border:1px solid var(--ajn-line);background:linear-gradient(115deg,var(--ajn-soft),transparent 75%)}
+.ajn-08 .ajn-layout{display:grid;grid-template-columns:155px 1fr;align-items:center;min-height:176px}
+.ajn-08 .ajn-headphone-art{position:relative;width:118px;height:124px;margin:13px auto}
+.ajn-08 .ajn-headphone-art:before{content:"";position:absolute;left:17px;top:3px;width:80px;height:92px;border:7px solid var(--ajn-blue);border-bottom:0;border-radius:50px 50px 0 0;opacity:.8}
+.ajn-08 .ajn-ear{position:absolute;top:66px;width:24px;height:41px;border:2px solid var(--ajn-blue);border-radius:8px;background:var(--ajn-soft)}
+.ajn-08 .ajn-ear:first-child{left:5px}.ajn-08 .ajn-ear:last-child{right:5px}
+.ajn-08 .ajn-discsmall{position:absolute;left:48px;top:43px;width:23px;height:23px;border:1px solid var(--ajn-line);border-radius:50%;background:radial-gradient(circle,var(--ajn-blue) 0 2px,transparent 3px)}
+.ajn-08 .ajn-head{padding-left:0}
+.ajn-08 .ajn-title{font-size:clamp(28px,4.4vw,42px)}
+.ajn-08 .ajn-eq{display:flex;align-items:center;gap:4px;height:31px;margin-top:12px}
+.ajn-08 .ajn-eq i{display:block;width:3px;height:8px;background:var(--ajn-blue);animation:ajn-eq .85s ease-in-out infinite alternate}
+.ajn-08 .ajn-eq i:nth-child(2n){animation-delay:.2s}.ajn-08 .ajn-eq i:nth-child(3n){animation-delay:.4s}
+.ajn-08 .ajn-body{border-top:1px solid var(--ajn-line)}
+@keyframes ajn-eq{to{height:25px;opacity:.4}}
+/* 09 / INK — floral tattoo flash, fine-line ornamental mark */
+.ajn-09{border:1px solid var(--ajn-line);background:linear-gradient(145deg,var(--ajn-soft),transparent 70%)}
+.ajn-09 .ajn-layout{display:grid;grid-template-columns:1fr 170px;align-items:center;min-height:190px}
+.ajn-09 .ajn-head{padding:27px 0 27px 30px}
+.ajn-09 .ajn-title{font-size:clamp(31px,5vw,46px)}
+.ajn-09 .ajn-ink{position:relative;width:139px;height:145px;margin:0 auto;border:1px solid var(--ajn-line);border-radius:46% 46% 4px 4px;overflow:hidden;background:repeating-linear-gradient(0deg,transparent 0 7px,rgba(143,184,211,.055) 7px 8px)}
+.ajn-09 .ajn-flower{position:absolute;left:50%;top:43px;width:48px;height:48px;transform:translateX(-50%);border:1px solid var(--ajn-blue);border-radius:50%;animation:ajn-bloom 5s ease-in-out infinite}
+.ajn-09 .ajn-flower:before{content:"";position:absolute;inset:7px;border:1px solid var(--ajn-blue);border-radius:50%;box-shadow:0 -16px 0 -12px var(--ajn-blue),0 16px 0 -12px var(--ajn-blue),16px 0 0 -12px var(--ajn-blue),-16px 0 0 -12px var(--ajn-blue)}
+.ajn-09 .ajn-flower:after{content:"✿";position:absolute;inset:0;display:grid;place-items:center;color:var(--ajn-blue);font:24px/1 Georgia,serif}
+.ajn-09 .ajn-vine{position:absolute;left:50%;top:82px;width:1px;height:54px;background:var(--ajn-blue);transform:rotate(14deg)}
+.ajn-09 .ajn-vine:before,.ajn-09 .ajn-vine:after{content:"";position:absolute;width:15px;height:8px;border:1px solid var(--ajn-blue);border-radius:100% 0 100% 0}
+.ajn-09 .ajn-vine:before{top:9px;left:-14px;transform:rotate(24deg)}.ajn-09 .ajn-vine:after{top:26px;left:1px;transform:rotate(205deg)}
+.ajn-09 .ajn-body{border-top:1px solid var(--ajn-line)}
+@keyframes ajn-bloom{0%,100%{transform:translateX(-50%) scale(.96)}50%{transform:translateX(-50%) scale(1.06)}}
+/* 10 / LAST LIGHT — microphone, stage beam and acoustic mood */
+.ajn-10{border:1px solid var(--ajn-line);background:radial-gradient(ellipse at 75% 0%,rgba(143,184,211,.12),transparent 53%),linear-gradient(135deg,var(--ajn-soft),transparent 70%)}
+.ajn-10 .ajn-head{padding-right:150px}
+.ajn-10 .ajn-title{font-style:italic;font-size:clamp(31px,5vw,46px)}
+.ajn-10 .ajn-mic{position:absolute;right:37px;top:20px;width:42px;height:98px}
+.ajn-10 .ajn-mic:before{content:"";position:absolute;left:8px;top:0;width:26px;height:42px;border:2px solid var(--ajn-blue);border-radius:16px;background:repeating-linear-gradient(0deg,transparent 0 4px,var(--ajn-line) 4px 5px)}
+.ajn-10 .ajn-mic:after{content:"";position:absolute;left:20px;top:41px;width:2px;height:46px;background:var(--ajn-blue);box-shadow:-12px 0 0 -0.4px var(--ajn-blue),12px 0 0 -0.4px var(--ajn-blue)}
+.ajn-10 .ajn-micbase{position:absolute;right:19px;top:103px;width:79px;height:1px;background:var(--ajn-blue)}
+.ajn-10 .ajn-spotlight{position:absolute;right:-65px;top:-20px;width:180px;height:180px;background:conic-gradient(from 225deg at 50% 0%,transparent 0 33%,rgba(143,184,211,.10) 38%,transparent 48%);animation:ajn-light 6s ease-in-out infinite alternate;pointer-events:none}
+.ajn-10 .ajn-body{border-top:1px solid var(--ajn-line)}
+@keyframes ajn-light{to{transform:rotate(10deg);opacity:.45}}
+@media(max-width:500px){
+ .ajn-head{padding:20px 18px 13px}.ajn-body{padding:14px 18px 18px}.ajn-foot{padding:9px 18px 12px}
+ .ajn-01 .ajn-layout{grid-template-columns:1fr 118px;min-height:210px}.ajn-01 .ajn-head{padding:24px 5px 22px 18px}.ajn-01 .ajn-portrait{min-height:190px;margin:10px 10px 10px 0}.ajn-01 .ajn-portrait:before{top:28px;width:55px;height:66px}.ajn-01 .ajn-portrait:after{width:118px}
+ .ajn-02 .ajn-head{padding-right:124px}.ajn-02 .ajn-instrument{right:2px;transform:scale(.78);transform-origin:right top}
+ .ajn-03 .ajn-layout{grid-template-columns:1fr 132px;min-height:190px}.ajn-03 .ajn-head{padding:22px 0 22px 18px}.ajn-03 .ajn-record{width:122px;height:122px}.ajn-03 .ajn-record:before{inset:39px}
+ .ajn-04 .ajn-score,.ajn-05 .ajn-console,.ajn-06 .ajn-film{margin-left:18px;margin-right:18px}.ajn-06 .ajn-frame{height:80px}.ajn-06 .ajn-filmcode{margin-left:18px;margin-right:18px}
+ .ajn-07 .ajn-head{padding-right:120px}.ajn-07 .ajn-glasses{right:7px;transform:scale(.78) rotate(-8deg);transform-origin:right top}.ajn-07 .ajn-desk{margin-left:18px;margin-right:18px}
+ .ajn-08 .ajn-layout{grid-template-columns:112px 1fr}.ajn-08 .ajn-head{padding-right:12px}.ajn-08 .ajn-headphone-art{transform:scale(.82);transform-origin:center}
+ .ajn-09 .ajn-layout{grid-template-columns:1fr 125px}.ajn-09 .ajn-head{padding-left:18px}.ajn-09 .ajn-ink{transform:scale(.86);transform-origin:center}
+ .ajn-10 .ajn-head{padding-right:110px}.ajn-10 .ajn-mic{right:18px;transform:scale(.85);transform-origin:right top}.ajn-10 .ajn-micbase{right:9px}
+}
 @media(prefers-reduced-motion:reduce){.ajn *, .ajn *:before,.ajn *:after{animation:none!important;transition:none!important}}
