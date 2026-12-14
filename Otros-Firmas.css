@@ -78,3 +78,17 @@
 @keyframes cs-drift{0%,100%{background-position:0 0}50%{background-position:100% 100%}}
 @media(max-width:460px){.curtain-signature{grid-template-columns:40% 1fr;min-height:155px}.curtain-signature .cs-photo,.curtain-signature .cs-photo img{min-height:155px}.curtain-signature .cs-copy{padding:12px}.curtain-signature .cs-name{font-size:25px}.cs53,.cs56,.cs59{min-height:180px}.cs53 .cs-photo,.cs53 .cs-photo img,.cs56 .cs-photo,.cs56 .cs-photo img,.cs59 .cs-photo,.cs59 .cs-photo img{min-height:180px}}
 @media(prefers-reduced-motion:reduce){.curtain-signature,.curtain-signature *,.curtain-signature:before,.curtain-signature:after{animation:none!important;transition:none!important}}
+
+
+/* CS58 PERSONAL SIZE OVERRIDE · 400px signature without curtain */
+.curtain-signature.cs58{width:min(400px,100%);max-width:400px;min-height:0;aspect-ratio:2.1/1;grid-template-columns:44% 1fr;overflow:hidden;border-radius:4px 4px 42px 4px}
+.curtain-signature.cs58 .cs-photo{grid-column:1;grid-row:1;min-height:0;height:100%;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+.curtain-signature.cs58 .cs-photo img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:center}
+.curtain-signature.cs58 .cs-curtain{display:none!important}
+.curtain-signature.cs58 .cs-copy{grid-column:2;grid-row:1;padding:12px 15px;align-self:center}
+.curtain-signature.cs58 .cs-name{font-size:clamp(21px,6vw,29px);line-height:1.05}
+.curtain-signature.cs58 .cs-phrase{white-space:pre-line;font-size:12px;line-height:1.45}
+.curtain-signature.cs58 .cs-photo:after{background:linear-gradient(115deg,transparent 25%,#ffffff55 48%,transparent 70%);transform:translateX(-130%);transition:transform 1s ease}
+.curtain-signature.cs58:hover .cs-photo:after{transform:translateX(130%)}
+.curtain-signature.cs58:hover .cs-photo img{transform:scale(1.09);filter:saturate(1.25) contrast(1.05)}
+@media(max-width:420px){.curtain-signature.cs58{width:100%;aspect-ratio:2.1/1}.curtain-signature.cs58 .cs-copy{padding:8px 10px}.curtain-signature.cs58 .cs-kicker{font-size:7px;letter-spacing:1px}.curtain-signature.cs58 .cs-name{font-size:clamp(18px,6vw,24px)}.curtain-signature.cs58 .cs-phrase{font-size:11px}}
