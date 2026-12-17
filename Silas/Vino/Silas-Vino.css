@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Italianno&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Prata&display=swap');
+
+.svw{--sv-accent:var(--grupo-color,#792c3d);--sv-gold:#b59a68;--sv-ink:currentColor;--sv-muted:color-mix(in srgb,currentColor 65%,transparent);--sv-line:color-mix(in srgb,currentColor 22%,transparent);--sv-wash:color-mix(in srgb,var(--sv-accent) 8%,transparent);width:min(100%,740px);margin:30px auto;position:relative;isolation:isolate;overflow:hidden;box-sizing:border-box;color:inherit;font:400 13px/1.9 'DM Sans',sans-serif}.svw *{box-sizing:border-box}.svw p{margin:0 0 13px}.svw .sv-kicker{font:500 8px 'DM Mono',monospace;letter-spacing:2.4px;text-transform:uppercase;color:var(--sv-accent)}.svw .sv-title{font:500 clamp(34px,6vw,62px)/.98 'Playfair Display',serif;margin:10px 0}.svw .sv-subtitle{font:italic 17px/1.35 'Cormorant Garamond',serif;color:var(--sv-muted)}.svw .sv-copy{font:400 13px/2 'DM Sans',sans-serif;text-align:justify}.svw .sv-sign{font:500 9px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase}.svw .sv-sign b{color:var(--sv-accent);font-weight:500}.svw .sv-rule{height:1px;background:var(--sv-line)}
+
+/* 01 · GRAND CRU — etiqueta editorial, papel marfil y filetes de oro */
+.sv01{padding:13px;background:var(--sv-wash);border:1px solid var(--sv-gold)}
+.sv01 .sv-label{position:relative;padding:36px 42px 30px;border:1px solid var(--sv-gold);outline:1px solid color-mix(in srgb,var(--sv-gold) 45%,transparent);outline-offset:5px;background:linear-gradient(135deg,color-mix(in srgb,var(--sv-accent) 5%,transparent),transparent 42%)}
+.sv01 .sv-top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:13px;border-bottom:1px solid var(--sv-gold)}
+.sv01 .sv-edition{font:8px 'DM Mono';letter-spacing:1.6px;text-transform:uppercase;color:var(--sv-muted)}
+.sv01 .sv-seal{width:66px;height:66px;flex:0 0 66px;border:1px double var(--sv-gold);border-radius:50%;display:grid;place-items:center;color:var(--sv-accent);font:italic 28px 'Cormorant Garamond';box-shadow:inset 0 0 0 5px var(--sv-wash)}
+.sv01 .sv-head{text-align:center;padding:29px 10px 25px}
+.sv01 .sv-title{font:400 clamp(43px,8vw,78px)/.88 'Prata',serif;letter-spacing:-1.5px;text-transform:uppercase;color:var(--sv-accent)}
+.sv01 .sv-subtitle{margin-top:13px;letter-spacing:1px}
+.sv01 .sv-origin{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:19px;color:var(--sv-gold);font:8px 'DM Mono';letter-spacing:2px;text-transform:uppercase}
+.sv01 .sv-origin:before,.sv01 .sv-origin:after{content:"";height:1px;width:42px;background:var(--sv-gold)}
+.sv01 .sv-body{padding:24px 5px 20px;border-top:1px solid var(--sv-gold);border-bottom:1px solid var(--sv-gold)}
+.sv01 .sv-copy:first-letter{float:left;padding:7px 10px 0 0;font:500 62px/.72 'Cormorant Garamond';color:var(--sv-accent)}
+.sv01 .sv-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;padding-top:17px}
+.sv01 .sv-vintage{font:italic 17px 'Cormorant Garamond';color:var(--sv-gold)}
+
+/* 02 · CAVE NOIRE — cava oscura, sello central y composición vertical */
+.sv02{background:#171311;color:#eee5d8;border:1px solid #806b4d;padding:14px;box-shadow:0 14px 38px #0002}
+.sv02 .sv-cellar{position:relative;min-height:440px;padding:34px 38px;border:1px solid #806b4d;background:radial-gradient(ellipse at 50% 35%,#56313a 0%,#281b1c 43%,#171311 78%);overflow:hidden}
+.sv02 .sv-cellar:before,.sv02 .sv-cellar:after{content:"";position:absolute;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#a98b59,transparent);opacity:.7}
+.sv02 .sv-cellar:before{left:18px}.sv02 .sv-cellar:after{right:18px}
+.sv02 .sv-head{text-align:center;position:relative;z-index:1}
+.sv02 .sv-kicker{color:#c8ad7d}
+.sv02 .sv-emblem{width:138px;height:138px;margin:12px auto 22px;border:1px solid #b59a68;border-radius:50%;display:grid;place-items:center;position:relative;color:#d4bd91}
+.sv02 .sv-emblem:before{content:"";position:absolute;inset:9px;border:1px dashed #b59a68;border-radius:50%}
+.sv02 .sv-emblem:after{content:"";position:absolute;inset:-8px;border:1px solid #b59a68;border-radius:50%;opacity:.35}
+.sv02 .sv-emblem span{font:italic 62px 'Cormorant Garamond'}
+.sv02 .sv-title{font:400 clamp(42px,7vw,68px)/.9 'Prata',serif;color:#f0dfc4;letter-spacing:1px}
+.sv02 .sv-subtitle{color:#c8b9a6;margin-top:13px}
+.sv02 .sv-divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:23px 0;color:#b59a68;font:9px 'DM Mono';letter-spacing:2px}
+.sv02 .sv-divider:before,.sv02 .sv-divider:after{content:"";height:1px;max-width:110px;flex:1;background:#806b4d}
+.sv02 .sv-copy{position:relative;z-index:1;padding:22px 5px 25px;color:#e0d6c9;border-top:1px solid #806b4d;border-bottom:1px solid #806b4d}
+.sv02 .sv-sign{display:flex;justify-content:space-between;color:#c8ad7d;padding-top:18px}
+.sv02 .sv-sign b{color:#f0dfc4}
+.sv02 .sv-note{position:absolute;right:29px;top:35px;writing-mode:vertical-rl;font:8px 'DM Mono';letter-spacing:3px;color:#b59a68;opacity:.75}
+
+/* 03 · DEGUSTATION — ficha técnica refinada, notas, estructura y cuerpo */
+.sv03{padding:26px;background:var(--sv-wash);border:1px solid var(--sv-line)}
+.sv03 .sv-header{display:grid;grid-template-columns:1fr 115px;gap:20px;align-items:center;padding-bottom:22px;border-bottom:3px double var(--sv-accent)}
+.sv03 .sv-title{font:500 clamp(36px,6vw,55px)/.92 'Playfair Display';}
+.sv03 .sv-vintage{width:106px;height:106px;border-radius:50%;border:1px solid var(--sv-gold);outline:1px solid var(--sv-line);outline-offset:5px;display:grid;place-items:center;text-align:center;color:var(--sv-accent);font:italic 17px/1.1 'Cormorant Garamond'}
+.sv03 .sv-vintage small{display:block;font:7px 'DM Mono';letter-spacing:1px;text-transform:uppercase}
+.sv03 .sv-intro{padding:19px 0 22px;font:italic 17px/1.55 'Cormorant Garamond';color:var(--sv-muted)}
+.sv03 .sv-profile{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 20px}
+.sv03 .sv-data{padding:12px 10px;border-top:2px solid var(--sv-accent);background:color-mix(in srgb,var(--sv-accent) 5%,transparent)}
+.sv03 .sv-data span{display:block;font:7px 'DM Mono';letter-spacing:1.5px;text-transform:uppercase;color:var(--sv-muted)}
+.sv03 .sv-data b{display:block;margin-top:5px;font:italic 16px 'Cormorant Garamond';font-weight:500}
+.sv03 .sv-notes{display:grid;grid-template-columns:145px 1fr;gap:20px;padding:21px 0;border-top:1px solid var(--sv-line);border-bottom:1px solid var(--sv-line)}
+.sv03 .sv-wheel{width:126px;height:126px;border-radius:50%;margin:auto;border:1px solid var(--sv-gold);background:radial-gradient(circle,var(--sv-wash) 0 26%,transparent 27%),repeating-conic-gradient(from -8deg,var(--sv-line) 0 1deg,transparent 1deg 45deg);display:grid;place-items:center;position:relative;color:var(--sv-accent);font:italic 39px 'Cormorant Garamond'}
+.sv03 .sv-wheel:after{content:"AROMA";position:absolute;bottom:-16px;font:7px 'DM Mono';letter-spacing:2px}
+.sv03 .sv-notes h4{margin:0 0 8px;font:8px 'DM Mono';letter-spacing:2px;text-transform:uppercase;color:var(--sv-accent)}
+.sv03 .sv-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 13px}
+.sv03 .sv-tags span{padding:4px 9px;border:1px solid var(--sv-line);border-radius:30px;font:9px 'DM Sans';color:var(--sv-muted)}
+.sv03 .sv-copy{padding:22px 0 10px}
+.sv03 .sv-sign{display:flex;justify-content:space-between;gap:10px;padding-top:15px;border-top:1px solid var(--sv-line)}
+
+/* 04 · HERBIER DE VIGNE — lámina botánica, marcos finos y columnas asimétricas */
+.sv04{padding:10px;border:1px solid var(--sv-gold);background:linear-gradient(115deg,var(--sv-wash),transparent 58%)}
+.sv04 .sv-frame{position:relative;padding:33px 35px 30px;border:1px solid var(--sv-line);min-height:380px}
+.sv04 .sv-frame:before{content:"❧";position:absolute;right:17px;top:0;font:92px/1 'Cormorant Garamond';color:var(--sv-accent);opacity:.25;transform:rotate(18deg)}
+.sv04 .sv-topline{display:flex;align-items:center;gap:13px;color:var(--sv-gold);font:8px 'DM Mono';letter-spacing:2px;text-transform:uppercase}
+.sv04 .sv-topline:after{content:"";height:1px;flex:1;background:var(--sv-gold)}
+.sv04 .sv-title{max-width:520px;margin:35px 0 8px;font:italic 500 clamp(42px,7vw,70px)/.9 'Cormorant Garamond';color:var(--sv-accent)}
+.sv04 .sv-subtitle{max-width:390px}
+.sv04 .sv-layout{display:grid;grid-template-columns:112px 1fr;gap:26px;margin-top:30px;align-items:stretch}
+.sv04 .sv-stem{position:relative;min-height:210px;border-right:1px solid var(--sv-gold);display:flex;align-items:center;justify-content:center}
+.sv04 .sv-stem span{writing-mode:vertical-rl;transform:rotate(180deg);font:italic 26px 'Cormorant Garamond';letter-spacing:4px;color:var(--sv-accent)}
+.sv04 .sv-copy{padding:3px 0 10px}
+.sv04 .sv-copy p:first-child:first-letter{float:left;padding:5px 8px 0 0;font:500 58px/.7 'Playfair Display';color:var(--sv-accent)}
+.sv04 .sv-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding-top:13px;border-top:1px solid var(--sv-line)}
+.sv04 .sv-vine{font:italic 18px 'Cormorant Garamond';color:var(--sv-gold)}
+
+/* 05 · REGISTRE DU MILLÉSIME — archivo de bodega, numeración y ficha de añada */
+.sv05{padding:24px;border:1px solid var(--sv-line);background:linear-gradient(135deg,var(--sv-wash),transparent 48%)}
+.sv05 .sv-ledger{border-top:5px solid var(--sv-accent);border-bottom:1px solid var(--sv-accent)}
+.sv05 .sv-masthead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--sv-line)}
+.sv05 .sv-masthead span{font:8px 'DM Mono';letter-spacing:1.8px;text-transform:uppercase;color:var(--sv-muted)}
+.sv05 .sv-index{font:italic 24px 'Cormorant Garamond';color:var(--sv-accent)}
+.sv05 .sv-hero{display:grid;grid-template-columns:1fr 125px;gap:20px;align-items:center;padding:25px 0}
+.sv05 .sv-title{font:500 clamp(36px,6vw,59px)/.9 'Playfair Display';letter-spacing:-1px}
+.sv05 .sv-stamp{width:112px;height:112px;border:2px dotted var(--sv-accent);border-radius:50%;display:grid;place-items:center;text-align:center;transform:rotate(9deg);color:var(--sv-accent);font:italic 20px/1.05 'Cormorant Garamond'}
+.sv05 .sv-stamp small{display:block;font:7px 'DM Mono';letter-spacing:1.4px;text-transform:uppercase}
+.sv05 .sv-metadata{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--sv-line);border-bottom:1px solid var(--sv-line)}
+.sv05 .sv-cell{padding:12px 9px;border-right:1px solid var(--sv-line)}
+.sv05 .sv-cell:last-child{border:0}
+.sv05 .sv-cell small{display:block;font:7px 'DM Mono';letter-spacing:1px;text-transform:uppercase;color:var(--sv-muted)}
+.sv05 .sv-cell b{display:block;margin-top:5px;font:italic 16px 'Cormorant Garamond';font-weight:500}
+.sv05 .sv-entry{display:grid;grid-template-columns:80px 1fr;gap:20px;padding:23px 0}
+.sv05 .sv-entrymark{font:italic 31px 'Cormorant Garamond';color:var(--sv-accent);border-right:1px solid var(--sv-gold);display:flex;align-items:flex-start}
+.sv05 .sv-copy{padding-top:2px}
+.sv05 .sv-footer{display:flex;justify-content:space-between;gap:12px;padding:13px 0;font:8px 'DM Mono';letter-spacing:1.5px;text-transform:uppercase;color:var(--sv-muted)}
+.sv05 .sv-footer b{color:var(--sv-accent);font-weight:500}
+
+@media(max-width:560px){
+.sv01 .sv-label{padding:25px 20px}.sv01 .sv-seal{width:52px;height:52px;flex-basis:52px}
+.sv02 .sv-cellar{padding:27px 22px;min-height:0}.sv02 .sv-note{right:9px;top:12px}
+.sv03{padding:19px}.sv03 .sv-header{grid-template-columns:1fr 82px;gap:12px}.sv03 .sv-vintage{width:76px;height:76px;font-size:14px}.sv03 .sv-profile{grid-template-columns:1fr 1fr}.sv03 .sv-notes{grid-template-columns:1fr}.sv03 .sv-wheel{margin:5px auto 18px}
+.sv04 .sv-frame{padding:26px 20px}.sv04 .sv-layout{grid-template-columns:48px 1fr;gap:15px}.sv04 .sv-stem span{font-size:19px}
+.sv05{padding:16px}.sv05 .sv-hero{grid-template-columns:1fr 82px;gap:12px}.sv05 .sv-stamp{width:76px;height:76px;font-size:15px}.sv05 .sv-metadata{grid-template-columns:1fr 1fr}.sv05 .sv-cell:nth-child(2){border-right:0}.sv05 .sv-cell:nth-child(-n+2){border-bottom:1px solid var(--sv-line)}.sv05 .sv-entry{grid-template-columns:48px 1fr;gap:13px}
+}
+@media(prefers-reduced-motion:reduce){.svw *,.svw *:before,.svw *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
