@@ -302,3 +302,10 @@
 .zs20 .zs20-wide{transform:none!important;border-style:double;border-width:3px}
 @media(max-width:520px){.zs01,.zs02,.zs03,.zs04,.zs05,.zs06,.zs07,.zs08,.zs09,.zs10,.zs11,.zs12,.zs13,.zs14,.zs15,.zs16,.zs17,.zs18,.zs19,.zs20{padding-left:17px;padding-right:17px}.zs02 .zs02-columns{columns:1}.zs05 .zs05-grid{grid-template-rows:100px 85px}.zs13{grid-template-columns:90px 1fr;gap:12px}.zs14{grid-template-columns:1fr 40px}.zs17 .zs17-title{letter-spacing:-3px}}
 @media(prefers-reduced-motion:reduce){.zs01 *, .zs06 *, .zs15 *, .zs16 *{animation:none!important;transition:none!important}}
+
+
+/* GROUP COLOR FIX — all 20 Zach tablillas */
+.zs01,.zs02,.zs03,.zs04,.zs05,.zs06,.zs07,.zs08,.zs09,.zs10,.zs11,.zs12,.zs13,.zs14,.zs15,.zs16,.zs17,.zs18,.zs19,.zs20{color:inherit!important;border-color:currentColor!important;outline-color:currentColor!important}
+.zs01 :is(h1,h2,h3,.zs01-command,.zs-k),.zs02 :is(h1,h2,h3,.zs02-brand,.zs02-headline,.zs02-deck),.zs03 :is(h1,h2,h3,.zs03-title,.zs03-tab,.zs03-stamp),.zs04 :is(h1,h2,h3,.zs04-title,.zs04-coords,.zs04-ruler),.zs05 :is(h1,h2,h3,.zs05-caption,.zs05-head),.zs06 :is(h1,h2,h3,.zs06-title,.zs06-sub,.zs06-orn),.zs07 :is(h1,h2,h3,.zs07-name),.zs08 :is(h1,h2,h3,.zs08-title,.zs08-margin),.zs09 :is(h1,h2,h3,.zs09-title),.zs10 :is(h1,h2,h3,.zs10-title),.zs11 :is(h1,h2,h3,.zs11-title),.zs12 :is(h1,h2,h3,.zs12-title),.zs13 :is(h1,h2,h3,.zs13-name),.zs14 :is(h1,h2,h3,.zs14-title,.zs14-number),.zs15 :is(h1,h2,h3,.zs15-track),.zs16 :is(h1,h2,h3,.zs16-title),.zs17 :is(h1,h2,h3,.zs17-title,.zs17-number),.zs18 :is(h1,h2,h3,.zs18-title,.zs18-seal),.zs19 :is(h1,h2,h3,.zs19-title,.zs19-sign),.zs20 :is(h1,h2,h3,.zs20-title){color:inherit!important}
+.zs01 *,.zs02 *,.zs03 *,.zs04 *,.zs05 *,.zs06 *,.zs07 *,.zs08 *,.zs09 *,.zs10 *,.zs11 *,.zs12 *,.zs13 *,.zs14 *,.zs15 *,.zs16 *,.zs17 *,.zs18 *,.zs19 *,.zs20 *{border-color:currentColor}
+.zs18 .zs18-black{background:currentColor!important;color:transparent!important}
