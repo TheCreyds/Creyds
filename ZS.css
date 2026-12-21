@@ -1,160 +1,184 @@
-/* ZS — ZACHARY SCHULZ | 20 diseños decorativos para Foroactivo PHPBB3
-   CSS EXTERNO. Color de texto, títulos y marcos heredado del grupo activo.
-   No se fija un color de grupo: utiliza currentColor / inherit.
+/* ZS — 20 composiciones originales para Foroactivo.
+   Color adaptativo: títulos, textos, marcos y ornamentos heredan el color del grupo activo.
+   No fijar color de texto ni de borde: currentColor / inherit.
 */
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&display=swap');
-.zs-01,.zs-02,.zs-03,.zs-04,.zs-05,.zs-06,.zs-07,.zs-08,.zs-09,.zs-10,.zs-11,.zs-12,.zs-13,.zs-14,.zs-15,.zs-16,.zs-17,.zs-18,.zs-19,.zs-20,
-.zs-01 *,.zs-02 *,.zs-03 *,.zs-04 *,.zs-05 *,.zs-06 *,.zs-07 *,.zs-08 *,.zs-09 *,.zs-10 *,.zs-11 *,.zs-12 *,.zs-13 *,.zs-14 *,.zs-15 *,.zs-16 *,.zs-17 *,.zs-18 *,.zs-19 *,.zs-20 *{box-sizing:border-box}
-.zs-01,.zs-02,.zs-03,.zs-04,.zs-05,.zs-06,.zs-07,.zs-08,.zs-09,.zs-10,.zs-11,.zs-12,.zs-13,.zs-14,.zs-15,.zs-16,.zs-17,.zs-18,.zs-19,.zs-20{max-width:590px;width:100%;margin:30px auto;color:inherit;font-family:'DM Sans',Arial,sans-serif;font-size:13px;line-height:1.75;text-align:left;position:relative;isolation:isolate}
-.zs-01 p,.zs-02 p,.zs-03 p,.zs-04 p,.zs-05 p,.zs-06 p,.zs-07 p,.zs-08 p,.zs-09 p,.zs-10 p,.zs-11 p,.zs-12 p,.zs-13 p,.zs-14 p,.zs-15 p,.zs-16 p,.zs-17 p,.zs-18 p,.zs-19 p,.zs-20 p{margin:0;padding:0}
-.zs-01 a,.zs-02 a,.zs-03 a,.zs-04 a,.zs-05 a,.zs-06 a,.zs-07 a,.zs-08 a,.zs-09 a,.zs-10 a,.zs-11 a,.zs-12 a,.zs-13 a,.zs-14 a,.zs-15 a,.zs-16 a,.zs-17 a,.zs-18 a,.zs-19 a,.zs-20 a{color:inherit;text-decoration:none}
-.zs-meta{font:9px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;opacity:.68}
-.zs-title{font-family:'Playfair Display',serif;font-weight:600;line-height:1.08;color:inherit}
-.zs-body{font:13px 'DM Sans',sans-serif;line-height:1.85;text-align:justify;color:inherit}
-.zs-foot{font:9px 'DM Mono',monospace;letter-spacing:1.6px;text-transform:uppercase;opacity:.58;margin-top:20px}
-.zs-rule{height:1px;background:currentColor;opacity:.3;margin:16px 0}
-.zs-chip{display:inline-block;border:1px solid currentColor;padding:3px 9px;font:9px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}
-.zs-no{font:10px 'DM Mono',monospace;letter-spacing:2px;opacity:.6}
-@keyframes zs-rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
-@keyframes zs-glow{0%,100%{opacity:.45}50%{opacity:.9}}
-@keyframes zs-scan{0%{background-position:0 -80px}100%{background-position:0 220px}}
-@keyframes zs-turn{to{transform:rotate(360deg)}}
-@keyframes zs-blink{50%{opacity:0}}
-/* 01 / OBSIDIAN TERMINAL */
-.zs-01{padding:25px 27px;border:1px solid currentColor;outline:1px solid currentColor;outline-offset:5px;background:linear-gradient(135deg,color-mix(in srgb,currentColor 8%,transparent),transparent 48%);font-family:'DM Mono',monospace}
-.zs-01:before{content:"";position:absolute;inset:7px;border:1px dashed currentColor;opacity:.2;pointer-events:none}
-.zs-01 .zs-top{display:flex;justify-content:space-between;border-bottom:1px solid currentColor;padding-bottom:12px;opacity:.75}
-.zs-01 .zs-title{font:600 27px 'Space Grotesk',sans-serif;letter-spacing:2px;margin:22px 0 12px}
-.zs-01 .zs-prompt{font:11px 'DM Mono',monospace;line-height:2}
-.zs-01 .zs-prompt:before{content:"▸ ";opacity:.7}
-.zs-01 .zs-cursor{display:inline-block;width:7px;height:15px;background:currentColor;margin-left:5px;vertical-align:middle;animation:zs-blink 1s steps(2) infinite}
-.zs-01 .zs-body{font:12px 'DM Mono',monospace;text-align:left}
-.zs-01 .zs-foot{border-top:1px solid currentColor;padding-top:12px}
-/* 02 / EDITORIAL */
-.zs-02{padding:30px 34px;border-top:7px double currentColor;border-bottom:1px solid currentColor;background:linear-gradient(90deg,color-mix(in srgb,currentColor 5%,transparent),transparent 32%)}
-.zs-02 .zs-kicker{font:9px 'DM Mono',monospace;letter-spacing:3px;border-bottom:1px solid currentColor;padding-bottom:12px}
-.zs-02 .zs-title{font:600 43px 'Cormorant Garamond',serif;letter-spacing:-1px;margin:18px 0 4px}
-.zs-02 .zs-sub{font:italic 15px 'Libre Baskerville',serif;opacity:.7;margin-bottom:22px}
-.zs-02 .zs-body{font:12px 'Libre Baskerville',serif;line-height:2;columns:2;column-gap:27px}
-.zs-02 .zs-foot{display:flex;justify-content:space-between;border-top:1px solid currentColor;padding-top:12px}
-/* 03 / DOSSIER */
-.zs-03{padding:24px;border:1px solid currentColor;box-shadow:7px 7px 0 color-mix(in srgb,currentColor 18%,transparent)}
-.zs-03:before{content:"";position:absolute;top:0;left:24px;width:85px;height:5px;background:currentColor}
-.zs-03 .zs-head{display:flex;justify-content:space-between;align-items:center}
-.zs-03 .zs-stamp{border:2px solid currentColor;padding:5px 10px;font:700 10px 'DM Mono',monospace;transform:rotate(7deg)}
-.zs-03 .zs-title{font:700 30px 'Space Grotesk',sans-serif;text-transform:uppercase;margin:18px 0 4px}
-.zs-03 .zs-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
-.zs-03 .zs-field{border:1px solid currentColor;padding:8px;font:10px 'DM Mono',monospace}
-.zs-03 .zs-body{border-top:1px dashed currentColor;padding-top:15px}
-/* 04 / ARCHITECT BLUEPRINT */
-.zs-04{padding:17px;border:1px solid currentColor;background-image:linear-gradient(to right,color-mix(in srgb,currentColor 12%,transparent) 1px,transparent 1px),linear-gradient(to bottom,color-mix(in srgb,currentColor 12%,transparent) 1px,transparent 1px);background-size:18px 18px}
-.zs-04 .zs-inner{padding:22px;border:1px solid currentColor;background:color-mix(in srgb,currentColor 4%,transparent)}
-.zs-04 .zs-title{font:600 29px 'Space Grotesk',sans-serif;margin:18px 0 12px}
-.zs-04 .zs-coords{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:1px}
-.zs-04 .zs-body{font-size:12px}
-/* 05 / POLAROID GALLERY */
-.zs-05{max-width:470px;padding:17px 17px 25px;border:1px solid currentColor;box-shadow:0 10px 28px color-mix(in srgb,currentColor 15%,transparent);transform:rotate(-.5deg)}
-.zs-05 .zs-photo{height:205px;border:1px solid currentColor;display:flex;align-items:center;justify-content:center;position:relative;background:repeating-linear-gradient(135deg,transparent 0 12px,color-mix(in srgb,currentColor 5%,transparent) 12px 13px)}
-.zs-05 .zs-photo:after{content:"ZS / FRAME 05";position:absolute;bottom:8px;right:10px;font:8px 'DM Mono',monospace;letter-spacing:2px}
-.zs-05 .zs-title{font:italic 26px 'Cormorant Garamond',serif;margin:16px 5px 5px}
-.zs-05 .zs-body{margin:0 5px;font-size:12px}
-.zs-05 .zs-foot{text-align:right}
-/* 06 / MODERNIST FRAME */
-.zs-06{padding:32px;border:1px solid currentColor}
-.zs-06:before,.zs-06:after{content:"";position:absolute;width:42px;height:42px;border-color:currentColor;border-style:solid}
-.zs-06:before{top:-5px;left:-5px;border-width:3px 0 0 3px}.zs-06:after{bottom:-5px;right:-5px;border-width:0 3px 3px 0}
-.zs-06 .zs-no{display:block;border-bottom:1px solid currentColor;padding-bottom:12px}
-.zs-06 .zs-title{font:700 38px 'Manrope',sans-serif;letter-spacing:-2px;margin:25px 0 8px}
-.zs-06 .zs-sub{font:italic 14px 'Cormorant Garamond',serif;opacity:.7}
-.zs-06 .zs-body{max-width:470px;margin-top:25px}
-/* 07 / PRIVATE MESSAGES */
-.zs-07{padding:22px;border:1px solid currentColor;border-radius:18px 3px 18px 3px;background:linear-gradient(145deg,color-mix(in srgb,currentColor 7%,transparent),transparent 55%)}
-.zs-07 .zs-head{display:flex;align-items:center;gap:13px;border-bottom:1px solid currentColor;padding-bottom:15px}
-.zs-07 .zs-avatar{width:48px;height:48px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:600 17px 'Space Grotesk',sans-serif;box-shadow:inset 0 0 0 4px color-mix(in srgb,currentColor 9%,transparent)}
-.zs-07 .zs-bubble{margin:19px 0 0 auto;max-width:92%;padding:15px 17px;border:1px solid currentColor;border-radius:14px 14px 2px 14px;font-size:12px;line-height:1.8}
-.zs-07 .zs-time{text-align:right;font:9px 'DM Mono',monospace;opacity:.6;margin-top:7px}
-/* 08 / HANDWRITTEN JOURNAL */
-.zs-08{padding:27px 30px 25px 55px;border:1px solid currentColor;background-image:linear-gradient(90deg,transparent 0 38px,color-mix(in srgb,currentColor 45%,transparent) 39px,transparent 40px),repeating-linear-gradient(transparent 0 29px,color-mix(in srgb,currentColor 15%,transparent) 30px,transparent 31px)}
-.zs-08:before{content:"";position:absolute;left:10px;top:0;bottom:0;border-left:1px dashed currentColor;opacity:.4}
-.zs-08 .zs-title{font:italic 27px 'Cormorant Garamond',serif;margin-bottom:17px}
-.zs-08 .zs-body{font:13px 'Libre Baskerville',serif;line-height:2.25}
-/* 09 / ANALYTICS PANEL */
-.zs-09{padding:23px;border:1px solid currentColor;box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
-.zs-09 .zs-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid currentColor;padding-bottom:13px}
-.zs-09 .zs-title{font:700 25px 'Space Grotesk',sans-serif}
-.zs-09 .zs-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:17px 0}
-.zs-09 .zs-stat{border:1px solid currentColor;padding:12px 8px;text-align:center}
-.zs-09 .zs-stat b{display:block;font:700 22px 'Space Grotesk',sans-serif}
-.zs-09 .zs-stat small{font:8px 'DM Mono',monospace;letter-spacing:1px}
-.zs-09 .zs-body{font-size:12px}
-/* 10 / AIRMAIL */
-.zs-10{padding:25px;border:3px solid currentColor;outline:1px dashed currentColor;outline-offset:5px}
-.zs-10 .zs-posthead{display:flex;justify-content:space-between;border-bottom:1px dashed currentColor;padding-bottom:12px}
-.zs-10 .zs-title{font:italic 34px 'Cormorant Garamond',serif;margin:24px 0 12px}
-.zs-10 .zs-body{font:13px 'Libre Baskerville',serif;line-height:2}
-.zs-10 .zs-sign{font:italic 24px 'Cormorant Garamond',serif;text-align:right;margin-top:20px}
-/* 11 / CINEMA REEL */
-.zs-11{padding:24px 30px;border:8px double currentColor;background:repeating-linear-gradient(90deg,transparent 0 17px,color-mix(in srgb,currentColor 7%,transparent) 17px 19px)}
-.zs-11 .zs-inner{padding:18px;background:color-mix(in srgb,currentColor 4%,transparent);border:1px solid currentColor}
-.zs-11 .zs-filmhead{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:2px}
-.zs-11 .zs-title{font:600 32px 'Cormorant Garamond',serif;text-align:center;margin:25px 0 17px}
-.zs-11 .zs-body{max-width:450px;margin:auto}\n.zs-11 .zs-foot{text-align:center}
-/* 12 / LIBRARY ARCHIVE */
-.zs-12{padding:0 0 20px;border:1px solid currentColor}
-.zs-12 .zs-band{padding:10px 18px;background:color-mix(in srgb,currentColor 10%,transparent);border-bottom:1px solid currentColor}
-.zs-12 .zs-inner{padding:22px 25px}
-.zs-12 .zs-title{font:600 29px 'Cormorant Garamond',serif;margin:13px 0}
-.zs-12 .zs-index{font:9px 'DM Mono',monospace;letter-spacing:2px;opacity:.6}
-/* 13 / SPLIT PROFILE */
-.zs-13{display:grid;grid-template-columns:155px minmax(0,1fr);border:1px solid currentColor}
-.zs-13 .zs-side{padding:20px 16px;border-right:1px solid currentColor;background:linear-gradient(160deg,color-mix(in srgb,currentColor 10%,transparent),transparent 70%);display:flex;flex-direction:column;justify-content:space-between}
-.zs-13 .zs-monogram{font:600 65px 'Cormorant Garamond',serif;line-height:1}
-.zs-13 .zs-title{font:600 21px 'Space Grotesk',sans-serif;margin:12px 0}
-.zs-13 .zs-main{padding:23px}
-.zs-13 .zs-body{font-size:12px}
-/* 14 / VIP TICKET */
-.zs-14{display:grid;grid-template-columns:minmax(0,1fr) 78px;border:2px solid currentColor;border-radius:8px;overflow:hidden}
-.zs-14 .zs-ticketmain{padding:22px}
-.zs-14 .zs-ticketstub{border-left:2px dashed currentColor;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font:10px 'DM Mono',monospace;letter-spacing:3px;padding:10px}
-.zs-14 .zs-title{font:700 27px 'Space Grotesk',sans-serif;margin:13px 0}
-.zs-14 .zs-body{font-size:12px}
-/* 15 / SOUND WAVE */
-.zs-15{padding:23px;border:1px solid currentColor;border-radius:4px 22px 4px 22px}
-.zs-15 .zs-track{display:flex;align-items:center;gap:15px}
-.zs-15 .zs-play{width:48px;height:48px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:17px;box-shadow:0 0 0 5px color-mix(in srgb,currentColor 8%,transparent)}
-.zs-15 .zs-title{font:600 20px 'Space Grotesk',sans-serif}
-.zs-15 .zs-wave{height:32px;margin:20px 0;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 7px);opacity:.35;clip-path:polygon(0 45%,4% 20%,8% 75%,12% 5%,16% 88%,20% 25%,24% 65%,28% 10%,32% 95%,36% 20%,40% 70%,44% 5%,48% 90%,52% 30%,56% 75%,60% 12%,64% 95%,68% 20%,72% 65%,76% 5%,80% 85%,84% 30%,88% 70%,92% 15%,96% 80%,100% 45%)}
-/* 16 / COMPASS */
-.zs-16{padding:30px 35px;border:1px solid currentColor;border-radius:48% 48% 8px 8px / 12% 12% 8px 8px;text-align:center}
-.zs-16:before{content:"✧";position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:22px;animation:zs-glow 3s ease-in-out infinite}
-.zs-16 .zs-compass{font-size:34px;margin:18px 0 5px}
-.zs-16 .zs-title{font:600 28px 'Cormorant Garamond',serif;margin:12px 0}
-.zs-16 .zs-body{text-align:justify}
-/* 17 / BOLD POSTER */
-.zs-17{border:3px solid currentColor;box-shadow:8px 8px 0 color-mix(in srgb,currentColor 18%,transparent)}
-.zs-17 .zs-head{padding:23px;border-bottom:3px solid currentColor;background:repeating-linear-gradient(135deg,transparent 0 13px,color-mix(in srgb,currentColor 6%,transparent) 13px 14px)}
-.zs-17 .zs-title{font:800 39px 'Manrope',sans-serif;letter-spacing:-2px;text-transform:uppercase}
-.zs-17 .zs-body{padding:23px}
-.zs-17 .zs-foot{padding:0 23px 20px}
-/* 18 / CLASSIFIED FILE */
-.zs-18{padding:25px;border:1px solid currentColor;outline:1px solid currentColor;outline-offset:-7px}
-.zs-18:after{content:"CLASSIFIED";position:absolute;top:22px;right:23px;border:1px solid currentColor;padding:4px 8px;font:9px 'DM Mono',monospace;letter-spacing:2px;transform:rotate(5deg);opacity:.7}
-.zs-18 .zs-title{font:600 27px 'Space Grotesk',sans-serif;margin:22px 0 14px}
-.zs-18 .zs-body{font:12px 'DM Mono',monospace;line-height:2}
-.zs-18 .zs-redact{background:currentColor;color:transparent;padding:0 5px}
-/* 19 / CORRESPONDENCE */
-.zs-19{padding:31px 35px;border-top:3px double currentColor;border-bottom:3px double currentColor;background:linear-gradient(180deg,transparent,color-mix(in srgb,currentColor 4%,transparent))}
-.zs-19 .zs-date{font:italic 13px 'Cormorant Garamond',serif;text-align:right;opacity:.7}
-.zs-19 .zs-title{font:500 31px 'Cormorant Garamond',serif;margin:24px 0}
-.zs-19 .zs-body{font:14px 'Libre Baskerville',serif;line-height:2.05}
-.zs-19 .zs-sign{font:italic 23px 'Cormorant Garamond',serif;text-align:right;margin-top:22px}
-/* 20 / MOSAIC */
-.zs-20{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.zs-20 .zs-tile{position:relative;border:1px solid currentColor;padding:17px;min-height:100px;background:linear-gradient(145deg,color-mix(in srgb,currentColor 6%,transparent),transparent 65%)}
-.zs-20 .zs-wide{grid-column:1/-1}
-.zs-20 .zs-big{font:700 43px 'Space Grotesk',sans-serif;line-height:1.1}
-.zs-20 .zs-title{font:600 20px 'Space Grotesk',sans-serif;margin:8px 0}
-.zs-20 .zs-body{font-size:12px}
-.zs-20 .zs-tile:after{content:"";position:absolute;right:8px;top:8px;width:7px;height:7px;border:1px solid currentColor;opacity:.45}
-@media(max-width:520px){.zs-02 .zs-title{font-size:34px}.zs-02 .zs-body{columns:1}.zs-13{grid-template-columns:1fr}.zs-13 .zs-side{border-right:0;border-bottom:1px solid currentColor;flex-direction:row;align-items:center}.zs-20{grid-template-columns:1fr}.zs-20 .zs-wide{grid-column:auto}}
-@media(prefers-reduced-motion:reduce){.zs-01 *,.zs-16 *{animation:none!important;transition:none!important}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700;italic&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Libre+Baskerville:wght@400;700&family=Manrope:wght@400;500;700;800&family=Special+Elite&display=swap');
+.zs01,.zs02,.zs03,.zs04,.zs05,.zs06,.zs07,.zs08,.zs09,.zs10,.zs11,.zs12,.zs13,.zs14,.zs15,.zs16,.zs17,.zs18,.zs19,.zs20{box-sizing:border-box;max-width:610px;width:100%;margin:32px auto;color:inherit;font-family:'DM Sans',Arial,sans-serif;font-size:13px;line-height:1.8;text-align:left;position:relative;isolation:isolate}
+.zs01 *,.zs02 *,.zs03 *,.zs04 *,.zs05 *,.zs06 *,.zs07 *,.zs08 *,.zs09 *,.zs10 *,.zs11 *,.zs12 *,.zs13 *,.zs14 *,.zs15 *,.zs16 *,.zs17 *,.zs18 *,.zs19 *,.zs20 *{box-sizing:border-box}
+.zs01 p,.zs02 p,.zs03 p,.zs04 p,.zs05 p,.zs06 p,.zs07 p,.zs08 p,.zs09 p,.zs10 p,.zs11 p,.zs12 p,.zs13 p,.zs14 p,.zs15 p,.zs16 p,.zs17 p,.zs18 p,.zs19 p,.zs20 p{margin:0;padding:0}
+.zs01 a,.zs02 a,.zs03 a,.zs04 a,.zs05 a,.zs06 a,.zs07 a,.zs08 a,.zs09 a,.zs10 a,.zs11 a,.zs12 a,.zs13 a,.zs14 a,.zs15 a,.zs16 a,.zs17 a,.zs18 a,.zs19 a,.zs20 a{color:inherit}
+.zs-k{font:9px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;opacity:.7}
+.zs-h{color:inherit;line-height:1.08}
+.zs-copy{font:13px 'DM Sans',sans-serif;line-height:1.9;text-align:justify}
+.zs-end{font:9px 'DM Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;opacity:.6}
+.zs-line{height:1px;background:currentColor;opacity:.3;margin:15px 0}
+@keyframes zs-flicker{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes zs-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes zs-spin{to{transform:rotate(360deg)}}
+@keyframes zs-pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,currentColor 0%,transparent)}50%{box-shadow:0 0 0 5px color-mix(in srgb,currentColor 12%,transparent)}}
+/* 01 — TERMINAL: asymmetrical command console */
+.zs01{padding:24px 27px;border:1px solid currentColor;background:linear-gradient(120deg,color-mix(in srgb,currentColor 7%,transparent),transparent 55%);font-family:'DM Mono',monospace}
+.zs01:before{content:"";position:absolute;inset:6px;border:1px dashed currentColor;opacity:.2;pointer-events:none}
+.zs01 .zs01-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid currentColor;padding-bottom:13px}
+.zs01 .zs01-lights{letter-spacing:5px;font-size:12px}
+.zs01 .zs01-command{font:500 26px 'Space Grotesk',sans-serif;letter-spacing:1px;margin:23px 0 12px}
+.zs01 .zs01-prompt{font:11px 'DM Mono',monospace;line-height:2.1}
+.zs01 .zs01-prompt:before{content:"root@zschulz:~$ ";opacity:.65}
+.zs01 .zs01-caret{display:inline-block;width:7px;height:15px;background:currentColor;vertical-align:middle;animation:zs-flicker 1s steps(2) infinite}
+.zs01 .zs01-log{border-left:2px solid currentColor;padding:8px 0 8px 14px;margin:18px 0;font:11px 'DM Mono',monospace;line-height:1.9}
+.zs01 .zs01-foot{display:flex;justify-content:space-between;border-top:1px solid currentColor;padding-top:12px}
+/* 02 — NEWSPAPER: masthead, columns, issue rail */
+.zs02{padding:20px 25px;border-top:6px double currentColor;border-bottom:3px double currentColor}
+.zs02 .zs02-mast{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid currentColor;padding-bottom:9px}
+.zs02 .zs02-brand{font:700 36px 'Playfair Display',serif;letter-spacing:-1.5px}
+.zs02 .zs02-edition{font:9px 'DM Mono',monospace;text-align:right;line-height:1.7}
+.zs02 .zs02-headline{font:700 38px 'Playfair Display',serif;line-height:1.02;margin:22px 0 7px}
+.zs02 .zs02-deck{font:italic 14px 'Libre Baskerville',serif;opacity:.7;border-bottom:1px solid currentColor;padding-bottom:14px}
+.zs02 .zs02-columns{columns:2;column-gap:25px;margin-top:17px;font:12px 'Libre Baskerville',serif;line-height:2;text-align:justify}
+.zs02 .zs02-columns:first-letter{font:700 40px 'Playfair Display',serif;float:left;line-height:.8;padding:6px 5px 0 0}
+.zs02 .zs02-bottom{display:flex;justify-content:space-between;border-top:1px solid currentColor;margin-top:18px;padding-top:9px}
+/* 03 — FOLDER: tabbed manila file */
+.zs03{padding:0 18px 20px;border:1px solid currentColor;border-radius:2px 2px 7px 7px;margin-top:42px}
+.zs03 .zs03-tab{position:absolute;left:18px;top:-24px;padding:5px 18px;border:1px solid currentColor;border-bottom:0;border-radius:5px 5px 0 0;background:transparent;font:9px 'DM Mono',monospace;letter-spacing:1.5px}
+.zs03 .zs03-cover{padding:23px 8px 17px;border-bottom:2px solid currentColor}
+.zs03 .zs03-title{font:700 31px 'Space Grotesk',sans-serif;text-transform:uppercase;line-height:1.05;margin:12px 0}
+.zs03 .zs03-stamp{float:right;border:2px solid currentColor;padding:6px 9px;font:700 9px 'DM Mono',monospace;transform:rotate(8deg);letter-spacing:1px}
+.zs03 .zs03-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;padding:15px 8px;border-bottom:1px dashed currentColor}
+.zs03 .zs03-fields span{display:block;border-bottom:1px dotted currentColor;padding:7px 0;font:10px 'DM Mono',monospace}
+.zs03 .zs03-note{padding:17px 8px 4px}
+/* 04 — BLUEPRINT: technical plan with side ruler */
+.zs04{padding:15px;border:1px solid currentColor;background-image:linear-gradient(to right,color-mix(in srgb,currentColor 13%,transparent) 1px,transparent 1px),linear-gradient(to bottom,color-mix(in srgb,currentColor 13%,transparent) 1px,transparent 1px);background-size:16px 16px}
+.zs04 .zs04-sheet{display:grid;grid-template-columns:34px 1fr;border:1px solid currentColor;background:color-mix(in srgb,currentColor 3%,transparent)}
+.zs04 .zs04-ruler{border-right:1px solid currentColor;writing-mode:vertical-rl;transform:rotate(180deg);font:9px 'DM Mono',monospace;letter-spacing:3px;text-align:center;padding:12px 0}
+.zs04 .zs04-content{padding:20px}
+.zs04 .zs04-title{font:600 29px 'Space Grotesk',sans-serif;margin:15px 0}
+.zs04 .zs04-coords{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;border-top:1px solid currentColor;padding-top:10px;margin-top:17px}
+/* 05 — CONTACT SHEET: numbered image frames */
+.zs05{padding:20px;border:1px solid currentColor}
+.zs05 .zs05-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.zs05 .zs05-grid{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:115px 115px;gap:8px}
+.zs05 .zs05-frame{border:1px solid currentColor;position:relative;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,transparent 0 9px,color-mix(in srgb,currentColor 5%,transparent) 9px 10px);font:9px 'DM Mono',monospace;letter-spacing:1px}
+.zs05 .zs05-frame:first-child{grid-row:1/3}
+.zs05 .zs05-frame:after{content:attr(data-no);position:absolute;bottom:5px;right:7px;font:8px 'DM Mono',monospace}
+.zs05 .zs05-caption{font:italic 25px 'Cormorant Garamond',serif;margin:17px 0 5px}
+.zs05 .zs05-copy{font-size:12px}
+/* 06 — ART DECO: stepped geometric frame */
+.zs06{padding:32px 37px;border:3px double currentColor;outline:1px solid currentColor;outline-offset:6px;text-align:center}
+.zs06:before,.zs06:after{content:"";position:absolute;left:50%;width:46px;height:46px;border:1px solid currentColor;transform:translateX(-50%) rotate(45deg);background:transparent;z-index:-1}
+.zs06:before{top:-25px}.zs06:after{bottom:-25px}
+.zs06 .zs06-sun{font-size:25px;animation:zs-float 4s ease-in-out infinite}
+.zs06 .zs06-title{font:600 37px 'Cormorant Garamond',serif;letter-spacing:2px;margin:13px 0}
+.zs06 .zs06-sub{font:9px 'DM Mono',monospace;letter-spacing:3px}
+.zs06 .zs06-copy{margin:20px 0 10px;text-align:justify}
+.zs06 .zs06-orn{letter-spacing:9px;font-size:14px;opacity:.65}
+/* 07 — CHAT: staggered conversation bubbles */
+.zs07{padding:22px;border:1px solid currentColor;border-radius:16px 3px 16px 3px}
+.zs07 .zs07-head{display:flex;gap:12px;align-items:center;border-bottom:1px solid currentColor;padding-bottom:14px}
+.zs07 .zs07-avatar{width:44px;height:44px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:700 15px 'Space Grotesk',sans-serif}
+.zs07 .zs07-name{font:600 18px 'Space Grotesk',sans-serif}
+.zs07 .zs07-bubble{max-width:88%;padding:13px 16px;border:1px solid currentColor;border-radius:13px 13px 13px 2px;margin:18px 0 0}
+.zs07 .zs07-bubble.alt{margin-left:auto;border-radius:13px 13px 2px 13px}
+.zs07 .zs07-time{text-align:right;font:9px 'DM Mono',monospace;opacity:.6;margin-top:6px}
+/* 08 — JOURNAL: handwritten margin and ruled paper */
+.zs08{padding:25px 27px 24px 78px;border:1px solid currentColor;background-image:linear-gradient(90deg,transparent 0 56px,color-mix(in srgb,currentColor 45%,transparent) 57px,transparent 58px),repeating-linear-gradient(transparent 0 28px,color-mix(in srgb,currentColor 16%,transparent) 29px,transparent 30px)}
+.zs08 .zs08-margin{position:absolute;left:13px;top:36px;writing-mode:vertical-rl;transform:rotate(180deg);font:9px 'DM Mono',monospace;letter-spacing:2px;opacity:.6}
+.zs08 .zs08-title{font:italic 29px 'Cormorant Garamond',serif;margin:4px 0 16px}
+.zs08 .zs08-copy{font:12px 'Libre Baskerville',serif;line-height:2.15}
+.zs08 .zs08-scribble{font:italic 17px 'Cormorant Garamond',serif;text-align:right;margin-top:15px}
+/* 09 — CONTROL ROOM: segmented metric blocks */
+.zs09{padding:22px;border:2px solid currentColor;box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 7%,transparent)}
+.zs09 .zs09-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid currentColor;padding:0 4px 13px}
+.zs09 .zs09-title{font:700 25px 'Space Grotesk',sans-serif}
+.zs09 .zs09-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:16px 0}
+.zs09 .zs09-cell{border:1px solid currentColor;padding:11px 6px;text-align:center}
+.zs09 .zs09-cell b{display:block;font:700 24px 'Space Grotesk',sans-serif}
+.zs09 .zs09-cell small{font:8px 'DM Mono',monospace;letter-spacing:1px}
+.zs09 .zs09-progress{height:5px;border:1px solid currentColor;margin:5px 0 14px}
+.zs09 .zs09-progress i{display:block;width:72%;height:100%;background:currentColor}
+.zs09 .zs09-copy{font-size:12px}
+/* 10 — POSTCARD: stamp and address panel */
+.zs10{padding:23px;border:1px solid currentColor;outline:1px dashed currentColor;outline-offset:5px}
+.zs10 .zs10-top{display:flex;justify-content:space-between;border-bottom:1px dashed currentColor;padding-bottom:10px}
+.zs10 .zs10-stamp{width:65px;height:75px;border:3px double currentColor;display:grid;place-items:center;text-align:center;font:9px 'DM Mono',monospace;transform:rotate(4deg)}
+.zs10 .zs10-title{font:italic 34px 'Cormorant Garamond',serif;margin:18px 0}
+.zs10 .zs10-copy{font:12px 'Libre Baskerville',serif;line-height:2}
+.zs10 .zs10-address{border-top:1px solid currentColor;margin-top:20px;padding-top:10px;text-align:right;font:10px 'DM Mono',monospace;line-height:1.8}
+/* 11 — FILM STRIP: sprocket rails and frame number */
+.zs11{padding:13px 24px;border-left:12px dotted currentColor;border-right:12px dotted currentColor}
+.zs11 .zs11-frame{border-top:1px solid currentColor;border-bottom:1px solid currentColor;padding:20px 13px}
+.zs11 .zs11-top{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:2px}
+.zs11 .zs11-title{font:600 33px 'Playfair Display',serif;text-align:center;margin:22px 0}
+.zs11 .zs11-copy{max-width:440px;margin:auto}
+.zs11 .zs11-end{text-align:center;font:9px 'DM Mono',monospace;letter-spacing:3px;margin-top:17px}
+/* 12 — BOOK: spine and open-page layout */
+.zs12{display:grid;grid-template-columns:58px 1fr;border:1px solid currentColor;box-shadow:5px 5px 0 color-mix(in srgb,currentColor 16%,transparent)}
+.zs12 .zs12-spine{border-right:1px solid currentColor;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:none;font:10px 'DM Mono',monospace;letter-spacing:3px;padding:12px}
+.zs12 .zs12-page{padding:23px 25px}
+.zs12 .zs12-title{font:600 30px 'Cormorant Garamond',serif;margin:13px 0}
+.zs12 .zs12-copy{font:12px 'Libre Baskerville',serif;line-height:2}
+.zs12 .zs12-page:after{content:"";display:block;border-bottom:1px solid currentColor;opacity:.35;margin-top:18px}
+/* 13 — ID BADGE: portrait slot + data rail */
+.zs13{display:grid;grid-template-columns:150px 1fr;border:2px solid currentColor;padding:8px;gap:0}
+.zs13 .zs13-photo{min-height:205px;border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font:9px 'DM Mono',monospace;text-align:center;padding:8px}
+.zs13 .zs13-info{padding:15px 18px}
+.zs13 .zs13-name{font:700 25px 'Space Grotesk',sans-serif;line-height:1.05;margin:10px 0}
+.zs13 .zs13-data{border-top:1px solid currentColor;margin-top:14px;padding-top:10px;font:10px 'DM Mono',monospace;line-height:2}
+.zs13 .zs13-foot{grid-column:1/-1;border-top:1px solid currentColor;padding:8px 5px 2px;display:flex;justify-content:space-between}
+/* 14 — EVENT TICKET: perforation and vertical stub */
+.zs14{display:grid;grid-template-columns:1fr 76px;border:2px solid currentColor;border-radius:7px;overflow:hidden}
+.zs14 .zs14-main{padding:22px}
+.zs14 .zs14-title{font:700 27px 'Space Grotesk',sans-serif;margin:13px 0}
+.zs14 .zs14-stub{border-left:2px dashed currentColor;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font:10px 'DM Mono',monospace;letter-spacing:3px;padding:12px}
+.zs14 .zs14-number{font:700 38px 'Playfair Display',serif;opacity:.65}
+/* 15 — MUSIC PLAYER: controls, progress and equalizer */
+.zs15{padding:22px;border:1px solid currentColor;border-radius:5px 22px 5px 22px}
+.zs15 .zs15-head{display:flex;align-items:center;gap:15px}
+.zs15 .zs15-disc{width:64px;height:64px;border:2px solid currentColor;border-radius:50%;display:grid;place-items:center;position:relative;animation:zs-spin 12s linear infinite}
+.zs15 .zs15-disc:after{content:"";width:12px;height:12px;border:1px solid currentColor;border-radius:50%}
+.zs15 .zs15-track{font:600 20px 'Space Grotesk',sans-serif}
+.zs15 .zs15-bars{height:35px;display:flex;align-items:center;justify-content:center;gap:5px;margin:18px 0}
+.zs15 .zs15-bars i{display:block;width:4px;background:currentColor;border-radius:4px;animation:zs-float 1.2s ease-in-out infinite alternate}
+.zs15 .zs15-bars i:nth-child(1),.zs15 .zs15-bars i:nth-child(5){height:12px}.zs15 .zs15-bars i:nth-child(2),.zs15 .zs15-bars i:nth-child(4){height:25px;animation-delay:.3s}.zs15 .zs15-bars i:nth-child(3){height:33px;animation-delay:.6s}
+.zs15 .zs15-copy{font-size:12px}
+/* 16 — CELESTIAL CHART: orbit rings */
+.zs16{padding:28px 32px;border:1px solid currentColor;text-align:center;overflow:hidden}
+.zs16 .zs16-orbit{width:104px;height:104px;border:1px solid currentColor;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;position:relative}
+.zs16 .zs16-orbit:before{content:"";position:absolute;inset:12px;border:1px dashed currentColor;border-radius:50%;animation:zs-spin 24s linear infinite}
+.zs16 .zs16-star{font-size:34px;animation:zs-flicker 3s ease-in-out infinite}
+.zs16 .zs16-title{font:600 29px 'Cormorant Garamond',serif;margin:10px 0}
+.zs16 .zs16-copy{text-align:justify}
+.zs16 .zs16-coords{display:flex;justify-content:space-between;border-top:1px solid currentColor;margin-top:17px;padding-top:10px;font:9px 'DM Mono',monospace}
+/* 17 — BRUTALIST POSTER: oversized number and hard blocks */
+.zs17{border:3px solid currentColor;box-shadow:9px 9px 0 color-mix(in srgb,currentColor 18%,transparent)}
+.zs17 .zs17-top{padding:18px 22px;border-bottom:3px solid currentColor;display:flex;justify-content:space-between}
+.zs17 .zs17-number{font:800 82px/.85 'Manrope',sans-serif;letter-spacing:-8px;margin:18px 22px 10px}
+.zs17 .zs17-title{font:800 31px 'Manrope',sans-serif;text-transform:uppercase;line-height:1.02;padding:0 22px}
+.zs17 .zs17-copy{padding:18px 22px;font-size:12px}
+.zs17 .zs17-foot{padding:10px 22px 17px;border-top:1px solid currentColor}
+/* 18 — REDACTED REPORT: evidence labels and blackout bars */
+.zs18{padding:25px;border:1px solid currentColor;outline:1px solid currentColor;outline-offset:-7px}
+.zs18 .zs18-banner{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid currentColor;padding-bottom:12px}
+.zs18 .zs18-seal{border:1px solid currentColor;padding:5px 8px;transform:rotate(-5deg);font:9px 'DM Mono',monospace;letter-spacing:1px}
+.zs18 .zs18-title{font:600 27px 'Space Grotesk',sans-serif;margin:20px 0 13px}
+.zs18 .zs18-copy{font:12px 'DM Mono',monospace;line-height:2.1}
+.zs18 .zs18-black{background:currentColor;color:transparent;padding:0 5px}
+.zs18 .zs18-foot{border-top:1px dashed currentColor;padding-top:12px;margin-top:18px}
+/* 19 — LETTER: folded stationery with signature */
+.zs19{padding:30px 34px;border:1px solid currentColor;box-shadow:inset 0 0 0 7px color-mix(in srgb,currentColor 5%,transparent)}
+.zs19:after{content:"";position:absolute;right:0;top:0;border-style:solid;border-width:0 42px 42px 0;border-color:transparent currentColor transparent transparent;opacity:.25}
+.zs19 .zs19-date{text-align:right;font:italic 13px 'Cormorant Garamond',serif}
+.zs19 .zs19-title{font:500 31px 'Cormorant Garamond',serif;margin:24px 0 17px}
+.zs19 .zs19-copy{font:13px 'Libre Baskerville',serif;line-height:2.1}
+.zs19 .zs19-sign{font:italic 25px 'Cormorant Garamond',serif;text-align:right;margin-top:23px}
+/* 20 — SCRAPBOOK: layered cards with rotation */
+.zs20{padding:20px;border:1px solid currentColor;background:linear-gradient(135deg,color-mix(in srgb,currentColor 5%,transparent),transparent 65%)}
+.zs20 .zs20-header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid currentColor;padding-bottom:10px}
+.zs20 .zs20-collage{display:grid;grid-template-columns:1fr 1fr;gap:13px;padding:18px 5px}
+.zs20 .zs20-card{border:1px solid currentColor;padding:13px;min-height:115px;position:relative;background:color-mix(in srgb,currentColor 3%,transparent)}
+.zs20 .zs20-card:nth-child(1){transform:rotate(-2deg)}.zs20 .zs20-card:nth-child(2){transform:rotate(2deg);margin-top:12px}
+.zs20 .zs20-card:nth-child(3){transform:rotate(1deg)}.zs20 .zs20-card:nth-child(4){transform:rotate(-1.5deg);margin-top:-8px}
+.zs20 .zs20-wide{grid-column:1/-1;min-height:80px;transform:none!important}
+.zs20 .zs20-title{font:600 19px 'Cormorant Garamond',serif;margin:7px 0}
+.zs20 .zs20-copy{font-size:11px}
+@media(max-width:520px){.zs02 .zs02-headline{font-size:31px}.zs02 .zs02-columns{columns:1}.zs04 .zs04-content{padding:13px}.zs13{grid-template-columns:1fr}.zs13 .zs13-photo{min-height:125px}.zs12{grid-template-columns:38px 1fr}.zs20 .zs20-collage{gap:8px}.zs17 .zs17-number{font-size:65px}}
+@media(prefers-reduced-motion:reduce){.zs01 .zs01-caret,.zs06 .zs06-sun,.zs15 .zs15-disc,.zs15 .zs15-bars i,.zs16 .zs16-orbit:before,.zs16 .zs16-star{animation:none!important}}
