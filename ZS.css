@@ -185,3 +185,89 @@
 .zs-20 .zs-body{font:12px 'DM Sans',sans-serif;text-align:justify}
 .zs-20 .zs-foot{margin-top:10px}
 @media(max-width:520px){.zs-20{grid-template-columns:1fr}.zs-20 .zs-wide{grid-column:auto}}
+
+/* =========================================================
+   FOROACTIVO / PHPBB3 — CAPA DE COMPATIBILIDAD
+   Mantiene los estilos aislados y evita que el tema del foro
+   sobrescriba la presentación de las tablillas ZS.
+   ========================================================= */
+[class^="zs-"],[class*=" zs-"],
+[class^="zs-"] *,[class*=" zs-"] *{
+  box-sizing:border-box!important;
+  color:inherit;
+}
+[class^="zs-"],[class*=" zs-"]{
+  float:none!important;
+  clear:both;
+  text-indent:0!important;
+  text-transform:none;
+  letter-spacing:normal;
+  line-height:normal;
+}
+[class^="zs-"] p,[class*=" zs-"] p{
+  margin:0!important;
+  padding:0!important;
+}
+[class^="zs-"] .zs-title,[class*=" zs-"] .zs-title{
+  display:block!important;
+  color:inherit!important;
+  background:transparent!important;
+  border:0;
+}
+[class^="zs-"] .zs-body,[class*=" zs-"] .zs-body{
+  display:block!important;
+  color:inherit!important;
+  background:transparent!important;
+  font-size:13px;
+  line-height:1.75!important;
+}
+[class^="zs-"] .zs-meta,[class*=" zs-"] .zs-meta,
+[class^="zs-"] .zs-foot,[class*=" zs-"] .zs-foot{
+  color:inherit!important;
+}
+[class^="zs-"] a,[class*=" zs-"] a,
+[class^="zs-"] a:link,[class*=" zs-"] a:link,
+[class^="zs-"] a:visited,[class*=" zs-"] a:visited{
+  color:inherit!important;
+  text-decoration:none!important;
+}
+.zs-01,.zs-02,.zs-03,.zs-04,.zs-05,.zs-06,.zs-07,.zs-08,.zs-09,.zs-10,
+.zs-11,.zs-12,.zs-13,.zs-14,.zs-15,.zs-16,.zs-17,.zs-18,.zs-19,.zs-20{
+  width:100%!important;
+  max-width:590px!important;
+  margin:25px auto!important;
+  overflow:hidden;
+  background-color:transparent!important;
+  color:inherit!important;
+  font-family:'DM Sans',Arial,sans-serif;
+  text-align:left;
+}
+.zs-01 .zs-bar,.zs-07 .zs-chathead,.zs-09 .zs-top,.zs-10 .zs-posttop,
+.zs-11 .zs-filmhead,.zs-15 .zs-track{
+  display:flex!important;
+}
+.zs-03 .zs-head,.zs-04 .zs-coords,.zs-09 .zs-stats,.zs-13,.zs-14,.zs-20{
+  display:grid!important;
+}
+.zs-03 .zs-fields{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.zs-09 .zs-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.zs-13{grid-template-columns:145px minmax(0,1fr)!important}
+.zs-14{grid-template-columns:minmax(0,1fr) 75px!important}
+.zs-20{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.zs-20 .zs-wide{grid-column:1/-1!important}
+.zs-13 .zs-side{display:flex!important}
+.zs-14 .zs-ticketstub{display:flex!important}
+.zs-05 .zs-photo{display:flex!important}
+.zs-07 .zs-avatar,.zs-15 .zs-play{display:grid!important}
+.zs-16{text-align:center!important}
+.zs-02 .zs-body{columns:2;column-gap:25px}
+.zs-18 .zs-redact{background:currentColor!important;color:transparent!important}
+@media(max-width:520px){
+  .zs-13{grid-template-columns:minmax(0,1fr)!important}
+  .zs-13 .zs-side{border-right:0!important;border-bottom:1px solid currentColor;flex-direction:row!important;align-items:center;padding:0 0 12px!important}
+  .zs-20{grid-template-columns:minmax(0,1fr)!important}
+  .zs-20 .zs-wide{grid-column:auto!important}
+  .zs-09 .zs-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .zs-02 .zs-title{font-size:34px!important}
+  .zs-02 .zs-body{columns:1}
+}
