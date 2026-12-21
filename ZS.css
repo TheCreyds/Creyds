@@ -98,7 +98,7 @@
 .zs-11 .zs-inner{padding:18px;background:color-mix(in srgb,currentColor 4%,transparent);border:1px solid currentColor}
 .zs-11 .zs-filmhead{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:2px}
 .zs-11 .zs-title{font:600 32px 'Cormorant Garamond',serif;text-align:center;margin:25px 0 17px}
-.zs-11 .zs-body{max-width:450px;margin:auto}
+.zs-11 .zs-body{max-width:450px;margin:auto}\n.zs-11 .zs-foot{text-align:center}
 /* 12 / LIBRARY ARCHIVE */
 .zs-12{padding:0 0 20px;border:1px solid currentColor}
 .zs-12 .zs-band{padding:10px 18px;background:color-mix(in srgb,currentColor 10%,transparent);border-bottom:1px solid currentColor}
