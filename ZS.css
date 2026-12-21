@@ -1,273 +1,160 @@
-/* =========================================================
-   ZS — ZACHARY SCHULZ
-   20 tablillas originales para Foroactivo / PHPBB3
-   CSS externo · fondos transparentes · color heredado
-   ========================================================= */
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Cormorant+Garamond:wght@500;600;700&display=swap');
-
-[class^="zs-"],[class*=" zs-"]{box-sizing:border-box;color:inherit}
-[class^="zs-"] *,[class*=" zs-"] *{box-sizing:border-box}
-[class^="zs-"] a,[class*=" zs-"] a{color:inherit;text-decoration:none}
-[class^="zs-"] strong,[class*=" zs-"] strong{color:inherit}
-[class^="zs-"] p,[class*=" zs-"] p{margin:0}
-[class^="zs-"] .zs-body,[class*=" zs-"] .zs-body{line-height:1.75}
-[class^="zs-"] .zs-meta,[class*=" zs-"] .zs-meta{font:10px 'DM Mono',monospace;letter-spacing:1.5px;text-transform:uppercase;opacity:.65}
-[class^="zs-"] .zs-title,[class*=" zs-"] .zs-title{line-height:1.05}
-[class^="zs-"] .zs-foot,[class*=" zs-"] .zs-foot{font:9px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;opacity:.55;margin-top:18px}
-[class^="zs-"] .zs-body b,[class*=" zs-"] .zs-body b{font-weight:700}
-[class^="zs-"] .zs-body i,[class*=" zs-"] .zs-body i{opacity:.85}
-[class^="zs-"] .zs-line,[class*=" zs-"] .zs-line{height:1px;background:currentColor;opacity:.25;margin:15px 0}
-[class^="zs-"] .zs-tag,[class*=" zs-"] .zs-tag{display:inline-block;border:1px solid currentColor;padding:4px 8px;font:9px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase;opacity:.7}
-[class^="zs-"] .zs-mark,[class*=" zs-"] .zs-mark{font:italic 12px 'Playfair Display',serif;opacity:.7}
-[class^="zs-"] .zs-content,[class*=" zs-"] .zs-content{font:13px 'DM Sans',sans-serif}
-[class^="zs-"] .zs-image,[class*=" zs-"] .zs-image{display:block;width:100%;height:150px;object-fit:cover;filter:grayscale(35%)}
-@media(max-width:520px){[class^="zs-"],[class*=" zs-"]{max-width:100%!important;margin-left:auto!important;margin-right:auto!important}[class^="zs-"] .zs-split,[class*=" zs-"] .zs-split{grid-template-columns:1fr!important}[class^="zs-"] .zs-image,[class*=" zs-"] .zs-image{height:125px}}
-@media(prefers-reduced-motion:reduce){[class^="zs-"] *,[class*=" zs-"] *{animation:none!important;transition:none!important}}
-
-/* 01 — TERMINAL / consola */
-.zs-01{max-width:570px;margin:25px auto;padding:22px;background:transparent;border:1px solid currentColor;font-family:'IBM Plex Mono',monospace}
-.zs-01 .zs-bar{display:flex;gap:7px;align-items:center;border-bottom:1px solid currentColor;padding-bottom:12px;opacity:.65}
-.zs-01 .zs-dot{width:7px;height:7px;border:1px solid currentColor;border-radius:50%}
-.zs-01 .zs-screen{padding:22px 4px 8px;font-size:12px;line-height:1.9}
-.zs-01 .zs-prompt:before{content:'>';margin-right:9px;font-weight:bold}
-.zs-01 .zs-title{font-size:21px;letter-spacing:-1px;margin:13px 0}
-.zs-01 .zs-cursor{display:inline-block;width:7px;height:14px;background:currentColor;vertical-align:middle;margin-left:4px;animation:zsblink 1s steps(2) infinite}
-@keyframes zsblink{50%{opacity:0}}
-
-/* 02 — EDITORIAL / revista */
-.zs-02{max-width:590px;margin:25px auto;padding:26px 30px;border-top:5px solid currentColor;border-bottom:1px solid currentColor}
-.zs-02 .zs-kicker{font:10px 'DM Mono',monospace;letter-spacing:3px;text-transform:uppercase}
-.zs-02 .zs-title{font:600 42px 'Cormorant Garamond',serif;letter-spacing:-1.5px;margin:13px 0}
-.zs-02 .zs-sub{font:italic 15px 'Cormorant Garamond',serif;opacity:.7;margin-bottom:18px}
-.zs-02 .zs-body{font:13px 'DM Sans',sans-serif;columns:2;column-gap:25px;text-align:justify}
-.zs-02 .zs-body:first-letter{font:600 38px 'Cormorant Garamond',serif;float:left;line-height:.8;padding:5px 6px 0 0}
+/* ZS — ZACHARY SCHULZ | 20 diseños decorativos para Foroactivo PHPBB3
+   CSS EXTERNO. Color de texto, títulos y marcos heredado del grupo activo.
+   No se fija un color de grupo: utiliza currentColor / inherit.
+*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&display=swap');
+.zs-01,.zs-02,.zs-03,.zs-04,.zs-05,.zs-06,.zs-07,.zs-08,.zs-09,.zs-10,.zs-11,.zs-12,.zs-13,.zs-14,.zs-15,.zs-16,.zs-17,.zs-18,.zs-19,.zs-20,
+.zs-01 *,.zs-02 *,.zs-03 *,.zs-04 *,.zs-05 *,.zs-06 *,.zs-07 *,.zs-08 *,.zs-09 *,.zs-10 *,.zs-11 *,.zs-12 *,.zs-13 *,.zs-14 *,.zs-15 *,.zs-16 *,.zs-17 *,.zs-18 *,.zs-19 *,.zs-20 *{box-sizing:border-box}
+.zs-01,.zs-02,.zs-03,.zs-04,.zs-05,.zs-06,.zs-07,.zs-08,.zs-09,.zs-10,.zs-11,.zs-12,.zs-13,.zs-14,.zs-15,.zs-16,.zs-17,.zs-18,.zs-19,.zs-20{max-width:590px;width:100%;margin:30px auto;color:inherit;font-family:'DM Sans',Arial,sans-serif;font-size:13px;line-height:1.75;text-align:left;position:relative;isolation:isolate}
+.zs-01 p,.zs-02 p,.zs-03 p,.zs-04 p,.zs-05 p,.zs-06 p,.zs-07 p,.zs-08 p,.zs-09 p,.zs-10 p,.zs-11 p,.zs-12 p,.zs-13 p,.zs-14 p,.zs-15 p,.zs-16 p,.zs-17 p,.zs-18 p,.zs-19 p,.zs-20 p{margin:0;padding:0}
+.zs-01 a,.zs-02 a,.zs-03 a,.zs-04 a,.zs-05 a,.zs-06 a,.zs-07 a,.zs-08 a,.zs-09 a,.zs-10 a,.zs-11 a,.zs-12 a,.zs-13 a,.zs-14 a,.zs-15 a,.zs-16 a,.zs-17 a,.zs-18 a,.zs-19 a,.zs-20 a{color:inherit;text-decoration:none}
+.zs-meta{font:9px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase;opacity:.68}
+.zs-title{font-family:'Playfair Display',serif;font-weight:600;line-height:1.08;color:inherit}
+.zs-body{font:13px 'DM Sans',sans-serif;line-height:1.85;text-align:justify;color:inherit}
+.zs-foot{font:9px 'DM Mono',monospace;letter-spacing:1.6px;text-transform:uppercase;opacity:.58;margin-top:20px}
+.zs-rule{height:1px;background:currentColor;opacity:.3;margin:16px 0}
+.zs-chip{display:inline-block;border:1px solid currentColor;padding:3px 9px;font:9px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}
+.zs-no{font:10px 'DM Mono',monospace;letter-spacing:2px;opacity:.6}
+@keyframes zs-rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zs-glow{0%,100%{opacity:.45}50%{opacity:.9}}
+@keyframes zs-scan{0%{background-position:0 -80px}100%{background-position:0 220px}}
+@keyframes zs-turn{to{transform:rotate(360deg)}}
+@keyframes zs-blink{50%{opacity:0}}
+/* 01 / OBSIDIAN TERMINAL */
+.zs-01{padding:25px 27px;border:1px solid currentColor;outline:1px solid currentColor;outline-offset:5px;background:linear-gradient(135deg,color-mix(in srgb,currentColor 8%,transparent),transparent 48%);font-family:'DM Mono',monospace}
+.zs-01:before{content:"";position:absolute;inset:7px;border:1px dashed currentColor;opacity:.2;pointer-events:none}
+.zs-01 .zs-top{display:flex;justify-content:space-between;border-bottom:1px solid currentColor;padding-bottom:12px;opacity:.75}
+.zs-01 .zs-title{font:600 27px 'Space Grotesk',sans-serif;letter-spacing:2px;margin:22px 0 12px}
+.zs-01 .zs-prompt{font:11px 'DM Mono',monospace;line-height:2}
+.zs-01 .zs-prompt:before{content:"▸ ";opacity:.7}
+.zs-01 .zs-cursor{display:inline-block;width:7px;height:15px;background:currentColor;margin-left:5px;vertical-align:middle;animation:zs-blink 1s steps(2) infinite}
+.zs-01 .zs-body{font:12px 'DM Mono',monospace;text-align:left}
+.zs-01 .zs-foot{border-top:1px solid currentColor;padding-top:12px}
+/* 02 / EDITORIAL */
+.zs-02{padding:30px 34px;border-top:7px double currentColor;border-bottom:1px solid currentColor;background:linear-gradient(90deg,color-mix(in srgb,currentColor 5%,transparent),transparent 32%)}
+.zs-02 .zs-kicker{font:9px 'DM Mono',monospace;letter-spacing:3px;border-bottom:1px solid currentColor;padding-bottom:12px}
+.zs-02 .zs-title{font:600 43px 'Cormorant Garamond',serif;letter-spacing:-1px;margin:18px 0 4px}
+.zs-02 .zs-sub{font:italic 15px 'Libre Baskerville',serif;opacity:.7;margin-bottom:22px}
+.zs-02 .zs-body{font:12px 'Libre Baskerville',serif;line-height:2;columns:2;column-gap:27px}
 .zs-02 .zs-foot{display:flex;justify-content:space-between;border-top:1px solid currentColor;padding-top:12px}
-
-/* 03 — CASE FILE / expediente */
-.zs-03{max-width:560px;margin:25px auto;padding:20px;border:1px dashed currentColor;transform:rotate(-.35deg)}
-.zs-03 .zs-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
-.zs-03 .zs-stamp{border:2px solid currentColor;padding:7px 10px;font:700 10px 'DM Mono',monospace;transform:rotate(7deg);opacity:.65}
-.zs-03 .zs-title{font:700 26px 'Space Grotesk',sans-serif;text-transform:uppercase;margin:15px 0 5px}
-.zs-03 .zs-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
-.zs-03 .zs-field{border-top:1px solid currentColor;padding-top:6px;font:10px 'DM Mono',monospace;opacity:.7}
-.zs-03 .zs-body{border-top:1px dashed currentColor;padding-top:15px;font:13px 'DM Sans',sans-serif;text-align:justify}
-
-/* 04 — BLUEPRINT / plano técnico */
-.zs-04{max-width:570px;margin:25px auto;padding:25px;border:1px solid currentColor;background-image:linear-gradient(to right,currentColor 1px,transparent 1px),linear-gradient(to bottom,currentColor 1px,transparent 1px);background-size:22px 22px;background-color:transparent}
-.zs-04 .zs-panel{padding:18px;background:rgba(128,128,128,.08);border:1px solid currentColor}
-.zs-04 .zs-title{font:600 25px 'Space Grotesk',sans-serif;letter-spacing:-1px;margin:10px 0}
-.zs-04 .zs-coords{display:flex;justify-content:space-between;font:9px 'IBM Plex Mono',monospace;opacity:.65}
-.zs-04 .zs-body{font:12px 'DM Sans',sans-serif;text-align:justify}
-
-/* 05 — POLAROID / fotografía */
-.zs-05{max-width:410px;margin:25px auto;padding:17px 17px 23px;border:1px solid currentColor;transform:rotate(.6deg)}
-.zs-05 .zs-photo{height:190px;border:1px solid currentColor;display:flex;align-items:center;justify-content:center;font:10px 'DM Mono',monospace;letter-spacing:2px;opacity:.65}
-.zs-05 .zs-caption{font:italic 20px 'Cormorant Garamond',serif;margin:16px 4px 5px}
-.zs-05 .zs-body{font:12px 'DM Sans',sans-serif;margin:10px 4px 0}
+/* 03 / DOSSIER */
+.zs-03{padding:24px;border:1px solid currentColor;box-shadow:7px 7px 0 color-mix(in srgb,currentColor 18%,transparent)}
+.zs-03:before{content:"";position:absolute;top:0;left:24px;width:85px;height:5px;background:currentColor}
+.zs-03 .zs-head{display:flex;justify-content:space-between;align-items:center}
+.zs-03 .zs-stamp{border:2px solid currentColor;padding:5px 10px;font:700 10px 'DM Mono',monospace;transform:rotate(7deg)}
+.zs-03 .zs-title{font:700 30px 'Space Grotesk',sans-serif;text-transform:uppercase;margin:18px 0 4px}
+.zs-03 .zs-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.zs-03 .zs-field{border:1px solid currentColor;padding:8px;font:10px 'DM Mono',monospace}
+.zs-03 .zs-body{border-top:1px dashed currentColor;padding-top:15px}
+/* 04 / ARCHITECT BLUEPRINT */
+.zs-04{padding:17px;border:1px solid currentColor;background-image:linear-gradient(to right,color-mix(in srgb,currentColor 12%,transparent) 1px,transparent 1px),linear-gradient(to bottom,color-mix(in srgb,currentColor 12%,transparent) 1px,transparent 1px);background-size:18px 18px}
+.zs-04 .zs-inner{padding:22px;border:1px solid currentColor;background:color-mix(in srgb,currentColor 4%,transparent)}
+.zs-04 .zs-title{font:600 29px 'Space Grotesk',sans-serif;margin:18px 0 12px}
+.zs-04 .zs-coords{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:1px}
+.zs-04 .zs-body{font-size:12px}
+/* 05 / POLAROID GALLERY */
+.zs-05{max-width:470px;padding:17px 17px 25px;border:1px solid currentColor;box-shadow:0 10px 28px color-mix(in srgb,currentColor 15%,transparent);transform:rotate(-.5deg)}
+.zs-05 .zs-photo{height:205px;border:1px solid currentColor;display:flex;align-items:center;justify-content:center;position:relative;background:repeating-linear-gradient(135deg,transparent 0 12px,color-mix(in srgb,currentColor 5%,transparent) 12px 13px)}
+.zs-05 .zs-photo:after{content:"ZS / FRAME 05";position:absolute;bottom:8px;right:10px;font:8px 'DM Mono',monospace;letter-spacing:2px}
+.zs-05 .zs-title{font:italic 26px 'Cormorant Garamond',serif;margin:16px 5px 5px}
+.zs-05 .zs-body{margin:0 5px;font-size:12px}
 .zs-05 .zs-foot{text-align:right}
-
-/* 06 — MINIMAL / espacio */
-.zs-06{max-width:520px;margin:40px auto;padding:12px 8px}
-.zs-06 .zs-number{font:10px 'DM Mono',monospace;letter-spacing:3px;opacity:.5}
-.zs-06 .zs-title{font:500 36px 'Space Grotesk',sans-serif;letter-spacing:-2px;margin:30px 0 8px}
-.zs-06 .zs-sub{font:italic 14px 'Cormorant Garamond',serif;opacity:.65;margin-bottom:28px}
-.zs-06 .zs-body{max-width:440px;font:13px 'DM Sans',sans-serif;text-align:justify}
-.zs-06 .zs-foot{margin-top:35px;letter-spacing:3px}
-
-/* 07 — CHAT / mensajes */
-.zs-07{max-width:470px;margin:25px auto;padding:20px;border:1px solid currentColor}
-.zs-07 .zs-chathead{display:flex;gap:12px;align-items:center;border-bottom:1px solid currentColor;padding-bottom:14px}
-.zs-07 .zs-avatar{width:38px;height:38px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:16px 'Space Grotesk',sans-serif}
-.zs-07 .zs-title{font:600 15px 'DM Sans',sans-serif}
-.zs-07 .zs-bubble{margin:18px 0 0 auto;padding:13px 15px;max-width:90%;border:1px solid currentColor;border-radius:13px 13px 2px 13px;font:12px 'DM Sans',sans-serif;line-height:1.7}
-.zs-07 .zs-time{text-align:right;font:9px 'DM Mono',monospace;opacity:.55;margin-top:7px}
-
-/* 08 — NOTEBOOK / cuaderno */
-.zs-08{max-width:540px;margin:25px auto;padding:25px 28px 25px 48px;border:1px solid currentColor;background-image:linear-gradient(90deg,transparent 0 29px,currentColor 30px,transparent 31px),repeating-linear-gradient(transparent 0 27px,currentColor 28px,transparent 29px);background-size:100% 100%;background-color:transparent}
-.zs-08 .zs-title{font:italic 25px 'Cormorant Garamond',serif;margin:0 0 18px}
-.zs-08 .zs-body{font:13px 'DM Sans',sans-serif;line-height:29px;text-align:justify}
-.zs-08 .zs-foot{padding-top:12px}
-
-/* 09 — DATA / dashboard */
-.zs-09{max-width:580px;margin:25px auto;padding:20px;border:1px solid currentColor;font-family:'DM Sans',sans-serif}
-.zs-09 .zs-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.zs-09 .zs-title{font:700 24px 'Space Grotesk',sans-serif}
-.zs-09 .zs-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
-.zs-09 .zs-stat{padding:10px 8px;border:1px solid currentColor}
-.zs-09 .zs-stat b{display:block;font:600 17px 'Space Grotesk',sans-serif}
-.zs-09 .zs-stat small{font:9px 'DM Mono',monospace;opacity:.6;text-transform:uppercase}
-.zs-09 .zs-body{font-size:12px;text-align:justify}
-
-/* 10 — POSTCARD / postal */
-.zs-10{max-width:550px;margin:25px auto;padding:20px;border:1px solid currentColor}
-.zs-10 .zs-posttop{display:flex;justify-content:space-between;border-bottom:1px solid currentColor;padding-bottom:12px}
-.zs-10 .zs-title{font:italic 30px 'Cormorant Garamond',serif;margin:22px 0 12px}
-.zs-10 .zs-body{font:13px 'Cormorant Garamond',serif;line-height:1.8;text-align:justify}
-.zs-10 .zs-sign{font:italic 22px 'Cormorant Garamond',serif;text-align:right;margin-top:20px}
-.zs-10 .zs-foot{border-top:1px solid currentColor;padding-top:10px}
-
-/* 11 — FILM / fotograma */
-.zs-11{max-width:570px;margin:25px auto;padding:18px 22px;border:7px double currentColor}
-.zs-11 .zs-filmhead{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:2px;opacity:.65}
-.zs-11 .zs-title{font:500 32px 'Cormorant Garamond',serif;text-align:center;margin:28px 0 18px}
-.zs-11 .zs-body{font:13px 'DM Sans',sans-serif;text-align:justify;max-width:460px;margin:auto}
-.zs-11 .zs-foot{text-align:center;margin-top:25px}
-
-/* 12 — ARCHIVE / biblioteca */
-.zs-12{max-width:560px;margin:25px auto;padding:0 0 18px;border-bottom:3px double currentColor}
-.zs-12 .zs-spine{border-left:7px solid currentColor;padding:18px 20px}
-.zs-12 .zs-index{font:10px 'DM Mono',monospace;letter-spacing:2px;opacity:.55}
-.zs-12 .zs-title{font:600 28px 'Cormorant Garamond',serif;margin:12px 0}
-.zs-12 .zs-body{font:13px 'DM Sans',sans-serif;text-align:justify}
-.zs-12 .zs-foot{padding-left:27px}
-
-/* 13 — SPLIT / dos columnas */
-.zs-13{max-width:590px;margin:25px auto;display:grid;grid-template-columns:145px 1fr;gap:22px;align-items:stretch}
-.zs-13 .zs-side{border-right:1px solid currentColor;padding:18px 15px 18px 0;display:flex;flex-direction:column;justify-content:space-between}
-.zs-13 .zs-monogram{font:600 54px 'Cormorant Garamond',serif;line-height:1}
+/* 06 / MODERNIST FRAME */
+.zs-06{padding:32px;border:1px solid currentColor}
+.zs-06:before,.zs-06:after{content:"";position:absolute;width:42px;height:42px;border-color:currentColor;border-style:solid}
+.zs-06:before{top:-5px;left:-5px;border-width:3px 0 0 3px}.zs-06:after{bottom:-5px;right:-5px;border-width:0 3px 3px 0}
+.zs-06 .zs-no{display:block;border-bottom:1px solid currentColor;padding-bottom:12px}
+.zs-06 .zs-title{font:700 38px 'Manrope',sans-serif;letter-spacing:-2px;margin:25px 0 8px}
+.zs-06 .zs-sub{font:italic 14px 'Cormorant Garamond',serif;opacity:.7}
+.zs-06 .zs-body{max-width:470px;margin-top:25px}
+/* 07 / PRIVATE MESSAGES */
+.zs-07{padding:22px;border:1px solid currentColor;border-radius:18px 3px 18px 3px;background:linear-gradient(145deg,color-mix(in srgb,currentColor 7%,transparent),transparent 55%)}
+.zs-07 .zs-head{display:flex;align-items:center;gap:13px;border-bottom:1px solid currentColor;padding-bottom:15px}
+.zs-07 .zs-avatar{width:48px;height:48px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:600 17px 'Space Grotesk',sans-serif;box-shadow:inset 0 0 0 4px color-mix(in srgb,currentColor 9%,transparent)}
+.zs-07 .zs-bubble{margin:19px 0 0 auto;max-width:92%;padding:15px 17px;border:1px solid currentColor;border-radius:14px 14px 2px 14px;font-size:12px;line-height:1.8}
+.zs-07 .zs-time{text-align:right;font:9px 'DM Mono',monospace;opacity:.6;margin-top:7px}
+/* 08 / HANDWRITTEN JOURNAL */
+.zs-08{padding:27px 30px 25px 55px;border:1px solid currentColor;background-image:linear-gradient(90deg,transparent 0 38px,color-mix(in srgb,currentColor 45%,transparent) 39px,transparent 40px),repeating-linear-gradient(transparent 0 29px,color-mix(in srgb,currentColor 15%,transparent) 30px,transparent 31px)}
+.zs-08:before{content:"";position:absolute;left:10px;top:0;bottom:0;border-left:1px dashed currentColor;opacity:.4}
+.zs-08 .zs-title{font:italic 27px 'Cormorant Garamond',serif;margin-bottom:17px}
+.zs-08 .zs-body{font:13px 'Libre Baskerville',serif;line-height:2.25}
+/* 09 / ANALYTICS PANEL */
+.zs-09{padding:23px;border:1px solid currentColor;box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs-09 .zs-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid currentColor;padding-bottom:13px}
+.zs-09 .zs-title{font:700 25px 'Space Grotesk',sans-serif}
+.zs-09 .zs-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:17px 0}
+.zs-09 .zs-stat{border:1px solid currentColor;padding:12px 8px;text-align:center}
+.zs-09 .zs-stat b{display:block;font:700 22px 'Space Grotesk',sans-serif}
+.zs-09 .zs-stat small{font:8px 'DM Mono',monospace;letter-spacing:1px}
+.zs-09 .zs-body{font-size:12px}
+/* 10 / AIRMAIL */
+.zs-10{padding:25px;border:3px solid currentColor;outline:1px dashed currentColor;outline-offset:5px}
+.zs-10 .zs-posthead{display:flex;justify-content:space-between;border-bottom:1px dashed currentColor;padding-bottom:12px}
+.zs-10 .zs-title{font:italic 34px 'Cormorant Garamond',serif;margin:24px 0 12px}
+.zs-10 .zs-body{font:13px 'Libre Baskerville',serif;line-height:2}
+.zs-10 .zs-sign{font:italic 24px 'Cormorant Garamond',serif;text-align:right;margin-top:20px}
+/* 11 / CINEMA REEL */
+.zs-11{padding:24px 30px;border:8px double currentColor;background:repeating-linear-gradient(90deg,transparent 0 17px,color-mix(in srgb,currentColor 7%,transparent) 17px 19px)}
+.zs-11 .zs-inner{padding:18px;background:color-mix(in srgb,currentColor 4%,transparent);border:1px solid currentColor}
+.zs-11 .zs-filmhead{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:2px}
+.zs-11 .zs-title{font:600 32px 'Cormorant Garamond',serif;text-align:center;margin:25px 0 17px}
+.zs-11 .zs-body{max-width:450px;margin:auto}
+/* 12 / LIBRARY ARCHIVE */
+.zs-12{padding:0 0 20px;border:1px solid currentColor}
+.zs-12 .zs-band{padding:10px 18px;background:color-mix(in srgb,currentColor 10%,transparent);border-bottom:1px solid currentColor}
+.zs-12 .zs-inner{padding:22px 25px}
+.zs-12 .zs-title{font:600 29px 'Cormorant Garamond',serif;margin:13px 0}
+.zs-12 .zs-index{font:9px 'DM Mono',monospace;letter-spacing:2px;opacity:.6}
+/* 13 / SPLIT PROFILE */
+.zs-13{display:grid;grid-template-columns:155px minmax(0,1fr);border:1px solid currentColor}
+.zs-13 .zs-side{padding:20px 16px;border-right:1px solid currentColor;background:linear-gradient(160deg,color-mix(in srgb,currentColor 10%,transparent),transparent 70%);display:flex;flex-direction:column;justify-content:space-between}
+.zs-13 .zs-monogram{font:600 65px 'Cormorant Garamond',serif;line-height:1}
 .zs-13 .zs-title{font:600 21px 'Space Grotesk',sans-serif;margin:12px 0}
-.zs-13 .zs-main{padding:12px 0}
-.zs-13 .zs-body{font:12px 'DM Sans',sans-serif;text-align:justify}
-.zs-13 .zs-foot{margin-top:20px}
-@media(max-width:520px){.zs-13{grid-template-columns:1fr}.zs-13 .zs-side{border-right:0;border-bottom:1px solid currentColor;flex-direction:row;align-items:center;padding:0 0 12px}}
-
-/* 14 — TICKET / entrada */
-.zs-14{max-width:530px;margin:25px auto;display:grid;grid-template-columns:1fr 75px;border:1px solid currentColor}
-.zs-14 .zs-ticketmain{padding:20px}
-.zs-14 .zs-ticketstub{border-left:1px dashed currentColor;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font:10px 'DM Mono',monospace;letter-spacing:3px;text-transform:uppercase}
-.zs-14 .zs-title{font:700 24px 'Space Grotesk',sans-serif;margin:12px 0}
-.zs-14 .zs-body{font:12px 'DM Sans',sans-serif;text-align:justify}
-
-/* 15 — SOUND / reproductor */
-.zs-15{max-width:500px;margin:25px auto;padding:22px;border:1px solid currentColor}
+.zs-13 .zs-main{padding:23px}
+.zs-13 .zs-body{font-size:12px}
+/* 14 / VIP TICKET */
+.zs-14{display:grid;grid-template-columns:minmax(0,1fr) 78px;border:2px solid currentColor;border-radius:8px;overflow:hidden}
+.zs-14 .zs-ticketmain{padding:22px}
+.zs-14 .zs-ticketstub{border-left:2px dashed currentColor;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font:10px 'DM Mono',monospace;letter-spacing:3px;padding:10px}
+.zs-14 .zs-title{font:700 27px 'Space Grotesk',sans-serif;margin:13px 0}
+.zs-14 .zs-body{font-size:12px}
+/* 15 / SOUND WAVE */
+.zs-15{padding:23px;border:1px solid currentColor;border-radius:4px 22px 4px 22px}
 .zs-15 .zs-track{display:flex;align-items:center;gap:15px}
-.zs-15 .zs-play{width:44px;height:44px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:15px}
-.zs-15 .zs-title{font:600 19px 'Space Grotesk',sans-serif}
-.zs-15 .zs-wave{height:25px;margin:18px 0;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 7px);opacity:.25;clip-path:polygon(0 45%,5% 20%,10% 70%,15% 5%,20% 85%,25% 30%,30% 60%,35% 10%,40% 90%,45% 30%,50% 65%,55% 15%,60% 75%,65% 25%,70% 95%,75% 30%,80% 65%,85% 15%,90% 70%,95% 25%,100% 50%)}
-.zs-15 .zs-body{font:12px 'DM Sans',sans-serif;text-align:justify}
-
-/* 16 — POLAR / brújula */
-.zs-16{max-width:540px;margin:25px auto;padding:25px;border:1px solid currentColor;border-radius:48% 48% 2px 2px / 12% 12% 2px 2px;text-align:center}
-.zs-16 .zs-compass{font:30px 'Cormorant Garamond',serif;opacity:.65}
-.zs-16 .zs-title{font:600 26px 'Cormorant Garamond',serif;margin:12px 0}
-.zs-16 .zs-body{font:12px 'DM Sans',sans-serif;text-align:justify}
-.zs-16 .zs-foot{margin-top:18px}
-
-/* 17 — BRUTAL / bloques */
-.zs-17{max-width:560px;margin:25px auto;padding:0;border:3px solid currentColor}
-.zs-17 .zs-blockhead{padding:20px;border-bottom:3px solid currentColor}
-.zs-17 .zs-title{font:700 34px 'Space Grotesk',sans-serif;letter-spacing:-2px;text-transform:uppercase}
-.zs-17 .zs-sub{font:10px 'DM Mono',monospace;letter-spacing:2px;margin-top:8px}
-.zs-17 .zs-body{padding:22px;font:13px 'DM Sans',sans-serif;text-align:justify}
-.zs-17 .zs-foot{padding:0 22px 18px}
-
-/* 18 — CONFIDENTIAL / redacción */
-.zs-18{max-width:540px;margin:25px auto;padding:24px;border:1px solid currentColor;position:relative}
-.zs-18:after{content:'CONFIDENTIAL';position:absolute;right:15px;top:14px;font:9px 'DM Mono',monospace;letter-spacing:2px;opacity:.35}
-.zs-18 .zs-title{font:600 25px 'Space Grotesk',sans-serif;margin:18px 0 5px}
+.zs-15 .zs-play{width:48px;height:48px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:17px;box-shadow:0 0 0 5px color-mix(in srgb,currentColor 8%,transparent)}
+.zs-15 .zs-title{font:600 20px 'Space Grotesk',sans-serif}
+.zs-15 .zs-wave{height:32px;margin:20px 0;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 7px);opacity:.35;clip-path:polygon(0 45%,4% 20%,8% 75%,12% 5%,16% 88%,20% 25%,24% 65%,28% 10%,32% 95%,36% 20%,40% 70%,44% 5%,48% 90%,52% 30%,56% 75%,60% 12%,64% 95%,68% 20%,72% 65%,76% 5%,80% 85%,84% 30%,88% 70%,92% 15%,96% 80%,100% 45%)}
+/* 16 / COMPASS */
+.zs-16{padding:30px 35px;border:1px solid currentColor;border-radius:48% 48% 8px 8px / 12% 12% 8px 8px;text-align:center}
+.zs-16:before{content:"✧";position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:22px;animation:zs-glow 3s ease-in-out infinite}
+.zs-16 .zs-compass{font-size:34px;margin:18px 0 5px}
+.zs-16 .zs-title{font:600 28px 'Cormorant Garamond',serif;margin:12px 0}
+.zs-16 .zs-body{text-align:justify}
+/* 17 / BOLD POSTER */
+.zs-17{border:3px solid currentColor;box-shadow:8px 8px 0 color-mix(in srgb,currentColor 18%,transparent)}
+.zs-17 .zs-head{padding:23px;border-bottom:3px solid currentColor;background:repeating-linear-gradient(135deg,transparent 0 13px,color-mix(in srgb,currentColor 6%,transparent) 13px 14px)}
+.zs-17 .zs-title{font:800 39px 'Manrope',sans-serif;letter-spacing:-2px;text-transform:uppercase}
+.zs-17 .zs-body{padding:23px}
+.zs-17 .zs-foot{padding:0 23px 20px}
+/* 18 / CLASSIFIED FILE */
+.zs-18{padding:25px;border:1px solid currentColor;outline:1px solid currentColor;outline-offset:-7px}
+.zs-18:after{content:"CLASSIFIED";position:absolute;top:22px;right:23px;border:1px solid currentColor;padding:4px 8px;font:9px 'DM Mono',monospace;letter-spacing:2px;transform:rotate(5deg);opacity:.7}
+.zs-18 .zs-title{font:600 27px 'Space Grotesk',sans-serif;margin:22px 0 14px}
+.zs-18 .zs-body{font:12px 'DM Mono',monospace;line-height:2}
 .zs-18 .zs-redact{background:currentColor;color:transparent;padding:0 5px}
-.zs-18 .zs-body{font:12px 'IBM Plex Mono',monospace;line-height:1.85;text-align:justify}
-
-/* 19 — SERIF / carta íntima */
-.zs-19{max-width:520px;margin:30px auto;padding:30px 34px;border-top:1px solid currentColor;border-bottom:1px solid currentColor}
-.zs-19 .zs-date{font:italic 13px 'Cormorant Garamond',serif;text-align:right;opacity:.65}
-.zs-19 .zs-title{font:500 29px 'Cormorant Garamond',serif;margin:22px 0}
-.zs-19 .zs-body{font:14px 'Cormorant Garamond',serif;line-height:1.9;text-align:justify}
-.zs-19 .zs-sign{font:italic 21px 'Cormorant Garamond',serif;text-align:right;margin-top:22px}
-
-/* 20 — MOSAIC / composición modular */
-.zs-20{max-width:580px;margin:25px auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.zs-20 .zs-tile{border:1px solid currentColor;padding:15px;min-height:85px}
+/* 19 / CORRESPONDENCE */
+.zs-19{padding:31px 35px;border-top:3px double currentColor;border-bottom:3px double currentColor;background:linear-gradient(180deg,transparent,color-mix(in srgb,currentColor 4%,transparent))}
+.zs-19 .zs-date{font:italic 13px 'Cormorant Garamond',serif;text-align:right;opacity:.7}
+.zs-19 .zs-title{font:500 31px 'Cormorant Garamond',serif;margin:24px 0}
+.zs-19 .zs-body{font:14px 'Libre Baskerville',serif;line-height:2.05}
+.zs-19 .zs-sign{font:italic 23px 'Cormorant Garamond',serif;text-align:right;margin-top:22px}
+/* 20 / MOSAIC */
+.zs-20{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.zs-20 .zs-tile{position:relative;border:1px solid currentColor;padding:17px;min-height:100px;background:linear-gradient(145deg,color-mix(in srgb,currentColor 6%,transparent),transparent 65%)}
 .zs-20 .zs-wide{grid-column:1/-1}
-.zs-20 .zs-big{font:600 38px 'Space Grotesk',sans-serif;line-height:1}
-.zs-20 .zs-title{font:600 20px 'Space Grotesk',sans-serif;margin:7px 0}
-.zs-20 .zs-body{font:12px 'DM Sans',sans-serif;text-align:justify}
-.zs-20 .zs-foot{margin-top:10px}
-@media(max-width:520px){.zs-20{grid-template-columns:1fr}.zs-20 .zs-wide{grid-column:auto}}
-
-/* =========================================================
-   FOROACTIVO / PHPBB3 — CAPA DE COMPATIBILIDAD
-   Mantiene los estilos aislados y evita que el tema del foro
-   sobrescriba la presentación de las tablillas ZS.
-   ========================================================= */
-[class^="zs-"],[class*=" zs-"],
-[class^="zs-"] *,[class*=" zs-"] *{
-  box-sizing:border-box!important;
-  color:inherit;
-}
-[class^="zs-"],[class*=" zs-"]{
-  float:none!important;
-  clear:both;
-  text-indent:0!important;
-  text-transform:none;
-  letter-spacing:normal;
-  line-height:normal;
-}
-[class^="zs-"] p,[class*=" zs-"] p{
-  margin:0!important;
-  padding:0!important;
-}
-[class^="zs-"] .zs-title,[class*=" zs-"] .zs-title{
-  display:block!important;
-  color:inherit!important;
-  background:transparent!important;
-  border:0;
-}
-[class^="zs-"] .zs-body,[class*=" zs-"] .zs-body{
-  display:block!important;
-  color:inherit!important;
-  background:transparent!important;
-  font-size:13px;
-  line-height:1.75!important;
-}
-[class^="zs-"] .zs-meta,[class*=" zs-"] .zs-meta,
-[class^="zs-"] .zs-foot,[class*=" zs-"] .zs-foot{
-  color:inherit!important;
-}
-[class^="zs-"] a,[class*=" zs-"] a,
-[class^="zs-"] a:link,[class*=" zs-"] a:link,
-[class^="zs-"] a:visited,[class*=" zs-"] a:visited{
-  color:inherit!important;
-  text-decoration:none!important;
-}
-.zs-01,.zs-02,.zs-03,.zs-04,.zs-05,.zs-06,.zs-07,.zs-08,.zs-09,.zs-10,
-.zs-11,.zs-12,.zs-13,.zs-14,.zs-15,.zs-16,.zs-17,.zs-18,.zs-19,.zs-20{
-  width:100%!important;
-  max-width:590px!important;
-  margin:25px auto!important;
-  overflow:hidden;
-  background-color:transparent!important;
-  color:inherit!important;
-  font-family:'DM Sans',Arial,sans-serif;
-  text-align:left;
-}
-.zs-01 .zs-bar,.zs-07 .zs-chathead,.zs-09 .zs-top,.zs-10 .zs-posttop,
-.zs-11 .zs-filmhead,.zs-15 .zs-track{
-  display:flex!important;
-}
-.zs-03 .zs-head,.zs-04 .zs-coords,.zs-09 .zs-stats,.zs-13,.zs-14,.zs-20{
-  display:grid!important;
-}
-.zs-03 .zs-fields{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
-.zs-09 .zs-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
-.zs-13{grid-template-columns:145px minmax(0,1fr)!important}
-.zs-14{grid-template-columns:minmax(0,1fr) 75px!important}
-.zs-20{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-.zs-20 .zs-wide{grid-column:1/-1!important}
-.zs-13 .zs-side{display:flex!important}
-.zs-14 .zs-ticketstub{display:flex!important}
-.zs-05 .zs-photo{display:flex!important}
-.zs-07 .zs-avatar,.zs-15 .zs-play{display:grid!important}
-.zs-16{text-align:center!important}
-.zs-02 .zs-body{columns:2;column-gap:25px}
-.zs-18 .zs-redact{background:currentColor!important;color:transparent!important}
-@media(max-width:520px){
-  .zs-13{grid-template-columns:minmax(0,1fr)!important}
-  .zs-13 .zs-side{border-right:0!important;border-bottom:1px solid currentColor;flex-direction:row!important;align-items:center;padding:0 0 12px!important}
-  .zs-20{grid-template-columns:minmax(0,1fr)!important}
-  .zs-20 .zs-wide{grid-column:auto!important}
-  .zs-09 .zs-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important}
-  .zs-02 .zs-title{font-size:34px!important}
-  .zs-02 .zs-body{columns:1}
-}
+.zs-20 .zs-big{font:700 43px 'Space Grotesk',sans-serif;line-height:1.1}
+.zs-20 .zs-title{font:600 20px 'Space Grotesk',sans-serif;margin:8px 0}
+.zs-20 .zs-body{font-size:12px}
+.zs-20 .zs-tile:after{content:"";position:absolute;right:8px;top:8px;width:7px;height:7px;border:1px solid currentColor;opacity:.45}
+@media(max-width:520px){.zs-02 .zs-title{font-size:34px}.zs-02 .zs-body{columns:1}.zs-13{grid-template-columns:1fr}.zs-13 .zs-side{border-right:0;border-bottom:1px solid currentColor;flex-direction:row;align-items:center}.zs-20{grid-template-columns:1fr}.zs-20 .zs-wide{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.zs-01 *,.zs-16 *{animation:none!important;transition:none!important}}
