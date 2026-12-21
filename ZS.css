@@ -193,3 +193,112 @@
 .zs15 .zs15-end{margin-top:17px}
 .zs16 .zs16-end{margin-top:15px}
 .zs19 .zs19-end{margin-top:17px}
+
+
+/* ZS / SIGNATURE EDITION — visual refinement */
+.zs01,.zs02,.zs03,.zs04,.zs05,.zs06,.zs07,.zs08,.zs09,.zs10,.zs11,.zs12,.zs13,.zs14,.zs15,.zs16,.zs17,.zs18,.zs19,.zs20{overflow:hidden;border-color:currentColor}
+.zs01{padding:30px 34px;background:linear-gradient(135deg,color-mix(in srgb,currentColor 10%,transparent),transparent 38%,color-mix(in srgb,currentColor 5%,transparent));border:1px solid currentColor;box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent),inset 0 0 0 6px color-mix(in srgb,currentColor 28%,transparent),8px 12px 0 color-mix(in srgb,currentColor 8%,transparent)}
+.zs01:after{content:"";position:absolute;width:150px;height:150px;right:-55px;bottom:-65px;border:1px solid currentColor;border-radius:50%;box-shadow:0 0 0 12px color-mix(in srgb,currentColor 5%,transparent),0 0 0 26px color-mix(in srgb,currentColor 4%,transparent);opacity:.35;pointer-events:none}
+.zs01 .zs01-command{font-size:clamp(25px,5vw,39px);letter-spacing:2px;text-shadow:2px 2px 0 color-mix(in srgb,currentColor 18%,transparent)}
+.zs01 .zs01-log{background:linear-gradient(90deg,color-mix(in srgb,currentColor 9%,transparent),transparent);border-left:3px double currentColor;padding:13px 17px}
+.zs02{padding:25px 29px;border:1px solid currentColor;border-top:8px double currentColor;border-bottom:5px double currentColor;background:linear-gradient(90deg,transparent 0 7%,color-mix(in srgb,currentColor 4%,transparent) 7.1% 7.3%,transparent 7.4%)}
+.zs02 .zs02-brand{font-size:clamp(30px,6vw,46px);letter-spacing:-2px;text-shadow:1px 1px 0 color-mix(in srgb,currentColor 25%,transparent)}
+.zs02 .zs02-mast:after{content:"✦  ✦  ✦";display:block;letter-spacing:5px;font-size:11px;opacity:.65}
+.zs02 .zs02-headline{font-size:clamp(34px,7vw,49px);margin-top:28px}
+.zs02 .zs02-columns{column-rule:1px solid color-mix(in srgb,currentColor 30%,transparent);text-indent:1.5em}
+.zs03{padding:0 23px 24px;border:1px solid currentColor;box-shadow:7px 8px 0 color-mix(in srgb,currentColor 9%,transparent),inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent);background:linear-gradient(145deg,color-mix(in srgb,currentColor 7%,transparent),transparent 42%)}
+.zs03:after{content:"";position:absolute;right:16px;top:14px;width:48px;height:48px;border:1px solid currentColor;opacity:.18;transform:rotate(45deg)}
+.zs03 .zs03-tab{border:1px solid currentColor;border-bottom:0;box-shadow:3px -3px 0 color-mix(in srgb,currentColor 8%,transparent)}
+.zs03 .zs03-cover{padding-top:30px}
+.zs03 .zs03-title{font-size:clamp(32px,6vw,43px);letter-spacing:-1px}
+.zs03 .zs03-fields span{padding:10px 7px;background:linear-gradient(90deg,color-mix(in srgb,currentColor 5%,transparent),transparent)}
+.zs04{padding:20px;background-image:linear-gradient(to right,color-mix(in srgb,currentColor 12%,transparent) 1px,transparent 1px),linear-gradient(to bottom,color-mix(in srgb,currentColor 12%,transparent) 1px,transparent 1px);background-size:12px 12px;border:2px solid currentColor;box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs04 .zs04-sheet{border:1px solid currentColor;box-shadow:5px 5px 0 color-mix(in srgb,currentColor 12%,transparent)}
+.zs04 .zs04-content{padding:25px}
+.zs04 .zs04-title{font-size:clamp(30px,6vw,42px);letter-spacing:-1.5px}
+.zs04 .zs04-coords{letter-spacing:1.5px}
+.zs05{padding:24px;border:1px solid currentColor;background:linear-gradient(135deg,color-mix(in srgb,currentColor 8%,transparent),transparent 45%);box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs05 .zs05-grid{gap:10px;grid-template-rows:140px 105px}
+.zs05 .zs05-frame{border:1px solid currentColor;box-shadow:inset 0 0 0 4px color-mix(in srgb,currentColor 7%,transparent)}
+.zs05 .zs05-frame:first-child:before{content:"";position:absolute;inset:12px;border:1px solid currentColor;opacity:.25}
+.zs05 .zs05-caption{font-size:32px;border-bottom:1px solid currentColor;padding-bottom:10px}
+.zs06{padding:39px 42px;border:4px double currentColor;outline:1px solid currentColor;outline-offset:8px;background:radial-gradient(ellipse at center,color-mix(in srgb,currentColor 8%,transparent),transparent 68%)}
+.zs06:before,.zs06:after{width:58px;height:58px;box-shadow:0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs06 .zs06-title{font-size:clamp(38px,7vw,52px);text-shadow:1px 1px 0 color-mix(in srgb,currentColor 20%,transparent)}
+.zs06 .zs06-orn{letter-spacing:12px}
+.zs07{padding:25px;border:1px solid currentColor;border-radius:22px 4px 22px 4px;background:linear-gradient(145deg,color-mix(in srgb,currentColor 8%,transparent),transparent 55%);box-shadow:7px 8px 0 color-mix(in srgb,currentColor 8%,transparent)}
+.zs07 .zs07-head{padding-bottom:18px}
+.zs07 .zs07-avatar{width:54px;height:54px;border:2px solid currentColor;box-shadow:inset 0 0 0 4px color-mix(in srgb,currentColor 8%,transparent);font-size:17px}
+.zs07 .zs07-bubble{padding:15px 18px;background:color-mix(in srgb,currentColor 6%,transparent);box-shadow:0 4px 0 color-mix(in srgb,currentColor 6%,transparent)}
+.zs07 .zs07-bubble.alt{background:transparent;border-style:dashed}
+.zs08{padding:30px 32px 28px 82px;border:1px solid currentColor;box-shadow:6px 7px 0 color-mix(in srgb,currentColor 8%,transparent);background-image:linear-gradient(90deg,transparent 0 59px,color-mix(in srgb,currentColor 45%,transparent) 60px,transparent 61px),repeating-linear-gradient(transparent 0 30px,color-mix(in srgb,currentColor 17%,transparent) 31px,transparent 32px)}
+.zs08 .zs08-title{font-size:34px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+.zs08 .zs08-copy{line-height:2.25}
+.zs09{padding:26px;border:2px solid currentColor;background:linear-gradient(135deg,color-mix(in srgb,currentColor 8%,transparent),transparent 60%);box-shadow:inset 0 0 0 6px color-mix(in srgb,currentColor 6%,transparent),7px 8px 0 color-mix(in srgb,currentColor 8%,transparent)}
+.zs09 .zs09-head{padding:0 7px 16px}
+.zs09 .zs09-title{font-size:31px;letter-spacing:-1px}
+.zs09 .zs09-cell{padding:15px 7px;border:1px solid currentColor;background:color-mix(in srgb,currentColor 5%,transparent)}
+.zs09 .zs09-cell b{font-size:30px}
+.zs09 .zs09-progress{height:8px;padding:1px}
+.zs09 .zs09-progress i{height:4px}
+.zs09 .zs09-end{margin-top:17px}
+.zs10{padding:27px;border:1px solid currentColor;outline:1px dashed currentColor;outline-offset:6px;background:linear-gradient(90deg,transparent 0 62%,color-mix(in srgb,currentColor 5%,transparent) 62.2%,transparent 62.4%)}
+.zs10 .zs10-title{font-size:39px}
+.zs10 .zs10-stamp{width:76px;height:84px;border-width:4px;outline:1px dashed currentColor;outline-offset:3px}
+.zs10 .zs10-address{border-top:3px double currentColor}
+.zs11{padding:16px 27px;border-left:14px dotted currentColor;border-right:14px dotted currentColor;background:linear-gradient(90deg,color-mix(in srgb,currentColor 6%,transparent),transparent 18% 82%,color-mix(in srgb,currentColor 6%,transparent))}
+.zs11 .zs11-frame{padding:25px 17px;border-top:3px double currentColor;border-bottom:3px double currentColor}
+.zs11 .zs11-title{font-size:clamp(34px,7vw,45px);text-shadow:2px 2px 0 color-mix(in srgb,currentColor 18%,transparent)}
+.zs12{grid-template-columns:66px 1fr;border:1px solid currentColor;box-shadow:8px 9px 0 color-mix(in srgb,currentColor 12%,transparent);background:linear-gradient(90deg,color-mix(in srgb,currentColor 8%,transparent) 0 66px,transparent 66px)}
+.zs12 .zs12-spine{border-right:3px double currentColor;font-size:10px;letter-spacing:2px}
+.zs12 .zs12-page{padding:27px}
+.zs12 .zs12-title{font-size:clamp(27px,5vw,37px);line-height:1.15}
+.zs13{padding:23px;border:2px solid currentColor;display:grid;grid-template-columns:125px 1fr;gap:20px;background:linear-gradient(135deg,color-mix(in srgb,currentColor 8%,transparent),transparent 55%);box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs13 .zs13-photo{border:1px solid currentColor;min-height:155px;display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(135deg,transparent 0 8px,color-mix(in srgb,currentColor 6%,transparent) 8px 9px)}
+.zs13 .zs13-name{font-size:clamp(25px,5vw,36px);line-height:1.02;margin:13px 0}
+.zs13 .zs13-data{border-top:1px solid currentColor;margin-top:15px;padding-top:12px;font:10px/2 'DM Mono',monospace}
+.zs13 .zs13-foot{grid-column:1/-1;border-top:1px solid currentColor;padding-top:12px;display:flex;justify-content:space-between}
+.zs14{display:grid;grid-template-columns:1fr 54px;border:2px solid currentColor;background:linear-gradient(135deg,color-mix(in srgb,currentColor 8%,transparent),transparent 60%);box-shadow:7px 8px 0 color-mix(in srgb,currentColor 10%,transparent)}
+.zs14 .zs14-main{padding:27px}
+.zs14 .zs14-number{font:700 62px 'Space Grotesk',sans-serif;line-height:1;margin:18px 0 5px}
+.zs14 .zs14-title{font:600 30px 'Playfair Display',serif;margin-bottom:15px}
+.zs14 .zs14-stub{border-left:2px dashed currentColor;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;text-align:center;font:9px 'DM Mono',monospace;letter-spacing:2px;padding:10px}
+.zs15{padding:25px;border:1px solid currentColor;border-radius:4px 24px 4px 24px;background:linear-gradient(135deg,color-mix(in srgb,currentColor 9%,transparent),transparent 65%);box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs15 .zs15-head{gap:22px;padding-bottom:17px;border-bottom:1px solid currentColor}
+.zs15 .zs15-disc{width:86px;height:86px;border:2px solid currentColor;box-shadow:inset 0 0 0 8px color-mix(in srgb,currentColor 7%,transparent),inset 0 0 0 23px color-mix(in srgb,currentColor 12%,transparent);animation:zs-spin 12s linear infinite}
+.zs15 .zs15-track{font:600 25px 'Space Grotesk',sans-serif;margin:7px 0}
+.zs15 .zs15-bars{height:30px;align-items:end}
+.zs15 .zs15-bars i{width:5px;border-radius:3px 3px 0 0}
+.zs16{padding:28px;border:1px solid currentColor;background:radial-gradient(ellipse at 50% 15%,color-mix(in srgb,currentColor 9%,transparent),transparent 55%);box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs16 .zs16-orbit{width:145px;height:145px;border:1px solid currentColor;box-shadow:0 0 0 10px color-mix(in srgb,currentColor 5%,transparent),0 0 0 25px color-mix(in srgb,currentColor 4%,transparent);margin:8px auto 28px}
+.zs16 .zs16-title{font-size:clamp(29px,6vw,40px);text-align:center}
+.zs16 .zs16-coords{display:flex;justify-content:space-between;border-top:1px solid currentColor;margin-top:20px;padding-top:12px;font:9px 'DM Mono',monospace}
+.zs17{padding:27px 31px;border:1px solid currentColor;background:linear-gradient(135deg,color-mix(in srgb,currentColor 9%,transparent),transparent 48%);box-shadow:8px 9px 0 color-mix(in srgb,currentColor 9%,transparent)}
+.zs17 .zs17-top{display:flex;justify-content:space-between;border-bottom:3px solid currentColor;padding-bottom:12px}
+.zs17 .zs17-number{font:700 17px 'DM Mono',monospace;margin-top:20px}
+.zs17 .zs17-title{font:800 clamp(54px,12vw,82px)/.82 'Manrope',sans-serif;letter-spacing:-6px;margin:14px 0 24px;text-transform:uppercase}
+.zs17 .zs17-foot{border-top:3px solid currentColor;padding-top:12px}
+.zs18{padding:25px 28px;border:2px solid currentColor;background:linear-gradient(135deg,color-mix(in srgb,currentColor 7%,transparent),transparent 60%);box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 5%,transparent)}
+.zs18 .zs18-banner{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double currentColor;padding-bottom:13px}
+.zs18 .zs18-seal{border:2px solid currentColor;padding:7px 10px;transform:rotate(-7deg);font:700 9px 'DM Mono',monospace;letter-spacing:1px}
+.zs18 .zs18-title{font:700 34px 'Playfair Display',serif;margin:23px 0}
+.zs18 .zs18-copy{font:12px/2 'DM Mono',monospace}
+.zs18 .zs18-black{padding:1px 5px;background:currentColor;color:transparent}
+.zs19{padding:31px 34px;border:1px solid currentColor;box-shadow:7px 8px 0 color-mix(in srgb,currentColor 9%,transparent);background:linear-gradient(135deg,color-mix(in srgb,currentColor 5%,transparent),transparent 55%)}
+.zs19:before{content:"";position:absolute;inset:8px;border:1px solid color-mix(in srgb,currentColor 25%,transparent);pointer-events:none}
+.zs19 .zs19-date{font:10px 'DM Mono',monospace;letter-spacing:2px;border-bottom:1px solid currentColor;padding-bottom:13px}
+.zs19 .zs19-title{font:italic 38px 'Cormorant Garamond',serif;margin:24px 0 18px}
+.zs19 .zs19-copy{font:13px/2 'Libre Baskerville',serif}
+.zs19 .zs19-sign{font:italic 30px 'Cormorant Garamond',serif;text-align:right;margin-top:24px}
+.zs20{padding:24px;border:1px solid currentColor;background:linear-gradient(145deg,color-mix(in srgb,currentColor 7%,transparent),transparent 60%);box-shadow:inset 0 0 0 5px color-mix(in srgb,currentColor 4%,transparent)}
+.zs20 .zs20-header{display:flex;justify-content:space-between;border-bottom:3px double currentColor;padding-bottom:13px}
+.zs20 .zs20-collage{gap:15px;padding:20px 5px}
+.zs20 .zs20-card{padding:17px;border:1px solid currentColor;background:color-mix(in srgb,currentColor 5%,transparent);box-shadow:4px 5px 0 color-mix(in srgb,currentColor 9%,transparent)}
+.zs20 .zs20-card:nth-child(1){transform:rotate(-2deg)}
+.zs20 .zs20-card:nth-child(2){transform:rotate(1.5deg)}
+.zs20 .zs20-card:nth-child(3){transform:rotate(-1deg)}
+.zs20 .zs20-card:nth-child(4){transform:rotate(2deg)}
+.zs20 .zs20-title{font:600 25px 'Playfair Display',serif;margin:10px 0}
+.zs20 .zs20-wide{transform:none!important;border-style:double;border-width:3px}
+@media(max-width:520px){.zs01,.zs02,.zs03,.zs04,.zs05,.zs06,.zs07,.zs08,.zs09,.zs10,.zs11,.zs12,.zs13,.zs14,.zs15,.zs16,.zs17,.zs18,.zs19,.zs20{padding-left:17px;padding-right:17px}.zs02 .zs02-columns{columns:1}.zs05 .zs05-grid{grid-template-rows:100px 85px}.zs13{grid-template-columns:90px 1fr;gap:12px}.zs14{grid-template-columns:1fr 40px}.zs17 .zs17-title{letter-spacing:-3px}}
+@media(prefers-reduced-motion:reduce){.zs01 *, .zs06 *, .zs15 *, .zs16 *{animation:none!important;transition:none!important}}
