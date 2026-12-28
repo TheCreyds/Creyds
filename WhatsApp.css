@@ -1,0 +1,16 @@
+/* WHATSAPP POST BOXES — five compact Foroactivo variants */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+.wa-post{--wa-green:#25D366;display:flex;align-items:center;gap:12px;max-width:420px;margin:14px auto;padding:13px 16px;color:inherit;font:13px/1.45 'DM Sans',sans-serif;text-decoration:none;box-sizing:border-box;transition:transform .25s,background .25s,border-color .25s}
+.wa-post *{box-sizing:border-box}.wa-post:hover{transform:translateY(-2px)}
+.wa-post .wa-icon{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--wa-green);color:#fff;font:700 17px 'DM Sans',sans-serif}
+.wa-post .wa-text{display:flex;flex-direction:column;min-width:0}.wa-post b{font-size:13px;letter-spacing:.2px}.wa-post small{font-size:10px;opacity:.7}.wa-post .wa-arrow{margin-left:auto;font-size:17px;opacity:.65}
+.wa01{border:1px solid currentColor;border-left:4px solid var(--wa-green);background:color-mix(in srgb,currentColor 5%,transparent);border-radius:5px}
+.wa02{border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-radius:40px;padding:9px 15px;background:color-mix(in srgb,currentColor 4%,transparent)}
+.wa02 .wa-icon{width:30px;height:30px;flex-basis:30px}
+.wa03{position:relative;border:1px solid currentColor;border-radius:3px;background:transparent;padding:14px 16px 14px 20px}
+.wa03:before{content:'MENSAJE DIRECTO';position:absolute;top:-7px;left:14px;padding:0 6px;background:var(--wa-post-bg,#111);font:8px 'DM Mono',monospace;letter-spacing:1.5px}
+.wa04{border:1px dashed currentColor;border-radius:2px;background:color-mix(in srgb,currentColor 6%,transparent);padding:11px 14px}
+.wa04 .wa-icon{border-radius:7px}
+.wa05{border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:3px;box-shadow:4px 4px 0 color-mix(in srgb,currentColor 18%,transparent);padding:12px 15px;background:color-mix(in srgb,currentColor 3%,transparent)}
+.wa05 .wa-icon{border-radius:8px 8px 8px 2px}
+@media(max-width:480px){.wa-post{max-width:100%;margin:10px auto;padding:11px 12px}}
