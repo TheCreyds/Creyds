@@ -39,3 +39,19 @@
 .wac05 .wa-chat-bubble{border-left:3px solid #25D366;border-radius:5px}
 .wac05 .wa-chat-bubble.out{border-left:0;border-right:3px solid #128C7E}
 @media(max-width:480px){.wa-chat{width:100%;margin:12px auto}.wa-chat-body{padding:10px}}
+
+/* WAC06 — Sadie / Zach personal chat */
+.wac06{width:min(100%,506px);border:1px solid #c9d8d2;border-radius:12px;background:#202020;box-shadow:0 4px 16px #00000020}
+.wac06 .wa-chat-head{min-height:84px;padding:14px 20px;background:#07574e}
+.wac06 .wa-chat-avatar{width:50px;height:50px;flex-basis:50px;font-size:16px}
+.wac06 .wa-chat-person b{font-size:18px}
+.wac06 .wa-chat-person small{font-size:13px}
+.wac06 .wa-chat-dots{font-size:23px}
+.wac06 .wa-chat-body{min-height:216px;padding:18px 20px;background-color:#e3eee9;background-image:radial-gradient(#c5d5ce .8px,transparent .8px);background-size:13px 13px;display:flex;align-items:flex-start}
+.wac06 .wa-chat-bubble.out{max-width:88%;margin:0 0 0 auto;padding:12px 15px;background:#d9fdd3;border-right:4px solid #20bd72;border-radius:10px 10px 5px 10px;font-size:16px}
+.wac06 .wa-chat-time{font-size:11px}
+.wac06 .wa-chat-form{display:flex!important;flex-direction:row!important;align-items:center!important;flex-wrap:nowrap!important;gap:9px;padding:8px;background:#202020}
+.wac06 .wa-chat-form textarea{flex:1 1 auto;width:0;min-width:0;height:64px;min-height:64px;max-height:100px;padding:10px 12px;border:1px solid #bfc8c4;border-radius:3px;background:#fff;font-size:15px}
+.wac06 .wa-chat-send{display:grid!important;place-items:center;width:58px;height:58px;flex:0 0 58px;border:0;border-radius:50%;background:#20cf70;color:#fff;font-size:0}
+.wac06 .wa-chat-send:before{content:"➤";font-size:27px;line-height:1;transform:translateX(-1px)}
+.wac06 .wa-chat-note{display:none}
