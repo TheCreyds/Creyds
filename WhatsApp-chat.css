@@ -75,3 +75,17 @@
 .wac06 .wa-chat-compose{gap:7px;padding:7px}
 .wac06 .wa-chat-placeholder{height:46px;padding:8px 10px;font-size:12px}
 .wac06 .wa-chat-arrow{width:46px;height:46px;flex-basis:46px;font-size:21px}
+/* WAC06 ultra-compact height revision */
+.wac06{width:min(100%,506px)}
+.wac06 .wa-chat-head{min-height:46px;height:46px;padding:5px 12px;gap:7px}
+.wac06 .wa-chat-avatar{width:32px;height:32px;flex-basis:32px;font-size:11px}
+.wac06 .wa-chat-person b{font-size:12px;line-height:1.15}
+.wac06 .wa-chat-person small{font-size:9px;line-height:1.1}
+.wac06 .wa-chat-dots{font-size:16px}
+.wac06 .wa-chat-body{min-height:90px;padding:8px 12px;gap:6px}
+.wac06 .wa-chat-bubble.in,.wac06 .wa-chat-bubble.out{padding:6px 9px;font-size:11px;line-height:1.25;border-left-width:2px;border-right-width:2px;border-radius:7px}
+.wac06 .wa-chat-time{margin-top:2px;font-size:8px;line-height:1.1}
+.wac06 .wa-chat-compose{gap:6px;padding:5px}
+.wac06 .wa-chat-placeholder{height:30px;padding:5px 8px;font-size:10px;line-height:1.2}
+.wac06 .wa-chat-arrow{width:30px;height:30px;flex-basis:30px;font-size:15px}
+.wac06 .wa-chat-arrow:before{font-size:15px}
