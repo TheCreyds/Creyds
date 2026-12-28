@@ -55,3 +55,11 @@
 .wac06 .wa-chat-send{display:grid!important;place-items:center;width:58px;height:58px;flex:0 0 58px;border:0;border-radius:50%;background:#20cf70;color:#fff;font-size:0}
 .wac06 .wa-chat-send:before{content:"➤";font-size:27px;line-height:1;transform:translateX(-1px)}
 .wac06 .wa-chat-note{display:none}
+/* WAC06 revision — static composer and two-message conversation */
+.wac06 .wa-chat-body{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+.wac06 .wa-chat-bubble.in{align-self:flex-start;max-width:88%;margin:0;padding:12px 15px;background:#fff;border-left:4px solid #20bd72;border-radius:10px 10px 10px 5px;font-size:16px}
+.wac06 .wa-chat-bubble.out{align-self:flex-end;margin:0}
+.wac06 .wa-chat-compose{display:flex;align-items:center;gap:8px;padding:8px;background:#202020}
+.wac06 .wa-chat-placeholder{display:flex;align-items:center;flex:1;min-width:0;height:58px;padding:10px 12px;border:1px solid #bfc8c4;border-radius:3px;background:#fff;color:#777;font:15px/1.4 'DM Sans',sans-serif}
+.wac06 .wa-chat-arrow{display:grid;place-items:center;width:58px;height:58px;flex:0 0 58px;border-radius:50%;background:#20cf70;color:#fff;font-size:27px;line-height:1}
+.wac06 .wa-chat-arrow:before{content:"➤";transform:translateX(-1px)}
