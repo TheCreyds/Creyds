@@ -1,0 +1,41 @@
+/* WHATSAPP CHAT POST WIDGETS — five CSS-only chat layouts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+.wa-chat{--wa-green:#25D366;--wa-deep:#075E54;display:block;width:min(100%,430px);margin:16px auto;color:inherit;font:13px/1.45 'DM Sans',sans-serif;overflow:hidden;box-sizing:border-box}
+.wa-chat *{box-sizing:border-box}
+.wa-chat-head{display:flex;align-items:center;gap:10px;padding:11px 14px;background:var(--wa-deep);color:#fff}
+.wa-chat-avatar{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#d9eee7;color:#075E54;font-weight:700}
+.wa-chat-person{display:flex;flex-direction:column;flex:1;min-width:0}
+.wa-chat-person b{font-size:13px}.wa-chat-person small{font-size:10px;opacity:.8}
+.wa-chat-dots{font-size:19px;letter-spacing:2px}
+.wa-chat-body{padding:13px;background-color:#e9e3d9;background-image:radial-gradient(#cfc7ba .7px,transparent .7px);background-size:12px 12px}
+.wa-chat-bubble{width:fit-content;max-width:88%;margin:0 0 9px;padding:8px 11px;border-radius:10px;background:#fff;color:#242424;box-shadow:0 1px 1px #00000018}
+.wa-chat-bubble.out{margin-left:auto;background:#d9fdd3}
+.wa-chat-time{display:block;margin-top:3px;text-align:right;font:9px 'DM Mono',monospace;color:#777}
+.wa-chat-form{display:flex;align-items:flex-end;gap:7px;padding:9px;background:#f5f5f5}
+.wa-chat-form textarea{display:block;flex:1;min-width:0;min-height:38px;max-height:100px;resize:vertical;padding:10px 12px;border:1px solid #ddd;border-radius:20px;background:#fff;color:#222;font:12px/1.4 'DM Sans',sans-serif;outline:none}
+.wa-chat-form textarea:focus{border-color:#25D366}
+.wa-chat-send{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border:0;border-radius:50%;background:#25D366;color:#fff;font-size:17px;text-decoration:none;cursor:pointer}
+.wa-chat-send:hover{background:#1ebc5b}
+.wa-chat-note{padding:6px 10px;text-align:center;background:#f5f5f5;color:#666;font-size:9px}
+.wac01{border:1px solid #c9c9c9;border-radius:12px;box-shadow:0 3px 12px #00000012}
+.wac01 .wa-chat-body{min-height:100px}
+.wac02{border:1px solid currentColor;border-radius:4px}
+.wac02 .wa-chat-head{background:#202b32}
+.wac02 .wa-chat-body{background-color:#e7ded4;background-image:linear-gradient(45deg,#d9d0c5 25%,transparent 25%),linear-gradient(-45deg,#d9d0c5 25%,transparent 25%);background-size:18px 18px}
+.wac02 .wa-chat-bubble{border-radius:3px 12px 12px 12px}
+.wac03{border:2px solid #075E54;border-radius:18px}
+.wac03 .wa-chat-head{background:#128C7E}
+.wac03 .wa-chat-avatar{border:2px solid #fff}
+.wac03 .wa-chat-body{padding:16px;min-height:115px}
+.wac03 .wa-chat-bubble{border-radius:14px}
+.wac04{border:1px solid #b8b8b8;border-radius:2px}
+.wac04 .wa-chat-head{background:#3a3a3a}
+.wac04 .wa-chat-avatar{border-radius:5px}
+.wac04 .wa-chat-body{background-color:#ece8df;background-image:linear-gradient(#d9d3c9 1px,transparent 1px);background-size:100% 22px}
+.wac04 .wa-chat-bubble{border-radius:2px;box-shadow:2px 2px 0 #00000012}
+.wac05{border:1px solid #c8d7d0;border-radius:8px;box-shadow:5px 5px 0 #075e5422}
+.wac05 .wa-chat-head{background:#064e46}
+.wac05 .wa-chat-body{background-color:#dce9e2;background-image:radial-gradient(#b8d0c3 .8px,transparent .8px);background-size:10px 10px}
+.wac05 .wa-chat-bubble{border-left:3px solid #25D366;border-radius:5px}
+.wac05 .wa-chat-bubble.out{border-left:0;border-right:3px solid #128C7E}
+@media(max-width:480px){.wa-chat{width:100%;margin:12px auto}.wa-chat-body{padding:10px}}
